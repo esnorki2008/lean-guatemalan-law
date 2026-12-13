@@ -1,0 +1,6 @@
+name = "leyes"
+version = "0.1.0"
+defaultTargets = ["Guatemala"]
+
+[[lean_lib]]
+name = "Guatemala"

@@ -1,0 +1,2300 @@
+# Código Civil (Decreto Ley 106, con reformas hasta 2010)
+
+Fuente original: `leyes_raw/CODIGO_CIVIL_DL106.pdf`. 2096 artículos en 6 archivo(s).
+
+> Copia del ICNL (texto con reformas hasta 2010). Los artículos 560-578 y 2037-2042 no aparecen en el PDF fuente (posible derogación/omisión); verificar reformas posteriores.
+
+> Números de artículo no reconocidos en el PDF (derogados, omitidos o con encabezado ilegible; consultar el PDF): 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055, 2056, 2057, 2058, 2059, 2060, 2061, 2062, 2063, 2064, 2065, 2066, 2067, 2068, 2069, 2070, 2071, 2072, 2073, 2074, 2075, 2076, 2077 ….
+
+## Resumen por archivo
+
+| Archivo | Contenido | Artículos |
+|---|---|---|
+| [00-preambulo.md](00-preambulo.md) | Preámbulo | — |
+| [01-libro-primero-de-las-personas-y-de-la-familia.md](01-libro-primero-de-las-personas-y-de-la-familia.md) | LIBRO PRIMERO DE LAS PERSONAS Y DE LA FAMILIA | 1 a 441 |
+| [02-libro-segundo-de-los-bienes-de-la-propiedad-y.md](02-libro-segundo-de-los-bienes-de-la-propiedad-y.md) | LIBRO SEGUNDO DE LOS BIENES, DE LA PROPIEDAD Y | 442 a 916 |
+| [03-libro-tercero-de-la-sucesion-hereditaria.md](03-libro-tercero-de-la-sucesion-hereditaria.md) | LIBRO TERCERO DE LA SUCESIÓN HEREDITARIA | 917 a 1123 |
+| [04-libro-cuarto-del-registro-de-la-propiedad.md](04-libro-cuarto-del-registro-de-la-propiedad.md) | LIBRO CUARTO DEL REGISTRO DE LA PROPIEDAD | 1124 a 1250 |
+| [05-libro-quinto-del-derecho-de-obligaciones.md](05-libro-quinto-del-derecho-de-obligaciones.md) | LIBRO QUINTO DEL DERECHO DE OBLIGACIONES | 1251 a 2180 |
+
+## Detalle: estructura y artículos por archivo
+
+### [00-preambulo.md](00-preambulo.md) — Preámbulo
+
+
+### [01-libro-primero-de-las-personas-y-de-la-familia.md](01-libro-primero-de-las-personas-y-de-la-familia.md) — LIBRO PRIMERO DE LAS PERSONAS Y DE LA FAMILIA
+
+**LIBRO PRIMERO DE LAS PERSONAS Y DE LA FAMILIA**
+**TÍTULO I DE LAS PERSONAS**
+**CAPÍTULO I DE LAS PERSONAS INDIVIDUALES**
+**CAPÍTULO II DE LAS PERSONAS JURÍDICAS**
+**CAPÍTULO III DEL DOMICILIO**
+**CAPÍTULO IV DE LA AUSENCIA**
+**TÍTULO II DE LA FAMILIA**
+**CAPÍTULO I DEL MATRIMONIO**
+**CAPÍTULO II DE LA UNIÓN DE HECHO**
+**CAPÍTULO III DEL PARENTESCO**
+**CAPÍTULO IV PATERNIDAD Y FILIACIÓN MATRIMONIAL**
+**CAPÍTULO V PATERNIDAD Y FILIACIÓN EXTRAMATRIMONIAL**
+**CAPÍTULO VI DE LA ADOPCIÓN**
+**CAPÍTULO VII DE LA PATRIA POTESTAD**
+**CAPÍTULO VIII DE LOS ALIMENTOS ENTRE PARIENTES**
+**CAPÍTULO IX DE LA TUTELA**
+**CAPÍTULO X DEL PATRIMONIO FAMILIAR**
+**CAPÍTULO XI DEL REGISTRO CIVIL**
+
+- Artículo 1: La personalidad civil comienza con el nacimiento y termina con
+- Artículo 2: Si dos o más nacen de un mismo parto, se
+- Artículo 3: Si dos o más personas hubiesen fallecido de modo que
+- Artículo 4: IDENTIFICACIÓN DE LA PERSONA
+- Artículo 5: El que constante y públicamente use nombre propio o apellido
+- Artículo 6: Las personas no pueden cambiar sus nombres sino con autorización judicial
+- Artículo 7: En los casos a que se refieren los artículos anteriores,
+- Artículo 8: La capacidad para el ejercicio de los derechos civiles se
+- Artículo 9: Los mayores de edad que adolecen de enfermedad mental que
+- Artículo 10: Las perturbaciones mentales transitorias no determinan la incapacidad de obrar,
+- Artículo 11: Después de la muerte de un individuo, los actos realizados
+- Artículo 12: La interdicción puede solicitarla indistintamente el Ministerio Público, los
+- Artículo 13: Quienes padezcan de ceguera congénita o adquirida en la infancia,
+- Artículo 14: Los incapaces pueden ejercitar sus derechos y contraer obligaciones por
+- Artículo 15: Son personas Jurídicas
+- Artículo 16: La persona jurídica forma una entidad civil distinta de sus
+- Artículo 17: Las iglesias son capaces para adquirir y poseer bienes y
+- Artículo 18: PERSONALIDAD DE LAS ASOCIACIONES CIVILES
+- Artículo 19: Las personas jurídicas a que se refiere el inciso 4º
+- Artículo 20: Las fundaciones se constituirán por escritura pública o por testamento
+- Artículo 21: Si el fin de la fundación no fuere realizable, o
+- Artículo 22: Las fundaciones extranjeras quedan sujetas a las anteriores disposiciones en
+- Artículo 23: Quienes integren uniones, asociaciones o comités que se propongan llevar
+- Artículo 24: Las personas jurídicas son civilmente responsables de los actos de
+- Artículo 25: Las asociaciones podrán disolverse por la voluntad de la mayoría
+- Artículo 26: Disuelta una asociación, los bienes que le pertenezcan tendrán el
+- Artículo 27: La extinción de la persona jurídica no la exime de
+- Artículo 28: Las compañías o asociaciones legalmente constituidas en el extranjero, podrán
+- Artículo 29: No se dará la autorización a que se refiere el
+- Artículo 30: Las compañías o asociaciones extranjeras que tengan negocios en la
+- Artículo 31: Las compañías o asociaciones extranjeras, establecidas en Guatemala y las
+- Artículo 32: El domicilio se constituye voluntariamente por la residencia en un
+- Artículo 33: Se presume el ánimo de permanecer, por la residencia continua
+- Artículo 34: Si una persona vive alternativamente o tiene ocupaciones habituales en
+- Artículo 35: La persona que no tiene residencia habitual se considera domiciliada
+- Artículo 36: El domicilio legal de una persona es el lugar en
+- Artículo 37: Se reputa domicilio legal
+- Artículo 38: El domicilio de una persona jurídica es el que se
+- Artículo 39: También se reputa como domicilio de las personas jurídicas que
+- Artículo 40: Las personas, en sus contratos, pueden designar un domicilio especial
+- Artículo 41: La vecindad es la circunscripción municipal en que una persona
+- Artículo 42: Es ausente la persona que se halla fuera de la
+- Artículo 43: Toda persona que tenga derechos qué ejercitar u obligaciones qué
+- Artículo 44: La declaratoria anterior tendrá como único objeto, nombrar defensor judicial
+- Artículo 45: Si el ausente hubiere dejado apoderado sin facultades suficientes para
+- Artículo 46: Termina el cargo de defensor Judicial del ausente
+- Artículo 47: Cuando el ausente tenga bienes que deban ser administrados, cualquier
+- Artículo 48: Si el ausente hubiere dejado mandatario se procederá como lo
+- Artículo 49: La ausencia debe ser declarada judicialmente
+- Artículo 50: El representante del ausente es administrador de los bienes de
+- Artículo 51: El guardador tendrá derecho a una retribución anual que fijará
+- Artículo 52: Cuando el guardador sea removido por su culpa no tendrá
+- Artículo 53: Termina el cargo de guardador
+- Artículo 54: El Ministerio Público y los parientes del ausente deben denunciar
+- Artículo 55: La administración de los bienes podrá ser solicitada y ejercida
+- Artículo 56: Antes de concederse la administración a los parientes del ausente,
+- Artículo 57: Los parientes que solicitaren la administración constituirán hipoteca o prestarán
+- Artículo 58: Al entrar el administrador designado en posesión de los bienes,
+- Artículo 59: Los parientes que tuvieren la administración, asumirán la representación legal
+- Artículo 60: El administrador no podrá enajenar ni gravar los bienes del
+- Artículo 61: El guardador o el administrador que adquieran para el ausente
+- Artículo 62: Se reputa vivo al ausente, para el efecto de adquirir
+- Artículo 63: Transcurridos cinco años desde que se decretó la administración por
+- Artículo 64: Podrá asimismo declararse la muerte presunta
+- Artículo 65: Cuando no constare la fecha del siniestro en que se
+- Artículo 66: La herencia corresponderá a los que resulten herederos del ausente
+- Artículo 67: En cualquier tiempo en que se estableciere la fecha exacta
+- Artículo 68: La resolución que declare la muerte presunta así como la
+- Artículo 69: En cualquier estado en que aparezca revocado el testamento que
+- Artículo 70: Decretada la posesión definitiva, los propietarios de bienes usufructuados, los
+- Artículo 71: Cesará la posesión definitiva cuando haya noticia comprobada de que
+- Artículo 72: Los que por cualquier título tengan la administración o custodia
+- Artículo 73: Los poseedores de los bienes deben proveer de alimentos a
+- Artículo 74: Los efectos jurídicos de la declaración de ausencia y de
+- Artículo 75: Si el ausente o presunto muerto aparece o se prueba
+- Artículo 76: Los herederos o legatarios que hayan obtenido la posesión definitiva
+- Artículo 77: Si el cónyuge de la persona declarada muerta contrae nuevo
+- Artículo 78: El matrimonio es una institución social por la que un
+- Artículo 79: El matrimonio se funda en la igualdad de derechos y
+- Artículo 80: Los esponsales no producen obligación de contraer matrimonio, pero dan
+- Artículo 81: La mayoría de edad determina la libre aptitud para contraer matrimonio
+- Artículo 82: La autorización deberán otorgarla conjuntamente el padre y la madre,
+- Artículo 83: Si no puede obtenerse la autorización conjunta del padre y
+- Artículo 84: En caso de desacuerdo de los padres o de negativa
+- Artículo 85: El matrimonio podrá celebrarse por poder
+- Artículo 86: El matrimonio celebrado fuera del territorio nacional, en la forma
+- Artículo 87: La guatemalteca casada con extranjero conserva su nacionalidad, a menos
+- Artículo 88: Tienen impedimento absoluto para contraer matrimonio
+- Artículo 89: No podrá ser autorizado el matrimonio
+- Artículo 90: Si no obstante lo prescrito en el artículo anterior fuere
+- Artículo 91: Si el funcionario que interviene en el acto tuviere conocimiento
+- Artículo 92: El matrimonio debe autorizarse por el alcalde municipal o el
+- Artículo 93: Las personas civilmente capaces que pretendan contraer matrimonio, lo
+- Artículo 94: Los menores de edad que soliciten contraer matrimonio, deben comparecer
+- Artículo 95: El contrayente que hubiese sido casado, presentará el documento legal
+- Artículo 96: El contrayente que fuere extranjero o guatemalteco naturalizado, deberá
+- Artículo 97: La constancia de Sanidad es obligatoria para el varón, y
+- Artículo 98: Cerciorado el funcionario de la capacidad de los contrayentes y
+- Artículo 99: Estando presentes los contrayentes, procederá el funcionario que debe
+- Artículo 100: Una vez efectuado el matrimonio, el funcionario que lo autorice
+- Artículo 101: Las actas de matrimonio serán asentadas en un libro especial
+- Artículo 102: Dentro de los quince días hábiles siguientes a la celebración
+- Artículo 103: Todos los días y horas son hábiles para la celebración del matrimonio
+- Artículo 104: Cuando se trate de matrimonios que deban celebrarse fuera del
+- Artículo 105: En caso de enfermedad grave de uno de ambos contrayentes,
+- Artículo 106: Contra los actos y providencias del funcionario que deba celebrar
+- Artículo 107: Los militares y demás individuos pertenecientes al Ejército, que se
+- Artículo 108: Por el matrimonio, la mujer tiene el derecho de agregar
+- Artículo 109: REPRESENTACIÓN CONYUGAL
+- Artículo 110: El marido debe protección y asistencia a su mujer y
+- Artículo 111: La mujer deberá también contribuir equitativamente al sostenimiento del
+- Artículo 112: La mujer tendrá siempre derecho preferente sobre el sueldo, salario
+- Artículo 113: Derogado
+- Artículo 114: Derogado
+- Artículo 115: En caso de divergencia entre los cónyuges en cuanto el
+- Artículo 116: El régimen económico del matrimonio se regula por las capitulaciones
+- Artículo 117: Las capitulaciones matrimoniales son los pactos que otorgan los contrayentes
+- Artículo 118: Son obligatorias las capitulaciones matrimoniales en los casos siguientes
+- Artículo 119: Las capitulaciones matrimoniales deberán constar en escritura pública o en
+- Artículo 120: Son nulas y se tendrán por no puestas, las cláusulas
+- Artículo 121: Las capitulaciones deberán comprender
+- Artículo 122: En el régimen de comunidad absoluta, todos los bienes aportados
+- Artículo 123: En el régimen de separación absoluta cada cónyuge conserva la
+- Artículo 124: Mediante el régimen de comunidad de gananciales, el marido y
+- Artículo 125: Los cónyuges tienen derecho irrenunciable de alterar las capitulaciones
+- Artículo 126: A falta de capitulaciones sobre los bienes se entenderá contraído
+- Artículo 127: No obstante lo establecido en los artículos anteriores, son bienes
+- Artículo 128: La separación absoluta de bienes no exime en ningún caso
+- Artículo 129: Corresponde exclusivamente a la mujer el menaje del hogar conyugal,
+- Artículo 130: El régimen de bienes entre cónyuges extranjeros de una misma
+- Artículo 131: Bajo el régimen de comunidad absoluta o en el de
+- Artículo 132: Oposición
+- Artículo 133: Derogado
+- Artículo 134: Si el marido fuere menor de dieciocho años, deberá ser
+- Artículo 135: De las obligaciones que contraiga cualquiera de los cónyuges para
+- Artículo 136: La responsabilidad civil por hechos ilícitos de un cónyuge, no
+- Artículo 137: Las deudas anteriores al matrimonio serán pagadas con los bienes
+- Artículo 138: Los gastos que causaren las enfermedades, así como los que
+- Artículo 139: La comunidad de bienes termina
+- Artículo 140: Concluida la comunidad de bienes, se procederá inmediatamente a su
+- Artículo 141: El abandono injustificado del hogar conyugal por uno de los
+- Artículo 142: En caso de separación de hecho, el cónyuge culpable no
+- Artículo 143: Cuando se declare la nulidad del matrimonio, el cónyuge que
+- Artículo 144: El matrimonio es insubsistente en los casos que enumera el artículo 88
+- Artículo 145: Es anulable el matrimonio
+- Artículo 146: El error que hace anulable el matrimonio es el que
+- Artículo 147: La anulación por motivo de coacción corresponde demandarla al contrayente
+- Artículo 148: La anulación del matrimonio por ocurrir el caso del inciso
+- Artículo 149: La acción de nulidad, en el caso del inciso 4º
+- Artículo 150: La nulidad por incapacidad mental de uno de los cónyuges
+- Artículo 151: La acción de nulidad, que no sea la determinada en
+- Artículo 152: La declaratoria de nulidad o de insubsistencia del matrimonio se
+- Artículo 153: EL matrimonio se modifica por la separación y se disuelve por el divorcio
+- Artículo 154: La separación de personas, así como el divorcio, podrán declararse
+- Artículo 155: Son causas comunes para obtener la separación o el divorcio
+- Artículo 156: Se presume voluntario el abandono e inmotivada la ausencia a
+- Artículo 157: No son causa de separación ni de divorcio, los actos
+- Artículo 158: El divorcio y la separación sólo pueden solicitarse por el
+- Artículo 159: Son efectos civiles comunes de la separación y del divorcio, los siguientes
+- Artículo 160: Son efectos propios de la separación, además de la subsistencia
+- Artículo 161: Es efecto propio del divorcio la disolución del vinculo conyugal,
+- Artículo 162: Desde el momento en que sea presentada la solicitud de
+- Artículo 163: Si la separación o el divorcio se solicitaren por mutuo
+- Artículo 164: Para el efecto expresado en el artículo anterior, el juez,
+- Artículo 165: Si la separación o el divorcio se demandaran por causa
+- Artículo 166: Los padres podrán convenir a quién de ellos se confían
+- Artículo 167: Cualesquiera que sean las estipulaciones del convenio o de la
+- Artículo 168: En cualquier tiempo el juez podrá dictar, a pedido de
+- Artículo 169: La mujer inculpable gozará de la pensión alimenticia a que
+- Artículo 170: Al estar firme la sentencia que declare la insubsistencia o
+- Artículo 171: La mujer divorciada no tiene derecho a usar el apellido del marido
+- Artículo 172: Los efectos y consecuencias de la insubsistencia o de la
+- Artículo 173: La unión de hecho de un hombre y de una
+- Artículo 174: La manifestación a que se refiere el artículo anterior, se
+- Artículo 175: Dentro de los quince días siguientes, el alcalde o el
+- Artículo 176: Los bienes comunes no podrán enajenarse ni gravarse sin consentimiento
+- Artículo 177: Los alcaldes o notarios no podrán aceptar declaración de unión
+- Artículo 178: También puede solicitar el reconocimiento de la unión de hecho
+- Artículo 179: La acción a que se refiere el artículo anterior, deberá
+- Artículo 180: La mujer que a sabiendas que el varón tiene registrada
+- Artículo 181: En el caso de que varias mujeres, igualmente solteras, demandaren
+- Artículo 182: La unión de hecho inscrita en el Registro Civil, produce los efectos siguientes
+- Artículo 183: La unión de hecho puede cesar por mutuo acuerdo de
+- Artículo 184: El varón y la mujer cuya unión de hecho conste
+- Artículo 185: Terminadas las diligencias de la cesación de la unión y
+- Artículo 186: La separación, una vez registrada, deja libres de estado a
+- Artículo 187: Para que pueda autorizarse el matrimonio de cualquiera de los
+- Artículo 188: Al matrimonio puede oponerse parte interesada para exigir que previamente
+- Artículo 189: Cuando las personas ligadas por unión de hecho desearen contraer
+- Artículo 190: La ley reconoce el parentesco de consanguinidad dentro del cuarto
+- Artículo 191: Parentesco de consanguinidad es el que existe entre personas que
+- Artículo 192: Parentesco de afinidad es el vínculo que une a un
+- Artículo 193: El parentesco se gradúa por el número de generaciones; cada
+- Artículo 194: La serie de generaciones o grados procedentes de un ascendiente
+- Artículo 195: La línea es recta, cuando las personas descienden unas de
+- Artículo 196: En la línea recta, sea ascendente o descendente, hay tantos
+- Artículo 197: En línea colateral los grados se cuentan igualmente por generaciones
+- Artículo 198: EL parentesco de afinidad se computa del mismo modo que
+- Artículo 199: El marido es padre del hijo concebido durante el matrimonio,
+- Artículo 200: Contra la presunción del artículo anterior no se admite otra
+- Artículo 201: El nacido dentro de los ciento ochenta días siguientes a
+- Artículo 202: La filiación del hijo nacido después de los trescientos días
+- Artículo 203: El marido no puede impugnar la paternidad del hijo concebido
+- Artículo 204: La acción del marido negando la paternidad del hijo nacido
+- Artículo 205: Podrán asimismo impugnar la filiación, si el hijo fuere póstumo
+- Artículo 206: En caso de separación o disolución del matrimonio, la mujer
+- Artículo 207: Si disuelto un matrimonio, la madre contrajere nuevas nupcias dentro
+- Artículo 208: En todo juicio de filiación será parte la madre, si viviere
+- Artículo 209: Los hijos procreados fuera de matrimonio, gozan de iguales derechos
+- Artículo 210: Cuando la filiación no resulte del matrimonio ni de la
+- Artículo 211: El reconocimiento voluntario puede hacerse
+- Artículo 212: El reconocimiento no es revocable por el que lo hizo
+- Artículo 213: Es válido el reconocimiento que se hace por medio de
+- Artículo 214: Los padres pueden reconocer al hijo conjunta o separadamente
+- Artículo 215: Cuando el padre o la madre hicieren el reconocimiento separadamente,
+- Artículo 216: En caso de muerte o incapacidad del padre o de
+- Artículo 217: El varón menor de edad no puede reconocer a un
+- Artículo 218: La mujer mayor de catorce años sí tiene la capacidad
+- Artículo 219: La mujer que ha cuidado a un niño, como hijo
+- Artículo 220: El hijo que no fuere reconocido voluntariamente, tiene derecho a
+- Artículo 221: La paternidad puede ser judicialmente declarada
+- Artículo 222: Se presumen hijos de los padres que han vivido maridablemente
+- Artículo 223: Para que haya posesión notoria de estado se requiere que
+- Artículo 224: La acción de filiación sólo podrá entablarse en vida del
+- Artículo 225: La madre tiene derecho a ser indemnizada del daño moral
+- Artículo 226: La acción concedida en el artículo anterior y la declaratoria
+- Artículo 227: El reconocimiento voluntario y el judicial son actos declarativos de
+- Artículo 228: La adopción es el acto jurídico de asistencia social por
+- Artículo 229: Los derechos y obligaciones que nacen de la adopción, así
+- Artículo 230: El adoptante tiene respecto de la persona y bienes del
+- Artículo 231: El adoptado tendrá para con la persona del adoptante los
+- Artículo 232: Al constituirse la adopción, el adoptante adquiere la patria potestad
+- Artículo 233: La mayoría de edad del adoptado no termina la adopción,
+- Artículo 234: El marido y la mujer podrán adoptar cuando los dos
+- Artículo 235: El tutor no puede adoptar al pupilo mientras no hayan
+- Artículo 236: El adoptante no es heredero legal del adoptado, pero éste sí lo es de aquél
+- Artículo 237: El adoptado y su familia natural conservan sus derechos de sucesión recíproca
+- Artículo 238: El adoptado que sea menor de edad al morir el
+- Artículo 239: La adopción se establece por escritura pública, previa aprobación de
+- Artículo 240: La solicitud de adopción debe presentarse al juez de Primera
+- Artículo 241: Si el menor tiene bienes, el adoptante deberá presentar inventario
+- Artículo 242: Si el solicitante hubiere sido tutor del menor, deberá presentar
+- Artículo 243: Los padres del menor, o la persona que ejerza la
+- Artículo 244: En la escritura de adopción deberán comparecer el adoptante y
+- Artículo 245: Las disposiciones de este Código que regulan la patria potestad,
+- Artículo 246: La adopción termina
+- Artículo 247: La adopción puede revocarse
+- Artículo 248: La revocación será declarada por el tribunal, a solicitud del
+- Artículo 249: La resolución que declare la revocación de la adopción, o
+- Artículo 250: La rehabilitación del adoptante para el ejercicio de la patria
+- Artículo 251: Las resoluciones judiciales a que se refieren los artículos anteriores,
+- Artículo 252: La patria potestad se ejerce sobre los hijos menores, conjuntamente
+- Artículo 253: El padre y la madre están obligados a cuidar y
+- Artículo 254: La patria potestad comprende el derecho de representar legalmente al
+- Artículo 255: Mientras subsista el vínculo matrimonial o la unión de hecho,
+- Artículo 256: Siempre que haya pugna de derechos e intereses entre el
+- Artículo 257: Si los padres fueren menores de edad, la administración de
+- Artículo 258: La patria potestad sobre el hijo adoptivo la ejerce únicamente
+- Artículo 259: Los mayores de catorce años tienen capacidad para contratar su
+- Artículo 260: Los hijos menores de edad deben vivir con sus padres,
+- Artículo 261: Cuando el padre y la madre no sean casados ni
+- Artículo 262: No obstante lo preceptuado en los artículos anteriores, cuando la
+- Artículo 263: Los hijos aun cuando sean mayores de edad y cualquiera
+- Artículo 264: Los padres no pueden enajenar ni gravar los bienes de
+- Artículo 265: Tampoco podrán los padres celebrar contratos de arrendamiento por más
+- Artículo 266: Siempre que el juez conceda licencia para enajenar o gravar
+- Artículo 267: Salvo el caso de sucesión intestada, el que ejerza la
+- Artículo 268: Si surge conflicto de intereses entre hijos sujetos a la
+- Artículo 269: Si el que ejerce la patria potestad disipa los bienes
+- Artículo 270: Los padres están obligados a prestar garantía de la conservación
+- Artículo 271: Si al que se halla bajo la patria potestad se
+- Artículo 272: Los padres deben entregar a los hijos, luego que éstos
+- Artículo 273: La patria potestad se suspende
+- Artículo 274: La patria potestad se pierde
+- Artículo 275: El que haya sido suspendido en el ejercicio de la
+- Artículo 276: Sólo podrán promover la acción sobre pérdida o suspensión de
+- Artículo 277: El juez en vista de las circunstancias de cada caso,
+- Artículo 278: La denominación de alimentos comprende todo lo que es indispensable
+- Artículo 279: Los alimentos han de ser proporcionados a las circunstancias personales
+- Artículo 280: Los alimentos se reducirán o aumentarán proporcionalmente, según el
+- Artículo 281: Los alimentos sólo se deben en la parte en que
+- Artículo 282: No es renunciable ni transmisible a un tercero, ni embargable,
+- Artículo 283: Están obligados recíprocamente a darse alimentos, los cónyuges, los
+- Artículo 284: Cuando recaiga sobre dos o más personas la obligación de
+- Artículo 285: Cuando dos o más alimentistas tuvieren derecho a ser alimentados
+- Artículo 286: De las deudas que la mujer se vea obligada a
+- Artículo 287: La obligación de dar alimentos será exigible, desde que los
+- Artículo 288: El que haya suministrado alimentos con protesta de cobrarlos, tiene
+- Artículo 289: Cesará la obligación de dar alimentos
+- Artículo 290: Los descendientes no pueden tampoco exigir alimentos
+- Artículo 291: Las disposiciones de este capítulo son aplicables a los demás
+- Artículo 292: La persona obligada a dar alimentos contra la cual haya
+- Artículo 293: El menor de edad que no se halle bajo la
+- Artículo 294: La tutela se ejerce por un tutor y un protutor,
+- Artículo 295: La tutela y protutela son cargos públicos a cuyo desempeño
+- Artículo 296: La tutela puede ser testamentaria, legitima y judicial
+- Artículo 297: La tutela testamentaria se instituye por testamento, por el padre
+- Artículo 298: Los padres y los abuelos, en su caso, pueden nombrar
+- Artículo 299: La tutela legítima de los menores corresponde en el orden siguiente
+- Artículo 300: La tutela judicial procede por nombramiento del juez competente, cuando
+- Artículo 301: La tutela de los mayores de edad declarados en interdicción corresponde
+- Artículo 302: Si hallándose en ejercicio un tutor legítimo o judicial apareciere
+- Artículo 303: A los menores que hayan cumplido la edad de dieciséis
+- Artículo 304: El protutor intervendrá en las funciones de la tutela, para
+- Artículo 305: El protutor está obligado
+- Artículo 306: Cuando hubiere conflicto de intereses entre varios pupilos sujetos a
+- Artículo 307: Mientras no se nombre tutor y protutor y no se
+- Artículo 308: Los directores o superiores de los establecimientos de asistencia social,
+- Artículo 309: Los institutos de asistencia pública pueden confiar el menor internado,
+- Artículo 310: Los extranjeros no están obligados a aceptar el cargo de
+- Artículo 311: El discernimiento de la tutela, se rige por la ley
+- Artículo 312: Las facultades de los tutores, respecto a los bienes que
+- Artículo 313: Las disposiciones relativas a los tutores, regirán para las personas
+- Artículo 314: No puede ser autor ni protutor
+- Artículo 315: Los tutores o protutores a quienes sobrevenga alguna de las
+- Artículo 316: Serán también removidos de la tutela y protutela
+- Artículo 317: Pueden excusarse de la tutela y protutela
+- Artículo 318: Los que no fueren parientes del menor o incapacitado, no
+- Artículo 319: El tutor y el protutor no entrarán a ejercer sus
+- Artículo 320: El tutor procederá al inventario y avalúo de los bienes
+- Artículo 321: Practicado el inventario, el tutor y el protutor quedan solidariamente
+- Artículo 322: Cuando con posterioridad al discernimiento de la tutela, sobrevenga o
+- Artículo 323: La garantía deberá asegurar
+- Artículo 324: La garantía deberá aumentarse o disminuirse, según aumente o disminuya
+- Artículo 325: La garantía deberá consistir en hipoteca, prenda o fianza otorgada
+- Artículo 326: La garantía prendaria que preste el tutor, se constituirá depositando
+- Artículo 327: El juez fijará, a solicitud y propuesta del tutor, la
+- Artículo 328: El tutor, dentro del primer mes de ejercer su cargo,
+- Artículo 329: Las alhajas, muebles preciosos, efectos públicos, bonos, acciones y valores,
+- Artículo 330: El tutor destinará al menor a la carrera, oficio o
+- Artículo 331: El pupilo debe respeto y obediencia al tutor
+- Artículo 332: El tutor necesita autorización judicial
+- Artículo 333: La venta de valores comerciales o industriales, títulos de renta,
+- Artículo 334: El tutor responde de los intereses legales del capital del
+- Artículo 335: El tutor no puede sin autorización judicial, liquidar la empresa
+- Artículo 336: Quedan prohibidos al tutor los actos siguientes
+- Artículo 337: Tampoco podrán contratar acerca de bienes del menor o incapacitado,
+- Artículo 338: El tutor no puede reconocer hijos del pupilo, sino con
+- Artículo 339: Durante el ejercicio de la tutela, el protutor está obligado
+- Artículo 340: La tutela y protutela dan derecho a una retribución que
+- Artículo 341: Cuando el tutor y el protutor hubieren sido removidos por
+- Artículo 342: El tutor está obligado a llevar una contabilidad, comprobada y
+- Artículo 343: El tutor deberá rendir cuentas anualmente y al concluirse la
+- Artículo 344: La rendición anual de cuentas se hará ante el juez
+- Artículo 345: La rendición final de cuentas se hará por el tutor
+- Artículo 346: El tutor que sustituya a otro está obligado a exigir
+- Artículo 347: Las cuentas deben ir acompañadas de sus documentos Justificativos
+- Artículo 348: Los gastos de la rendición de cuentas, serán a cargo del menor o incapacitado
+- Artículo 349: El tutor, concluida la tutela, está obligado a entregar al
+- Artículo 350: El saldo de las cuentas que resultare a favor o
+- Artículo 351: Las acciones u obligaciones que recíprocamente correspondan al tutor y
+- Artículo 352: El patrimonio familiar es la institución jurídico-social por la cual
+- Artículo 353: Las casas de habitación, los predios o parcelas cultivables, los
+- Artículo 354: Sólo puede fundarse un patrimonio para cada familia, por el
+- Artículo 355: No puede establecerse patrimonio familiar que exceda de cien mil
+- Artículo 356: Los bienes constituidos en patrimonio familiar son indivisibles, inalienables,
+- Artículo 357: El establecimiento del patrimonio familiar no puede hacerse en fraude
+- Artículo 358: Los miembros de la familia beneficiaria están obligados a habitar
+- Artículo 359: Si el inmueble constituido en patrimonio familiar fuere inscrito únicamente
+- Artículo 360: Cuando haya peligro de que la persona que tiene obligación
+- Artículo 361: Para la constitución del patrimonio familiar se requiere la aprobación
+- Artículo 362: El representante legal de la familia será el administrador del
+- Artículo 363: El patrimonio familiar termina
+- Artículo 364: El patrimonio familiar a término fijo, debe comprender el término
+- Artículo 365: Terminado el derecho al patrimonio familiar, los bienes sobre que
+- Artículo 366: Cuando el patrimonio se extinga por expropiación del inmueble, la
+- Artículo 367: Puede disminuirse el valor del patrimonio familiar cuando por causas
+- Artículo 368: El Ministerio Público intervendrá en la constitución, extinción y redacción
+- Artículo 369: El Registro Civil es la institución pública encargada de hacer
+- Artículo 370: El Registro Civil efectuará las inscripciones de los nacimientos, adopciones,
+- Artículo 371: Las certificaciones de las actas del Registro Civil prueban el
+- Artículo 372: Cuando no sea posible fijar la fecha del nacimiento de
+- Artículo 373: FUNCIÓN MUNICIPAL
+- Artículo 374: Los agentes consulares de la República en el extranjero, llevarán
+- Artículo 375: El registrador es depositario del Registro Civil y en el
+- Artículo 376: Las inscripciones se harán en formularios impresos, conforme modelo oficial,
+- Artículo 377: Los registros civiles que no tuvieren formularios, harán las inscripciones
+- Artículo 378: Las inscripciones debe hacerlas el registrador en el momento en
+- Artículo 379: Las actas llevarán numeración cardinal y se extenderán en los
+- Artículo 380: Siempre que se extienda un acta que tenga relación con
+- Artículo 381: Cuando en alguna acta se haya cometido error de palabra,
+- Artículo 382: Cuando en el acta se hubiere incurrido en omisión, error
+- Artículo 383: Los libros se cerrarán el treinta y uno de diciembre
+- Artículo 384: El registrador civil de la capital y los registradores de
+- Artículo 385: Los registradores civiles municipales, remitirán al registrador civil de la
+- Artículo 386: Toda persona obligada a dar aviso para que se haga
+- Artículo 387: Las multas que se impongan por el incumplimiento de la
+- Artículo 388: Los registros del estado civil son públicos y las inscripciones son gratuitas
+- Artículo 389: Los registros parroquiales prueban el estado civil de las personas
+- Artículo 390: El reglamento del Registro Civil contendrá las demás disposiciones que
+- Artículo 391: Los nacimientos que ocurran en la república deberán declararse al
+- Artículo 392: La declaración del nacimiento de un niño se hará por
+- Artículo 393: Los dueños o administradores de fincas rústicas y los alcaldes
+- Artículo 394: Los nacimientos que ocurran en los hospitales, casas de maternidad,
+- Artículo 395: No se consignará declaración alguna sobre la condición de los
+- Artículo 396: En caso de duda o de que los datos aportados
+- Artículo 397: Los administradores de los asilos de huérfanos y, en general,
+- Artículo 398: El acta de inscripción del nacimiento expresará
+- Artículo 399: La inscripción de dos o más recién nacidos del mismo
+- Artículo 400: La muerte del recién nacido no exime de la obligación
+- Artículo 401: Si durante un viaje ocurriere un nacimiento, se inscribirá en
+- Artículo 402: Si el nacimiento de un guatemalteco ocurriere fuera de la
+- Artículo 403: Si el recién nacido tuviere o hubiere tenido uno o
+- Artículo 404: Anotación de partida
+- Artículo 405: Toda defunción que ocurra en la República, debe inscribirse en
+- Artículo 406: El jefe de la casa o establecimiento donde hubiere fallecido
+- Artículo 407: En los lugares situados fuera de las poblaciones donde esté
+- Artículo 408: Además de las formalidades exigidas por este Código para extender
+- Artículo 409: La constancia expresará, en cuanto sea posible, el nombre y
+- Artículo 410: La constancia deberá presentarse al encargado del Registro por la
+- Artículo 411: La partida de defunción será firmada por quienes dieron el
+- Artículo 412: El acta de defunción deberá expresar, en cuanto sea posible
+- Artículo 413: Si se tratare de un cadáver abandonado, la inscripción deberá
+- Artículo 414: No podrá sepultarse el cadáver de ninguna persona, sin que
+- Artículo 415: Los encargados de los cementerios llevarán en un libro nota
+- Artículo 416: En caso de muerte a bordo de un buque que
+- Artículo 417: Respecto de los que murieren en campaña o en algún
+- Artículo 418: La sentencia que declare la presunción de muerte de una
+- Artículo 419: Cuando hubiere noticia cierta de los hechos a que se
+- Artículo 420: Si alguno muere fuera del lugar de su domicilio, el
+- Artículo 421: En caso de inhumación clandestina, no se inscribirá la defunción,
+- Artículo 422: La inscripción del matrimonio la hará el registrador civil inmediatamente
+- Artículo 423: En la partida de matrimonio, se anotará cualquier otra inscripción
+- Artículo 424: Las capitulaciones matrimoniales y sus modificaciones, se inscribirán en el
+- Artículo 425: Para el efecto del artículo anterior, el notario que autorice
+- Artículo 426: El reconocimiento que se efectuare en el Registro, se hará
+- Artículo 427: En el acta se expresará el nombre, apellido, edad, estado,
+- Artículo 428: Cuando el reconocimiento se haga por escritura pública o por
+- Artículo 429: Cuando el reconocimiento proceda de sentencia de los tribunales, el
+- Artículo 430: Los tutores, protutores y guardadores están obligados a presentar al
+- Artículo 431: La remoción o suspensión de los tutores, protutores y guardadores,
+- Artículo 432: El extranjero domiciliado en la República, debe inscribirse en el
+- Artículo 433: Se inscribirán en el Registro los extranjeros que adquieran la
+- Artículo 434: El domicilio de los extranjeros en la República, sólo podrá
+- Artículo 435: La adopción será inscrita en un libro especial, en vista
+- Artículo 436: La unión de hecho se inscribirá al recibir el registrador
+- Artículo 437: En la partida de la unión de hecho debe anotarse
+- Artículo 438: En el libro especial de Registro de Personas Jurídicas se
+- Artículo 439: La inscripción se hará con presencia del testimonio de la
+- Artículo 440: Las asociaciones que menciona el inciso 3º del citado artículo
+- Artículo 441: El registrador civil o cada auxiliar, luego de efectuada la
+
+### [02-libro-segundo-de-los-bienes-de-la-propiedad-y.md](02-libro-segundo-de-los-bienes-de-la-propiedad-y.md) — LIBRO SEGUNDO DE LOS BIENES, DE LA PROPIEDAD Y
+
+**LIBRO SEGUNDO DE LOS BIENES, DE LA PROPIEDAD Y**
+**TÍTULO I DE LOS BIENES**
+**CAPÍTULO I DE LAS VARIAS CLASES DE BIENES**
+**CAPÍTULO II DE LOS BIENES CON RELACIÓN A LAS PERSONAS A QUIENES PERTENECEN**
+**TÍTULO II DE LA PROPIEDAD**
+**CAPÍTULO I DISPOSICIONES GENERALES**
+**CAPÍTULO II DE LAS LIMITACIONES DE LA PROPIEDAD**
+**CAPÍTULO III DE LA COPROPIEDAD**
+**CAPÍTULO IV DE LA PROPIEDAD EN FIDEICOMISO**
+**CAPÍTULO V DE LA PROPIEDAD DE LAS AGUAS**
+**CAPÍTULO VI DE LA PROPIEDAD POR OCUPACIÓN**
+**CAPÍTULO VII DE LA POSESIÓN**
+**CAPÍTULO VIII DE LA USUCAPIÓN**
+**CAPÍTULO IX DE LA ACCESIÓN**
+**TÍTULO III USUFRUCTO, USO Y HABITACIÓN**
+**CAPÍTULO I DERECHOS Y OBLIGACIONES DEL USUFRUCTUARIO**
+**CAPÍTULO II MODO DE EXTINGUIRSE EL USUFRUCTO**
+**CAPÍTULO III USO Y HABITACIÓN**
+**TÍTULO IV DE LAS SERVIDUMBRES**
+**CAPÍTULO I DISPOSICIONES GENERALES**
+**CAPÍTULO II DE LA SERVIDUMBRE DE ACUEDUCTO**
+**CAPÍTULO III SERVIDUMBRE LEGAL DE PASO**
+**CAPÍTULO IV DE LAS SERVIDUMBRES VOLUNTARIAS**
+**CAPÍTULO V EXTINCIÓN DE LAS SERVIDUMBRES VOLUNTARIAS**
+**TÍTULO V DERECHOS REALES DE GARANTÍA**
+**CAPÍTULO I DE LA HIPOTECA**
+**CAPÍTULO II CEDULAS HIPOTECARIAS**
+**CAPÍTULO III PRENDA COMÚN**
+**CAPÍTULO IV PRENDA AGRARIA, GANADERA E INDUSTRIAL**
+
+- Artículo 442: Son bienes las cosas que son o pueden ser objeto
+- Artículo 443: Pueden ser objeto de apropiación todas las cosas que no
+- Artículo 444: Están fuera del comercio por su naturaleza, las que no
+- Artículo 445: Son bienes inmuebles
+- Artículo 446: Se consideran inmuebles para los efectos legales, los derechos reales
+- Artículo 447: Es parte integrante de un bien lo que no puede
+- Artículo 448: No pierden el carácter de parte integrante de un edificio
+- Artículo 449: Es accesorio del bien todo lo que está aplicado permanentemente
+- Artículo 450: Las partes integrantes y los accesorios de un bien siguen
+- Artículo 451: Son bienes muebles
+- Artículo 452: Cuando se use de las palabras muebles o bienes muebles
+- Artículo 453: Los materiales provenientes de la destrucción de un edificio que
+- Artículo 454: Los bienes muebles son fungibles si pueden ser sustituidos por
+- Artículo 455: Los semovientes son bienes muebles; pero los animales puestos al
+- Artículo 456: Los bienes son del dominio del poder público o de
+- Artículo 457: Los bienes del dominio del poder público pertenecen al Estado
+- Artículo 458: Son bienes nacionales de uso público común
+- Artículo 459: Son bienes nacionales de uso no común
+- Artículo 460: Son bienes de propiedad privada los de las personas individuales
+- Artículo 461: Los bienes de uso común son inalienables e imprescriptibles
+- Artículo 462: Los bienes que constituyen el patrimonio del Estado, de los
+- Artículo 463: El traspaso de los bienes del dominio público de uso
+- Artículo 464: La propiedad es el derecho de gozar y disponer de
+- Artículo 465: El propietario, en ejercicio de su derecho, no puede realizar
+- Artículo 466: El que sufre o está amenazado con un daño porque
+- Artículo 467: La propiedad puede ser expropiada por razones de utilidad colectiva,
+- Artículo 468: El propietario tiene derecho de defender su propiedad por los
+- Artículo 469: El propietario de una cosa tiene el derecho de reivindicarla
+- Artículo 470: El producto o valor de trabajo o industria lícitos, así
+- Artículo 471: El propietario de un bien tiene derecho a sus frutos
+- Artículo 472: Las cosas de propiedad privada, inmuebles y muebles, declaradas como
+- Artículo 473: La propiedad del predio se extiende al subsuelo y al
+- Artículo 474: En un predio no pueden hacerse excavaciones o construcciones que
+- Artículo 475: Todo propietario tiene derecho de obligar a los vecinos propietarios
+- Artículo 476: Todo propietario debe cerrar su fundo, del modo que lo
+- Artículo 477: Nadie puede edificar ni plantar cerca de las plazas fuertes,
+- Artículo 478: Las servidumbres establecidas por utilidad pública o comunal respecto de
+- Artículo 479: Nadie puede construir a menos de dos metros de distancia
+- Artículo 480: No se puede poner contra una pared medianera que divida
+- Artículo 481: No se debe plantar árboles cerca de una heredad ajena,
+- Artículo 482: Todo propietario puede pedir que se arranquen los árboles que
+- Artículo 483: Si las ramas de los árboles se extienden sobre alguna
+- Artículo 484: Si un edificio o pared amenazare peligro, podrá el propietario
+- Artículo 485: Hay copropiedad cuando un bien o un derecho pertenece pro
+- Artículo 486: Las cuotas de los copartícipes se presumen iguales
+- Artículo 487: Cada partícipe podrá servirse de las cosas comunes, siempre que
+- Artículo 488: Cada partícipe debe contribuir a los gastos necesarios para la
+- Artículo 489: Ninguno de los condueños podrá, sin el consentimiento de los
+- Artículo 490: Para la administración del bien común, serán obligatorios los acuerdos
+- Artículo 491: Todo condueño tiene la plena propiedad de la parte alícuota
+- Artículo 492: Ningún copropietario estará obligado a permanecer en la comunidad
+- Artículo 493: Será válido el pacto de conservar la cosa indivisa por
+- Artículo 494: Los copropietarios no podrán exigir la división de la cosa
+- Artículo 495: A las deudas contraídas en pro de la comunidad y
+- Artículo 496: Cada uno de los comuneros en una tierra podrá pedir
+- Artículo 497: Cada comunero debe a la comunidad lo que saca indebidamente
+- Artículo 498: Si se hubiere de poner en explotación todo o parte
+- Artículo 499: Los acreedores de uno o más condueños, tienen derecho para
+- Artículo 500: Serán aplicables a la división entre los participes en la
+- Artículo 501: Los acreedores o cesionarios de los partícipes podrán concurrir a
+- Artículo 502: La división de la cosa común no perjudicará a tercero
+- Artículo 503: La copropiedad cesa por la división de la cosa común;
+- Artículo 504: Las formas de comunidad de tierras entre campesinos serán reguladas
+- Artículo 505: Hay copropiedad en una pared, foso o cerca que sirve
+- Artículo 506: Hay signo contrario a la medianería
+- Artículo 507: En general se presume que en los casos señalados en
+- Artículo 508: Los árboles que crecen en el seto medianero se reputan
+- Artículo 509: Las zanjas o acequias abiertas entre las heredades se presumen
+- Artículo 510: Hay signo contrario a la medianería cuando la tierra o
+- Artículo 511: La presunción que establece el anterior artículo, cesa cuando la
+- Artículo 512: Los dueños de los predios están obligados a cuidar de
+- Artículo 513: La reparación y reconstrucción de las paredes medianeras y el
+- Artículo 514: El propietario de un edificio que se apoya en una
+- Artículo 515: El propietario de una finca contigua a una pared divisoria
+- Artículo 516: Todo propietario puede alzar la pared medianera haciéndolo a sus
+- Artículo 517: Mientras el dueño de la pared divisoria tenga a su
+- Artículo 518: Serán igualmente de cuenta del dueño de la pared, todas
+- Artículo 519: Si la pared medianera no puede resistir la mayor elevación,
+- Artículo 520: En los casos señalados por los artículos 516, 517 y
+- Artículo 521: Los demás propietarios que no hayan contribuido a dar más
+- Artículo 522: Cada propietario de una pared medianera, podrá usar de ella,
+- Artículo 523: Ningún propietario puede, sin consentimiento del otro, abrir ventanas ni
+- Artículo 524: El dueño de una pared no medianera, contigua a finca
+- Artículo 525: Sin embargo, de lo dispuesto en el artículo anterior, el
+- Artículo 526: No se puede tener ventanas para asomarse, o balcones ni
+- Artículo 527: No pueden abrirse ventanas o balcones que den vista a
+- Artículo 528: Los distintos pisos, departamentos y habitaciones de un mismo edificio
+- Artículo 529: El régimen de propiedad horizontalmente dividida puede originarse
+- Artículo 530: Todo inmueble, para que pueda organizarse en el régimen de
+- Artículo 531: El régimen de la propiedad horizontal se debe constituir por
+- Artículo 532: Se entiende por piso el conjunto de departamentos y habitaciones
+- Artículo 533: Cada titular es dueño exclusivo de su piso y copropietario
+- Artículo 534: Los elementos y partes comunes se han de mantener en
+- Artículo 535: Cada piso, departamento o habitación puede transmitirse o gravarse con
+- Artículo 536: Cada propietario de piso, departamento o habitación debe abstenerse de
+- Artículo 537: Si el dueño de un piso, departamento o habitación faltare
+- Artículo 538: Las infracciones a que se refieren los artículos anteriores cometidas
+- Artículo 539: El propietario del último piso, departamento o habitación situados en
+- Artículo 540: Las reformas a todo el edificio, destinadas al mejoramiento del
+- Artículo 541: Cuando el edificio o sus elementos comunes requieran obras urgentes
+- Artículo 542: La estimación de la urgencia o necesidad de las obras
+- Artículo 543: Cada propietario puede hacer toda clase de obras y reparaciones
+- Artículo 544: En caso de que cualquier interesado considere que las obras
+- Artículo 545: Cada propietario debe contribuir a los gastos comunes de administración,
+- Artículo 546: La obligación de los propietarios de pagar los gastos comunes
+- Artículo 547: Los edificios sometidos al régimen de propiedad horizontal deben ser
+- Artículo 548: El administrador es el representante legal de los propietarios en
+- Artículo 549: El administrador tendrá las facultades generales que la ley otorga
+- Artículo 550: Los asuntos de interés común que no se encuentren comprendidos
+- Artículo 551: La asamblea de propietarios debe anualmente conocer del informe del
+- Artículo 552: El edificio total debe ser asegurado contra los riesgos que
+- Artículo 553: En caso de siniestro que destruya el edificio, la indemnización
+- Artículo 554: Si la indemnización no alcanzare a cubrir los gastos de
+- Artículo 555: El régimen de propiedad horizontal puede extinguirse por resolución expresa
+- Artículo 556: La extinción no puede otorgarse sino en el caso de
+- Artículo 557: Los propietarios de unidades singulares del edificio, al extinguirse el
+- Artículo 558: La cancelación del régimen de propiedad horizontal de un inmueble,
+- Artículo 559: Para la regulación de las recíprocas relaciones de vecindad y
+- Artículo 579: Son de dominio privado
+- Artículo 580: Pertenecen al propietario los álveos o cauces naturales de las
+- Artículo 581: Todo propietario puede abrir pozos dentro de sus fincas, para
+- Artículo 582: Las obras artificiales a que se refiere el artículo anterior
+- Artículo 583: Los pozos no deberán perforarse a menor distancia de dos
+- Artículo 584: El propietario que obtenga el alumbramiento de aguas subterráneas por
+- Artículo 585: Si para aprovechar las aguas alumbradas tuviere el dueño necesidad
+- Artículo 586: Para los efectos del artículo anterior, se tendrán por aguas
+- Artículo 587: Los concesionarios de pertenencias mineras, socavones y galerías generales de
+- Artículo 588: Todo lo relativo al uso, aprovechamiento y disfrute de las
+- Artículo 589: Las cosas muebles o semovientes que no pertenecen a ninguno,
+- Artículo 590: Los inmuebles no pueden adquirirse por ocupación
+- Artículo 591: Pueden ser objeto de ocupación las piedras, conchas y otras
+- Artículo 592: El tesoro encontrado en terreno propio pertenece íntegramente al
+- Artículo 593: Nadie puede buscar tesoro en terreno ajeno, sin permiso escrito del dueño
+- Artículo 594: No probándose el derecho sobre dichos dineros, alhajas u objetos
+- Artículo 595: En el segundo caso del artículo anterior, deducidas las costas
+- Artículo 596: El que encontrare un mueble, o semoviente al parecer extraviado
+- Artículo 597: El dueño que recobre lo perdido o su precio, está
+- Artículo 598: La persona que hallare cosas perdidas y no las entregare
+- Artículo 599: No se presumen abandonadas por sus dueños las cosas que
+- Artículo 600: Son susceptibles de ocupación por la caza y la pesca,
+- Artículo 601: No se puede cazar sino en tierras propias, o en
+- Artículo 602: Si alguno cazare en tierras ajenas sin permiso del dueño,
+- Artículo 603: Se entiende que el cazador o pescador se apodera del
+- Artículo 604: Si el animal herido muriese en tierras ajenas donde no
+- Artículo 605: Los animales feroces que escapen del encierro en que los
+- Artículo 606: Los animales no domésticos y peces que de su respectivo
+- Artículo 607: El propietario de un enjambre de abejas tendrá derecho a
+- Artículo 608: Los animales sin marca alguna que se encuentren en una
+- Artículo 609: Los animales sin marca que se encuentren en tierras de
+- Artículo 610: Los animales domésticos, que nacen y se crían ordinariamente bajo
+- Artículo 611: El ejercicio de la caza y la pesca se sujetará a los reglamentos sobre la materia
+- Artículo 612: Es poseedor el que ejerce sobre un bien todas o
+- Artículo 613: El poseedor temporal en virtud de un derecho es poseedor
+- Artículo 614: No es poseedor quien ejerce el poder sobre la cosa
+- Artículo 615: Tampoco es poseedor el que tiene la cosa o disfruta
+- Artículo 616: Sólo pueden ser objeto de posesión los bienes corporales y
+- Artículo 617: La posesión da al que la tiene, la presunción de
+- Artículo 618: La posesión continúa de derecho en la persona del sucesor
+- Artículo 619: La posesión actual y la anterior hacen presumir la posesión
+- Artículo 620: Para que la posesión produzca el dominio se necesita que
+- Artículo 621: Es justo título para la usucapión, el que siendo traslativo
+- Artículo 622: La buena fe del poseedor consiste en la creencia de
+- Artículo 623: La buena fe dura mientras las circunstancias permiten al poseedor
+- Artículo 624: El poseedor de buena fe que haya adquirido la posesión
+- Artículo 625: Se entiende percibidos los frutos naturales desde que se separan o levantan
+- Artículo 626: El poseedor debe justificar el importe de los gastos a
+- Artículo 627: Son gastos necesarios los que están prescritos por la ley
+- Artículo 628: Es poseedor de mala fe el que entra a la
+- Artículo 629: El poseedor de mala fe está obligado a la devolución
+- Artículo 630: Existe discontinuidad en la posesión, cuando la cosa poseída se
+- Artículo 631: Es posesión violenta la que se adquiere por la fuerza
+- Artículo 632: Posesión pública es la que se disfruta de manera que
+- Artículo 633: Tratándose de bienes inmuebles, la posesión por diez años, con
+- Artículo 634: Las diligencias de titulación supletoria deberán sujetarse al procedimiento que
+- Artículo 635: Sólo los guatemaltecos de nacimiento pueden obtener titulación supletoria de
+- Artículo 636: Los inmuebles situados dentro de las reservas del Estado no
+- Artículo 637: La posesión registrada de un inmueble, una vez consumado el
+- Artículo 638: Una misma cosa no puede ser poseída por varias personas
+- Artículo 639: El que hubiere perdido la posesión de una cosa mueble
+- Artículo 640: Si el actual poseedor de la cosa sustraída o perdida,
+- Artículo 641: La posesión de la herencia se adquiere desde el momento
+- Artículo 642: Pueden adquirir la propiedad por usucapión, todas las personas capaces
+- Artículo 643: Son susceptibles de prescripción todas las cosas que están en
+- Artículo 644: Los que tienen capacidad para enajenar, pueden renunciar la prescripción
+- Artículo 645: Los acreedores, y cualquiera otra persona interesada en hacer valer
+- Artículo 646: El que posee a nombre de otro no puede adquirir
+- Artículo 647: Se dice mudada legalmente la causa de la posesión cuando
+- Artículo 648: Si varias personas poseen en común alguna cosa, no puede
+- Artículo 649: El que alega la prescripción, debe probar la existencia del
+- Artículo 650: La prescripción una vez perfeccionada, produce el dominio de la
+- Artículo 651: Salvo disposiciones especiales, el dominio sobre bienes inmuebles y demás
+- Artículo 652: No corre la prescripción
+- Artículo 653: La prescripción se interrumpe
+- Artículo 654: El efecto de la interrupción, es inutilizar, para la prescripción,
+- Artículo 655: Los frutos naturales y civiles pertenecen al propietario de la
+- Artículo 656: Son frutos naturales las producciones espontáneas de la tierra, las
+- Artículo 657: No se conceptúan frutos naturales sino los que están manifiestos,
+- Artículo 658: Lo que se une o se incorpora a una cosa
+- Artículo 659: Toda construcción, siembra, plantación u obra verificada sobre o debajo
+- Artículo 660: El propietario del suelo que ha hecho construcciones, plantaciones u
+- Artículo 661: El dueño del terreno en que se edificare, sembrare o
+- Artículo 662: El que de mala fe edifica, planta o siembra en
+- Artículo 663: El dueño del terreno en que se haya edificado de
+- Artículo 664: Cuando haya mala fe, no sólo por parte del que
+- Artículo 665: Se entiende que hay mala fe de parte del edificador,
+- Artículo 666: Se entiende haber mala fe por parte del dueño, siempre
+- Artículo 667: Si los materiales, plantas o semillas pertenecen a un tercero
+- Artículo 668: No tendrá lugar lo dispuesto en el artículo anterior, si
+- Artículo 669: Son de dominio público los terrenos que se unen a
+- Artículo 670: Son propiedad de la nación las islas ya formadas o
+- Artículo 671: Es de dominio público lo que el mar arroje y
+- Artículo 672: Los terrenos que fuesen accidentalmente inundados por las aguas de
+- Artículo 673: Los cauces de los ríos que queden abandonados por variar
+- Artículo 674: Cuando en un río navegable o flotable, variando naturalmente de
+- Artículo 675: Los cauces públicos que queden en seco a consecuencia de
+- Artículo 676: Cuando la corriente de un arroyo, torrente o río segrega
+- Artículo 677: Si la porción conocida de terreno segregado de una ribera
+- Artículo 678: Las islas que, por sucesiva acumulación de arrastres superiores, se
+- Artículo 679: Pertenece a los dueños de los terrenos confinantes con los
+- Artículo 680: Cualquiera puede recoger y salvar los animales, maderas, frutos, muebles
+- Artículo 681: Las brozas, ramas y leñas que vayan flotando en las
+- Artículo 682: Los árboles arrancados y transportados por la corriente de las
+- Artículo 683: Los objetos sumergidos en los cauces públicos siguen perteneciendo a
+- Artículo 684: Los dueños de predios lindantes con cauces públicos, tienen libertad
+- Artículo 685: Los dueños de lagunas o terrenos pantanosos y encharcadizos, que
+- Artículo 686: Cuando dos cosas muebles pertenecientes a dueños distintos, se unen
+- Artículo 687: Si no pudiere hacerse la calificación conforme a la regla
+- Artículo 688: En la pintura, escultura y bordado; en los escritos, impresos,
+- Artículo 689: Cuando las cosas unidas pueden separarse sin detrimento, y subsistir
+- Artículo 690: Cuando las cosas no pueden separarse sin que la que
+- Artículo 691: Cuando el dueño de la cosa accesoria es el que
+- Artículo 692: Si el dueño de la cosa principal es el que
+- Artículo 693: Si la incorporación se hace por cualquiera de los dueños,
+- Artículo 694: Siempre que el dueño de la materia empleada tenga derecho
+- Artículo 695: Si se mezclan dos cosas de igual o diferente especie
+- Artículo 696: Si por voluntad de uno solo, pero con buena fe,
+- Artículo 697: El que de mala fe hace la mezcla o confusión,
+- Artículo 698: El que de buena fe empleó materia ajena en todo
+- Artículo 699: Cuando el mérito artístico de la obra sea inferior en
+- Artículo 700: Si la nueva especie se hizo de mala fe, el
+- Artículo 701: La mala fe, en los casos de mezcla o confusión,
+- Artículo 702: Cuando la cosa se haga común entre los propietarios de
+- Artículo 703: Pertenecen al usufructuario los frutos naturales y civiles que los
+- Artículo 704: El usufructo se constituye por contrato o por acto de última voluntad
+- Artículo 705: El usufructo puede constituirse por tiempo fijo, vitalicio, puramente o
+- Artículo 706: Cuando en la constitución del usufructo no se fije tiempo
+- Artículo 707: Si se constituye el usufructo a favor de varias personas
+- Artículo 708: Los acreedores del usufructuario pueden embargar los productos del usufructo
+- Artículo 709: Los frutos naturales pendientes al tiempo de comenzar el usufructo,
+- Artículo 710: Los frutos civiles pertenecen al usufructuario día por día
+- Artículo 711: El usufructuario de cosas muebles que se gastan y deterioran
+- Artículo 712: El usufructo de una heredad se extiende a sus bosques
+- Artículo 713: Si el usufructo comprende cosas que no pueden usarse sin
+- Artículo 714: Si el usufructo se constituye sobre capitales puestos a rédito,
+- Artículo 715: El usufructuario puede gozar del aumento que sobrevenga por accesión
+- Artículo 716: El usufructuario puede gozar por sí mismo de la cosa
+- Artículo 717: El usufructuario no tiene derecho a que se le abonen
+- Artículo 718: Cedido el usufructo a un tercero, el cedente y el
+- Artículo 719: El usufructuario no puede constituir servidumbres perpetuas sobre la finca
+- Artículo 720: El usufructuario tomará las cosas en el estado en que
+- Artículo 721: El usufructuario debe garantizar el buen uso de su derecho,
+- Artículo 722: Si el usufructuario no presta garantía en los casos en
+- Artículo 723: También podrá el propietario, si lo prefiere, mientras el usufructuario
+- Artículo 724: El retardo en dar garantía no priva al usufructuario del
+- Artículo 725: El usufructuario tiene la obligación de dar garantía aun cuando
+- Artículo 726: El usufructuario debe hacer las reparaciones ordinarias indispensables para la
+- Artículo 727: Las reparaciones extraordinarias serán a cargo del propietario
+- Artículo 728: La omisión del aviso oportuno al propietario, hace responsable al
+- Artículo 729: Si el propietario hiciere las reparaciones extraordinarias, tendrá derecho a
+- Artículo 730: Las disposiciones de los artículos que preceden se aplican también
+- Artículo 731: Cuando el usufructo sea a título gratuito, el usufructuario está
+- Artículo 732: Si la finca se embarga o vende judicialmente para el
+- Artículo 733: El usufructuario de un patrimonio, o de una parte del
+- Artículo 734: Si los derechos del propietario son perturbados por un tercero,
+- Artículo 735: Los gastos, costas y condenas de los pleitos sostenidos con
+- Artículo 736: Si el pleito interesa al mismo tiempo al dueño y
+- Artículo 737: Si el usufructo está constituido sobre animales y éstos perecen
+- Artículo 738: El usufructo se extingue
+- Artículo 739: También puede cesar el usufructo por el abuso que el
+- Artículo 740: Si el usufructo estuviere constituido sobre una finca de la
+- Artículo 741: El impedimento temporal, por caso fortuito o fuerza mayor, no
+- Artículo 742: El usufructo concedido por el tiempo que tarde un tercero
+- Artículo 743: Si el usufructuario concurriere con el propietario al seguro del
+- Artículo 744: Si la cosa usufructuada fuere expropiada por causa de utilidad
+- Artículo 745: El uso da derecho de servirse de cosa ajena o
+- Artículo 746: La habitación se limita a lo que sea necesario para
+- Artículo 747: Los derechos de uso y habitación se regulan por el título que los constituye
+- Artículo 748: Los derechos de uso y habitación no se pueden enajenar, gravar ni arrendar
+- Artículo 749: Para gozar de los derechos de uso y habitación, debe
+- Artículo 750: Los derechos de uso y habitación se establecen y se
+- Artículo 751: Si quien tiene el uso de un fundo tomare todos
+- Artículo 752: Servidumbre es el gravamen impuesto sobre un predio para uso
+- Artículo 753: La servidumbre consiste en no hacer o en tolerar
+- Artículo 754: Las servidumbres son continuas o discontinuas, aparentes o no aparentes
+- Artículo 755: Las servidumbres son inseparables del inmueble a que activa o
+- Artículo 756: Las servidumbres son indivisibles
+- Artículo 757: Las servidumbres se derivan de la situación natural de los
+- Artículo 758: Las servidumbres que tienen por objeto el interés de los
+- Artículo 759: Al constituirse una servidumbre, se entienden concedidos todos los medios
+- Artículo 760: Puede imponerse la servidumbre forzosa de acueducto, para la conducción
+- Artículo 761: El dueño del terreno sobre que trate de imponerse la
+- Artículo 762: Cuando un terreno de regadío que recibe el agua por
+- Artículo 763: La servidumbre forzosa de acueducto podrá constituirse
+- Artículo 764: La servidumbre forzosa de acueducto puede establecerse temporal o
+- Artículo 765: Si la servidumbre fuese temporal, se abonará previamente al dueño
+- Artículo 766: Serán de cuenta del que haya promovido y obtenga la
+- Artículo 767: Al establecerse la servidumbre forzosa de acueducto se fijará, en
+- Artículo 768: A la servidumbre forzosa de acueducto es inherente el derecho
+- Artículo 769: Si el acueducto atravesare vías públicas o particulares, de cualquiera
+- Artículo 770: Cuando el dueño de un acueducto que atraviese tierras ajenas,
+- Artículo 771: El dueño de un acueducto podrá fortificar sus márgenes con
+- Artículo 772: La servidumbre de acueducto no obsta para que el dueño
+- Artículo 773: El dueño del predio sirviente podrá construir sobre el acueducto,
+- Artículo 774: En toda acequia o acueducto, el agua, el cauce, los
+- Artículo 775: Nadie podrá en los casos y condiciones especificados en los
+- Artículo 776: La concesión de la servidumbre de acueducto sobre predios ajenos,
+- Artículo 777: Las servidumbres urbanas de acueducto, canal, puente, cloaca, sumidero y
+- Artículo 778: En los mismos casos que la servidumbre de acueducto, puede
+- Artículo 779: Decretada la servidumbre forzosa de estribo de presa, se abonará
+- Artículo 780: El que para dar riego a su heredad o mejorarla
+- Artículo 781: Las servidumbres forzosas de abrevadero y de saca de agua,
+- Artículo 782: No se impondrán estas servidumbres sobre los pozos ordinarios, las
+- Artículo 783: Las servidumbres de abrevadero y de saca de agua llevan
+- Artículo 784: Son aplicables a las concesiones de esta clase de servidumbres,
+- Artículo 785: Los dueños de predios sirvientes podrán variar la dirección de
+- Artículo 786: El propietario de un predio enclavado entre otros ajenos que
+- Artículo 787: Se deberá siempre una indemnización equivalente al valor del terreno
+- Artículo 788: La acción para reclamar esa indemnización es prescriptible; pero, aunque
+- Artículo 789: El dueño del predio sirviente tiene el derecho de señalar
+- Artículo 790: Si hubiere varios predios por donde pueda darse el paso,
+- Artículo 791: En la servidumbre de paso, el ancho de éste será
+- Artículo 792: Si un fundo queda cerrado por todas partes, por causa
+- Artículo 793: Si obtenida la servidumbre de paso, deja de ser indispensable
+- Artículo 794: Cuando la servidumbre de paso tenga por objeto un servicio
+- Artículo 795: Todo propietario debe permitir la entrada y paso por su
+- Artículo 796: Cuando para establecer comunicaciones telefónicas particulares entre dos o
+- Artículo 797: Las servidumbres provenientes de la conducción de energía eléctrica para
+- Artículo 798: Cuando un predio rústico o urbano se encuentre enclavado en
+- Artículo 799: El ejercicio y extensión de las servidumbres establecidas por la
+- Artículo 800: Si fueren varios los propietarios de un predio, no se
+- Artículo 801: Si fueren varios los propietarios, y uno solo de ellos
+- Artículo 802: Los que sólo tienen dominio resoluble, como aquel a quien
+- Artículo 803: El dueño de un fundo hipotecado puede constituir servidumbre; pero
+- Artículo 804: Puede adquirirse la servidumbre en favor de un fundo por
+- Artículo 805: Las servidumbres continuas y aparentes se adquieren por cualquier título
+- Artículo 806: Las servidumbres continuas no aparentes, y las discontinuas, sean o
+- Artículo 807: Al que pretenda tener derecho a una servidumbre, toca probar,
+- Artículo 808: La falta de títulos constitutivos de las servidumbres que no
+- Artículo 809: El dueño del predio dominante debe hacer a su costa
+- Artículo 810: El dueño del predio sirviente no podrá menoscabar de modo
+- Artículo 811: Si el lugar primitivamente destinado para el uso de una
+- Artículo 812: El cambio de sitio para ejercicio de una servidumbre puede
+- Artículo 813: El dueño del predio sirviente puede ejecutar las obras que
+- Artículo 814: Si de la ejecución de dichas obras se siguiere algún
+- Artículo 815: Si el dueño del predio dominante se opone a las
+- Artículo 816: Cualquiera duda sobre el uso y extensión de la servidumbre,
+- Artículo 817: Las servidumbres voluntarias se extinguen
+- Artículo 818: Si el predio dominante pertenece a varios dueños pro indiviso,
+- Artículo 819: Si entre los propietarios hubiere alguno contra quien por leyes
+- Artículo 820: Las servidumbres legales establecidas por utilidad pública o comunal, se
+- Artículo 821: Los aprovechamientos comunes de las aguas públicas y las concesiones
+- Artículo 822: La hipoteca es un derecho real que grava un bien
+- Artículo 823: La hipoteca afecta únicamente los bienes sobre que se impone,
+- Artículo 824: La constitución de la hipoteca da derecho al acreedor para
+- Artículo 825: La hipoteca es indivisible y como tal, subsiste íntegra sobre
+- Artículo 826: El deudor tiene el derecho irrenunciable de pedir al acreedor
+- Artículo 827: Cuando se hipotequen varias fincas a la vez por un
+- Artículo 828: Si la parte de crédito pagado se puede aplicar a
+- Artículo 829: El que hipotecare un bien sobre el cual tuviere un
+- Artículo 830: La hipoteca se extiende
+- Artículo 831: En caso de indemnización, los acreedores hipotecarios harán valer sus
+- Artículo 832: El pago de las indemnizaciones deberá hacerlo el juez según
+- Artículo 833: Si la indemnización por expropiación forzosa o por daños y
+- Artículo 834: Los bienes de una finca sobre los cuales puede constituirse
+- Artículo 835: Sólo puede hipotecar el que puede enajenar, y únicamente pueden
+- Artículo 836: El dueño de los bienes gravados con hipoteca podrá siempre
+- Artículo 837: El predio común no puede ser hipotecado sino con el
+- Artículo 838: No podrán hipotecarse
+- Artículo 839: La hipoteca del edificio o parte del edificio construido en
+- Artículo 840: El edificio organizado en el régimen de propiedad horizontal puede
+- Artículo 841: La constitución y aceptación de la hipoteca deben ser expresas
+- Artículo 842: Si se constituyeren hipotecas y otras garantías, deberá determinarse la
+- Artículo 843: No podrán unificarse en el registro dos o más fincas
+- Artículo 844: La hipoteca constituida en garantía de una obligación que devengue
+- Artículo 845: Si la garantía ya no fuere suficiente por haber disminuido
+- Artículo 846: Los bienes rematados por ejecución de un acreedor hipotecario, pasarán
+- Artículo 847: También tiene derecho el rematario o adjudicatario a que se
+- Artículo 848: Los bienes inmuebles rematados en virtud de ejecución no hipotecaria,
+- Artículo 849: Después de los comuneros, los acreedores hipotecarios por su orden,
+- Artículo 850: Del precio que se obtenga en la venta judicial de
+- Artículo 851: Si hubieren sido varias las ejecuciones, los pagos a que
+- Artículo 852: El crédito garantizado con hipoteca puede subhipotecarse en todo o
+- Artículo 853: La subhipoteca deberá notificarse al deudor para que pueda inscribirse
+- Artículo 854: Si el crédito estuviere subhipotecado o anotado, el deudor deberá
+- Artículo 855: Si la finca pasare en propiedad al acreedor hipotecario, la
+- Artículo 856: La obligación garantizada con hipoteca prescribirá a los diez años
+- Artículo 857: Puede constituirse hipoteca en garantía de crédito en cuenta corriente,
+- Artículo 858: La hipoteca constituida para garantizar un crédito abierto con limitación
+- Artículo 859: Puede constituirse hipoteca en garantía de obligaciones futuras a favor
+- Artículo 860: Puede constituirse hipoteca para garantizar un crédito representado por
+- Artículo 861: Si son varios los inmuebles hipotecados, todos ellos garantizarán
+- Artículo 862: Las propiedades que estén pro indiviso y aquellas en que
+- Artículo 863: No se admitirán en garantía las propiedades que se encuentren
+- Artículo 864: Los bancos de crédito territorial podrán emitir cédulas o bonos
+- Artículo 865: La hipoteca de cédulas se hará constar en escritura pública
+- Artículo 866: Verificada la inscripción de la hipoteca en el Registro, se emitirán las cédulas
+- Artículo 867: El monto de la emisión de cédulas hipotecarias no puede
+- Artículo 868: Las cédulas contendrán
+- Artículo 869: Si el crédito devenga intereses y éstos no se hubieren
+- Artículo 870: Cada cupón contendrá
+- Artículo 871: Las cédulas y los cupones se redactarán en español, irán
+- Artículo 872: Las cédulas y los cupones vencidos son títulos que aparejan
+- Artículo 873: Si la finca hipotecada desmejorare él valor y se tema
+- Artículo 874: Si el poseedor de la finca hipotecada no la cuidare
+- Artículo 875: Cuando el precio del remate no alcance a cubrir la
+- Artículo 876: Las cédulas o cupones vencidos que no se presenten para
+- Artículo 877: La reposición de las cédulas o bonos se sujetará a
+- Artículo 878: La hipoteca de cédulas se cancelará por uno de los medios siguientes
+- Artículo 879: Las disposiciones de la hipoteca común son aplicables a la
+- Artículo 880: La prenda es un derecho real que grava bienes muebles
+- Artículo 881: La prenda afecta únicamente los bienes sobre que se impone,
+- Artículo 882: El contrato de prenda da al acreedor el derecho de
+- Artículo 883: Un objeto puede darse en prenda a varias personas sucesivamente,
+- Artículo 884: La prenda debe constar en escritura pública o documento privado,
+- Artículo 885: Los bienes pignorados, al constituirse la garantía, deberán ser depositados
+- Artículo 886: La prenda de los títulos nominativos se constituirá por medio
+- Artículo 887: Siempre que la prenda fuere un crédito, el depositario estará
+- Artículo 888: Cuando la garantía consista en facturas por cobrar, el depositario
+- Artículo 889: Si el bien pignorado no pertenece al deudor sino a
+- Artículo 890: El deudor está obligado al saneamiento de la cosa dada
+- Artículo 891: El deudor no podrá reclamar la restitución de la prenda
+- Artículo 892: Los bienes dados en prenda no se podrán usar sin
+- Artículo 893: Si el depositario abusare de la prenda será responsable en
+- Artículo 894: El cambio de acreedor no altera las condiciones del contrato
+- Artículo 895: Los frutos de la cosa empeñada pertenecen al dueño de
+- Artículo 896: Si se perdiere o destruyere la prenda, será pagada por
+- Artículo 897: Cuando la pérdida fuere por accidente o caso fortuito acaecido
+- Artículo 898: Si la cosa dada en prenda se deteriora o disminuye
+- Artículo 899: El deudor puede oponerse a la venta y obtener la
+- Artículo 900: También puede el deudor solicitar la venta en igual forma,
+- Artículo 901: Cuando fueren varias las cosas dadas en prenda y su
+- Artículo 902: Las indemnizaciones relativas a los bienes pignorados quedan afectas al
+- Artículo 903: Respecto de los montes de piedad y demás establecimientos autorizados
+- Artículo 904: Puede constituirse prenda con independencia de los inmuebles a que
+- Artículo 905: Aunque la finca estuviere hipotecada, podrán pignorarse los bienes a
+- Artículo 906: Sólo la cosecha pendiente podrá pignorarse, pero cuando su producto
+- Artículo 907: El acreedor prendario tiene preferencia sobre cualquier otro acreedor, en
+- Artículo 908: Puede constituirse nuevo gravamen sobre bienes ya pignorados, o darse
+- Artículo 909: En la prenda sobre bienes fungibles podrá convenirse que los
+- Artículo 910: Los fondos que se obtengan con prenda agraria, si hubiere
+- Artículo 911: Si para obtener nueva maquinaria, vehículos o semovientes destinados al
+- Artículo 912: La prenda agraria deberá inscribirse en el Registro de Inmuebles
+- Artículo 913: Puede constituirse prenda en garantía de obligaciones futuras a favor
+- Artículo 914: Los bienes dados en prenda podrán ser vendidos por el
+- Artículo 915: El acreedor podrá por si o por medio de un
+- Artículo 916: Las disposiciones de la prenda común y de la hipoteca
+
+### [03-libro-tercero-de-la-sucesion-hereditaria.md](03-libro-tercero-de-la-sucesion-hereditaria.md) — LIBRO TERCERO DE LA SUCESIÓN HEREDITARIA
+
+**LIBRO TERCERO DE LA SUCESIÓN HEREDITARIA**
+**TÍTULO I DE LA SUCESIÓN EN GENERAL**
+**CAPÍTULO I DISPOSICIONES GENERALES**
+**CAPÍTULO II DE LAS INCAPACIDADES PARA SUCEDER**
+**CAPÍTULO III REPRESENTACIÓN HEREDITARIA**
+**TÍTULO II DE LA SUCESIÓN TESTAMENTARIA**
+**CAPÍTULO I DISPOSICIONES GENERALES**
+**CAPÍTULO II DE LA FORMA DE LOS TESTAMENTOS**
+**CAPÍTULO III REVOCACIÓN, NULIDAD, FALSEDAD Y CADUCIDAD DE LAS DISPOSICIONES TESTAMENTARIAS**
+**CAPÍTULO IV HERENCIA CONDICIONAL Y A TERMINO**
+**CAPÍTULO V LEGADOS**
+**CAPÍTULO VI DE LA ACEPTACIÓN Y DE LA RENUNCIA DE LA HERENCIA**
+**CAPÍTULO VII ALBACEAS**
+**TÍTULO III DE LA SUCESIÓN INTESTADA**
+**CAPÍTULO I DISPOSICIONES GENERALES**
+**CAPÍTULO II ORDEN DE SUCESIÓN INTESTADA**
+**CAPÍTULO III PARTICIÓN DE BIENES HEREDITARIOS**
+**CAPÍTULO IV EFECTOS DE LA PARTICIÓN**
+**CAPÍTULO V RESCISIÓN Y NULIDAD DE LA PARTICIÓN**
+
+- Artículo 917: La sucesión por causa de muerte se realiza por la
+- Artículo 918: Los derechos a la sucesión de una persona se transmiten
+- Artículo 919: La asignación a título universal se llama herencia, la asignación
+- Artículo 920: El heredero sólo responde de las deudas y cargas de
+- Artículo 921: Cuando toda la herencia se distribuya en legados, los legatarios
+- Artículo 922: Cada heredero puede disponer del derecho que tiene en la
+- Artículo 923: La capacidad para suceder se rige por la ley del
+- Artículo 924: Son incapacidades para suceder como herederos o legatarios, por causa
+- Artículo 925: Las incapacidades enumeradas en el artículo anterior no se aplican
+- Artículo 926: Son incapaces para suceder por testamento
+- Artículo 927: La indignidad del padre o de la madre o de
+- Artículo 928: Sólo puede deducirse acción, para declarar la indignidad del heredero,
+- Artículo 929: Derecho de representación hereditaria, es el que tienen los descendientes
+- Artículo 930: En la línea colateral corresponde la representación solamente a los
+- Artículo 931: No hay representación en la línea ascendiente ni de ningún
+- Artículo 932: Siempre que se herede por representación en la línea recta
+- Artículo 933: Las disposiciones de este capítulo rigen para la sucesión intestada
+- Artículo 934: Toda persona capaz civilmente puede disponer de sus bienes por
+- Artículo 935: El testamento es un acto puramente personal y de carácter
+- Artículo 936: La libertad de testar sólo tiene por límite el derecho
+- Artículo 937: Queda prohibido el contrato de sucesión recíproca, entre cónyuges o
+- Artículo 938: Se prohíbe que dos o más personas otorguen testamento en un mismo acto
+- Artículo 939: Las cédulas o papeles a que se refiere el testador
+- Artículo 940: Toda disposición testamentaria deberá entenderse en el sentido literal de
+- Artículo 941: El hijo póstumo o el nacido después de hecho el
+- Artículo 942: La disposición redactada a favor de parientes del testador, en
+- Artículo 943: Las donaciones por causa de muerte se rigen por las
+- Artículo 944: En el fideicomiso instituido por testamento, la institución de crédito
+- Artículo 945: Están incapacitados para testar
+- Artículo 946: No es heredero ni legatario el instituido por error, cuando
+- Artículo 947: La omisión de la institución de heredero en un testamento
+- Artículo 948: El testador que nombre dos o más personas como sus
+- Artículo 949: Cuando reunidas las porciones que asignó el testador a sus
+- Artículo 950: Si el testador señala todas las porciones que deja a
+- Artículo 951: Designada en el testamento parte determinada de la herencia para
+- Artículo 952: Salvo lo dispuesto por el testador, los bienes adjudicados por
+- Artículo 953: Si la vacancia se produjera por la no aceptación de
+- Artículo 954: Los testamentos en cuanto a su forma, son comunes y especiales
+- Artículo 955: El testamento común abierto deberá otorgarse en escritura pública, como
+- Artículo 956: El testador puede entregar al notario la minuta de sus
+- Artículo 957: En el testamento del ciego debe intervenir un testigo más
+- Artículo 958: Si un sordo quiere hacer testamento abierto, deberá leer él
+- Artículo 959: En el testamento cerrado se observarán las solemnidades pertinentes
+- Artículo 960: No pueden hacer testamento cerrado
+- Artículo 961: Los que no pueden hablar, pero sí escribir, podrán otorgar
+- Artículo 962: Autorizado el testamento cerrado, el notario lo entregará al testador,
+- Artículo 963: El testador podrá conservar en su poder el testamento cerrado,
+- Artículo 964: El notario o la persona que tenga en su poder
+- Artículo 965: Los militares en campaña, rehenes, prisioneros y demás individuos empleados
+- Artículo 966: El testamento otorgado con arreglo al artículo anterior, deberá ser
+- Artículo 967: Los testamentos abiertos o cerrados de los que vayan a
+- Artículo 968: El testamento del contador del buque de guerra y del
+- Artículo 969: Los testamentos abiertos, hechos en alta mar, serán custodiados por
+- Artículo 970: En el testamento hecho en el mar, es nula toda
+- Artículo 971: Los que se hallen en lugar incomunicado por motivo de
+- Artículo 972: Si el testador se halla preso podrá en caso de
+- Artículo 973: Los testamentos especiales a que se refieren los artículos anteriores,
+- Artículo 974: Los guatemaltecos podrán testar fuera del territorio nacional, sujetándose a
+- Artículo 975: No será válido en Guatemala el testamento mancomunado que los
+- Artículo 976: También podrán los guatemaltecos que se encuentran en país extranjero
+- Artículo 977: Es nulo el testamento que se otorga sin la observancia
+- Artículo 978: Es anulable el testamento otorgado con violencia, dolo o fraude
+- Artículo 979: El que de algún modo ejerza coacción sobre el testador
+- Artículo 980: Incurre también en la pena del artículo anterior quien impida
+- Artículo 981: Si el testamento posterior fuere declarado nulo o falso, subsistirá él anterior
+- Artículo 982: El testamento no puede ser revocado en todo ni en
+- Artículo 983: Todo testamento queda revocado por el otorgamiento de otro posterior
+- Artículo 984: Cuando se ha otorgado un testamento dando expresamente por causa
+- Artículo 985: Por la enajenación que haga el testador del todo o
+- Artículo 986: La donación o legado de un crédito hecho en testamento,
+- Artículo 987: No produce efecto el testamento en cuanto a la institución
+- Artículo 988: Caduca la disposición testamentaria en que se deja algo bajo
+- Artículo 989: No caduca la disposición testamentaria si el testador ha nombrado
+- Artículo 990: No caduca la herencia ni el legado que se deja
+- Artículo 991: La disposición testamentaria de una cosa específica, en favor de
+- Artículo 992: En todos los casos en que caduque o pierda su
+- Artículo 993: Las disposiciones testamentarias podrán otorgarse bajo condición, haciendo
+- Artículo 994: La condición de no enajenar o no gravar los bienes,
+- Artículo 995: Se tendrá por no puesta la condición de no casarse;
+- Artículo 996: Si el heredero o legatario fueren instituidos bajo condición suspensiva,
+- Artículo 997: La administración de que habla el artículo anterior, se confiará
+- Artículo 998: Será válida la designación de día o tiempo en que
+- Artículo 999: En la herencia o legado conferidos desde día determinado, los
+- Artículo 1000: Si el testador instituye heredero o legatario hasta cierto día
+- Artículo 1001: Los bienes y frutos de que habla el artículo anterior,
+- Artículo 1002: El testador puede disponer de una cosa, o de una
+- Artículo 1003: Legatario es la persona a quien se da algo por
+- Artículo 1004: Si toda la herencia se distribuye en legados, se prorratearán
+- Artículo 1005: No tiene efecto el legado de una cosa en especie,
+- Artículo 1006: En el legado de una cosa indeterminada, comprendida en un
+- Artículo 1007: El legado de un crédito contra tercero o el de
+- Artículo 1008: En los legados remuneratorios, se observarán las reglas sobre donaciones
+- Artículo 1009: El legado hecho a un acreedor tendrá efecto sin perjuicio
+- Artículo 1010: Se acepta el legado expresamente, cuando se pide; y tácitamente,
+- Artículo 1011: Si el legado consiste en una pensión o renta vitalicia,
+- Artículo 1012: Si entre varios herederos ninguno ha sido encargado particularmente de
+- Artículo 1013: Si la obligación de pagar el legado se ha impuesto
+- Artículo 1014: La cosa legada se entregará con sus accesorios y en
+- Artículo 1015: Los gastos necesarios para la entrega del legado, serán a
+- Artículo 1016: Si la cosa legada estuviere gravada con una pensión, servidumbre
+- Artículo 1017: Si la cosa legada estuviere empeñada por una obligación de
+- Artículo 1018: Desde que pase un año del fallecimiento del testador, se
+- Artículo 1019: Al entrar el heredero en posesión de la herencia, tendrán
+- Artículo 1020: En todo caso se cumplirá la disposición del testador en
+- Artículo 1021: El legatario que muera antes que el testador, no adquiere
+- Artículo 1022: No hay derecho de acrecer entre los legatarios, si el
+- Artículo 1023: Distribuida en legados toda la herencia, el heredero instituido, si
+- Artículo 1024: Si en el testamento se hubiere legado al heredero alguna
+- Artículo 1025: Las reglas establecidas con respecto a la herencia para dos
+- Artículo 1026: La aceptación de la herencia puede ser expresa o tácita
+- Artículo 1027: El heredero acepta expresamente la herencia, manifestándolo al juez, o
+- Artículo 1028: Acepta el heredero tácitamente, entrando en posesión de la herencia
+- Artículo 1029: La herencia instituida a favor de personas jurídicas, menores e
+- Artículo 1030: La aceptación de la herencia no puede hacerse condicional ni parcialmente
+- Artículo 1031: El término para aceptar la herencia es de seis meses
+- Artículo 1032: Una vez aceptada la herencia, el heredero es propietario de
+- Artículo 1033: Pueden renunciar la herencia y legados los que tengan la
+- Artículo 1034: El término para renunciar la herencia es el mismo que el de la aceptación
+- Artículo 1035: La renuncia de la herencia solamente, no priva al que
+- Artículo 1036: El acreedor del heredero o legatario que renuncia a la
+- Artículo 1037: El que es llamado a una misma herencia por testamento
+- Artículo 1038: Cuando alguno tuviere interés en que el heredero declare si
+- Artículo 1039: Si el heredero renuncia la herencia en perjuicio de sus
+- Artículo 1040: El que deba entrar a la posesión de la herencia
+- Artículo 1041: Albacea o ejecutor testamentario, es la persona a quien el
+- Artículo 1042: Puede haber también albacea Judicial, por nombramiento de juez
+- Artículo 1043: Se nombrará albacea judicial sólo en los casos de renuncia,
+- Artículo 1044: Los herederos o el juez en su caso, pueden exigir garantía al albacea judicial
+- Artículo 1045: Incumbe a los herederos cumplir la voluntad del testador cuando
+- Artículo 1046: Incumbe también a los herederos ejecutar las disposiciones del testador,
+- Artículo 1047: Puede conferirse el albaceazgo a una o más personas para
+- Artículo 1048: Para ser albacea se necesita haber cumplido dieciocho años de
+- Artículo 1049: Ninguno está obligado a aceptar el cargo de albacea, pero
+- Artículo 1050: Las facultades y atribuciones de los albaceas, además de las
+- Artículo 1051: Cuando el testador haya instituido patrimonio familiar, el albacea, y
+- Artículo 1052: Si no hubiere en la herencia dinero bastante para hacer
+- Artículo 1053: Practicado el inventario, cuidará el albacea que se entreguen los
+- Artículo 1054: Mientras el albacea no sea removido ni haya declaratoria de
+- Artículo 1055: El cargo de albacea es meramente personal y no puede
+- Artículo 1056: No obstante lo prevenido en el artículo anterior, podrán los
+- Artículo 1057: Durante el ejercicio del albaceazgo, y mientras no estén aprobadas
+- Artículo 1058: El albacea, a quien el testador no haya fijado plazo,
+- Artículo 1059: Si el testador quisiere ampliar el plazo legal deberá señalar
+- Artículo 1060: Los herederos y legatarios podrán de común acuerdo, prorrogar el
+- Artículo 1061: Son nulas de pleno derecho las disposiciones por las que
+- Artículo 1062: Los gastos del albaceazgo se pagarán de la herencia
+- Artículo 1063: El albacea, si no fuere heredero o legatario, tendrá por
+- Artículo 1064: En la herencia desde día cierto, o desde que se
+- Artículo 1065: Los legatarios desde día cierto, o desde que se hayan
+- Artículo 1066: Por causa de negligencia, abuso o malversación pueden ser removidos
+- Artículo 1067: Termina el albaceazgo por la muerte, imposibilidad, renuncia o remoción
+- Artículo 1068: La sucesión intestada tiene lugar
+- Artículo 1069: En los casos de los incisos 3º y 4º del
+- Artículo 1070: Para reglar la sucesión intestada, la ley sólo considera los
+- Artículo 1071: En la sucesión intestada se hereda por derecho propio y
+- Artículo 1072: Los que suceden por derecho propio heredan por cabezas, es
+- Artículo 1073: Los que suceden por derecho de representación, heredan por estirpes,
+- Artículo 1074: Son llamados a la sucesión intestada, según las reglas que
+- Artículo 1075: En el caso de ser la sucesión parte intestada y
+- Artículo 1076: Los hijos, sean o no de matrimonio, heredan a sus padres por iguales partes
+- Artículo 1077: Si hubiere varios parientes de un mismo grado y alguno
+- Artículo 1078: La ley llama a la sucesión intestada, en primer lugar,
+- Artículo 1079: A falta de descendencia, sucederán los ascendientes más próximos y
+- Artículo 1080: A falta de los llamados a suceder, según el artículo
+- Artículo 1081: Lo dispuesto en los artículos anteriores se entenderá sin perjuicio
+- Artículo 1082: El cónyuge separado no tendrá parte alguna en la herencia
+- Artículo 1083: El cónyuge divorciado no tendrá parte alguna en la herencia
+- Artículo 1084: La sucesión de las personas que tienen legalizada su unión
+- Artículo 1085: Aprobados el inventario y la cuenta de administración, el albacea
+- Artículo 1086: Sólo puede suspenderse una partición, en virtud de convenio expreso
+- Artículo 1087: A ningún coheredero puede obligársele a permanecer pro indiviso en
+- Artículo 1088: Todo coheredero que tenga la libre disposición de sus bienes
+- Artículo 1089: Por los incapacitados y por los ausentes deben pedir la
+- Artículo 1090: Los herederos bajo condición, no pueden pedir la partición hasta
+- Artículo 1091: Los coherederos del heredero condicional pueden pedir la partición
+- Artículo 1092: La partición se considerará provisional en el caso del artículo
+- Artículo 1093: El legatario de parte alícuota de la herencia, puede pedir
+- Artículo 1094: El acreedor de un heredero o de un legatario de
+- Artículo 1095: También pueden pedirla los cesionarios, ya sea del heredero o
+- Artículo 1096: Si antes de hacerse la partición muere uno de los
+- Artículo 1097: Respecto de la partición de los bienes de un ausente,
+- Artículo 1098: El dueño de los bienes puede hacer la partición de
+- Artículo 1099: Al hacerse la partición de bienes, deben los herederos asegurar,
+- Artículo 1100: Si alguno de los herederos estuviere ausente y no tuviere
+- Artículo 1101: La proindivisión de bienes se regirá por las reglas de
+- Artículo 1102: Cuando los herederos son mayores de edad y no hay
+- Artículo 1103: Los herederos deben abonarse recíprocamente las rentas y frutos que
+- Artículo 1104: Las deudas contraídas durante la proindivisión serán pagadas
+- Artículo 1105: De los bienes que deja una persona a su fallecimiento se pagarán sus deudas
+- Artículo 1106: Los gastos de última enfermedad, de funerales y lutos se
+- Artículo 1107: Los gastos de la partición se rebajarán del fondo común;
+- Artículo 1108: La partición legalmente hecha, confiere a los coherederos la propiedad
+- Artículo 1109: Los coherederos están obligados recíprocamente a indemnizarse en caso de
+- Artículo 1110: La obligación de saneamiento sólo cesará en los casos siguientes
+- Artículo 1111: El que sufra la evicción será indemnizado por los coherederos,
+- Artículo 1112: La cuota que deberá pagarse al que pierda total o
+- Artículo 1113: Si alguno de los coherederos que debe Indemnizar estuviere insolvente,
+- Artículo 1114: Los que pagaren por el insolvente conservarán su acción contra
+- Artículo 1115: Si se adjudica como cobrable un crédito, los coherederos no
+- Artículo 1116: Por los créditos Incobrables adjudicados como tales, no hay responsabilidad
+- Artículo 1117: El heredero cuyos bienes hereditarios fueren embargados, o contra quien
+- Artículo 1118: Las particiones hechas extrajudicialmente sólo pueden ser rescindidas en los
+- Artículo 1119: Las particiones hechas judicialmente no pueden ser rescindidas sino en
+- Artículo 1120: La partición será anulable si se hubiere hecho con preterición
+- Artículo 1121: Si no hubiere mediado dolo o mala fe, o si
+- Artículo 1122: La partición hecha con un heredero falso, es nula en
+- Artículo 1123: Si hecha la partición aparecieren algunos bienes omitidos en ella,
+
+### [04-libro-cuarto-del-registro-de-la-propiedad.md](04-libro-cuarto-del-registro-de-la-propiedad.md) — LIBRO CUARTO DEL REGISTRO DE LA PROPIEDAD
+
+**LIBRO CUARTO DEL REGISTRO DE LA PROPIEDAD**
+**TÍTULO I DE LA INSCRIPCIÓN EN GENERAL**
+**CAPÍTULO I DE LOS TÍTULOS SUJETOS A INSCRIPCIÓN**
+**CAPÍTULO II DE LA FORMA Y EFECTOS DE LA INSCRIPCIÓN**
+**CAPÍTULO III DE LAS ANOTACIONES Y SUS EFECTOS**
+**CAPÍTULO IV DE LAS CANCELACIONES**
+**CAPÍTULO V CERTIFICACIONES DE REGISTRO**
+**TÍTULO II DE LAS INSCRIPCIONES ESPECIALES**
+**CAPÍTULO I DISPOSICIONES GENERALES**
+**CAPÍTULO II REGISTRO DE LA PRENDA AGRARIA**
+**CAPÍTULO III REGISTRO DE TESTAMENTOS Y DE DONACIONES POR CAUSA DE MUERTE**
+**CAPÍTULO IV REGISTRO DE LA PROPIEDAD HORIZONTAL**
+**CAPÍTULO V OTROS REGISTROS ESPECIALES**
+**TÍTULO III DE LOS REGISTROS Y DE LOS REGISTRADORES**
+**CAPÍTULO I ESTABLECIMIENTO DE INSPECCIÓN DE REGISTROS**
+**CAPÍTULO II LIBROS QUE DEBEN LLEVARSE EN EL REGISTRO.**
+**CAPÍTULO III DE LOS REGISTRADORES**
+**CAPÍTULO IV ERRORES EN LOS LIBROS Y SU RECTIFICACIÓN**
+
+- Artículo 1124: El registro de la Propiedad es una institución pública que
+- Artículo 1125: En el Registro se inscribirán
+- Artículo 1126: Se inscribirán asimismo en el Registro, los instrumentos o títulos
+- Artículo 1127: La inscripción en el Registro puede pedirse por cualquier persona
+- Artículo 1128: Si el documento presentado no fuere inscribible o careciere de
+- Artículo 1129: En ningún tribunal ni oficina pública se admitirán escrituras ni
+- Artículo 1130: La primera inscripción será la del título de propiedad o
+- Artículo 1131: Toda inscripción expresará
+- Artículo 1132: Todo documento se presentará por duplicado al registro
+- Artículo 1133: Cuando la finca corresponda por su situación a dos o
+- Artículo 1134: En las inscripciones relativas a un bien anteriormente inscrito, se
+- Artículo 1135: Cuando hubiere de inscribirse algún acto o contrato traslativo de
+- Artículo 1136: Las inscripciones hipotecarias y prendarias expresarán las condiciones a que
+- Artículo 1137: Las servidumbres se harán constar en la inscripción de la
+- Artículo 1138: El cumplimiento de las condiciones suspensivas, resolutorias o rescisorias que
+- Artículo 1139: Las inscripciones de las resoluciones judiciales a que se refieren
+- Artículo 1140: Si el inmueble perteneciere en común a varias personas, se
+- Artículo 1141: Entre dos o más inscripciones de una misma fecha y
+- Artículo 1142: Si se presentare el mismo día al Registro, despacho que
+- Artículo 1143: Si al hacerse una inscripción o anotación resultare del título
+- Artículo 1144: Los títulos supletorios inscritos, producirán los mismos efectos del título
+- Artículo 1145: La inscripción será nula cuando por omisión de alguna de
+- Artículo 1146: La inscripción no convalida los actos o contratos nulos según las leyes
+- Artículo 1147: Las acciones rescisorias o resolutorias no perjudicarán a tercero que
+- Artículo 1148: Únicamente perjudicará a tercero lo que aparezca inscrito o anotado
+- Artículo 1149: Podrán obtener anotación de sus respectivos derechos
+- Artículo 1150: Las anotaciones que procedan de orden judicial, en los casos
+- Artículo 1151: Las anotaciones que procedan de providencias judiciales no se suspenderán
+- Artículo 1152: El interesado en la anotación de un inmueble que no
+- Artículo 1153: El legatario de género o cantidad, no podrá exigir anotación
+- Artículo 1154: Si alguno de los legatarios fuere persona incierta, la anotación
+- Artículo 1155: El acreedor que obtenga anotación a su favor en el
+- Artículo 1156: La anotación preventiva no da preferencia a los legatarios entre
+- Artículo 1157: La anotación a favor del acreedor a la herencia o
+- Artículo 1158: Si antes de expirar el término de la anotación resultare
+- Artículo 1159: El legatario de rentas o pensiones podrá pedir, en cualquier
+- Artículo 1160: Si el legatario hubiere anotado su derecho, podrá pedir, en
+- Artículo 1161: Cuando se presente al Registro de la Propiedad un testamento
+- Artículo 1162: Cuando la anotación preventiva a que se refiere el inciso 5º
+- Artículo 1163: Los bienes inmuebles o derechos reales anotados podrán enajenarse o
+- Artículo 1164: El interesado que no estuviere conforme con la denegatoria, suspensión
+- Artículo 1165: La anotación preventiva pierde sus efectos a los treinta días
+- Artículo 1166: Toda anotación expresará
+- Artículo 1167: Las inscripciones se cancelarán en virtud del documento en que
+- Artículo 1168: La cancelación podrá hacerse parcial o totalmente
+- Artículo 1169: Podrá pedirse la cancelación total de las inscripciones y anotaciones
+- Artículo 1170: El registrador, a solicitud escrita de parte interesada, cancelará
+- Artículo 1171: Además de lo previsto en el inciso 3º
+- Artículo 1172: La anotación se cancelará, no sólo cuando se extinga el
+- Artículo 1173: Cuando se presente al registro un título traslativo de dominio
+- Artículo 1174: Toda cancelación contendrá los requisitos siguientes
+- Artículo 1175: El registrador, bajo su responsabilidad, suspenderá o denegará la cancelación
+- Artículo 1176: Será nula la cancelación en perjuicio de tercero
+- Artículo 1177: Cuando una cancelación se declare nula en virtud de causas
+- Artículo 1178: Cuando una finca tuviere quince o más inscripciones de dominio
+- Artículo 1179: La liberación o gravamen de los bienes inmuebles o derechos
+- Artículo 1180: Los registradores expedirán las certificaciones que se les pidan, relativas
+- Artículo 1181: Cuando se expidiere certificación de una inscripción cancelada, el registrador
+- Artículo 1182: Cuando el registrador dudare si está o no subsistente una
+- Artículo 1183: Las certificaciones pueden ser substituidas por copias fotográficas,
+- Artículo 1184: Cuando las certificaciones que expida el registrador no fueren conformes
+- Artículo 1185: En el registro de la Propiedad se llevarán por separado
+- Artículo 1186: Sin perjuicio de hacerse la inscripción en los libros especiales
+- Artículo 1187: Salvo disposiciones especiales, las reglas establecidas para la inscripción en
+- Artículo 1188: La partida de inscripción de la prenda agraria contendrá
+- Artículo 1189: Cuando las cosas dadas en prenda se encuentren en departamentos
+- Artículo 1190: Tan pronto como se registre un contrato de prenda sin
+- Artículo 1191: En los casos en que para la cancelación o rescisión
+- Artículo 1192: Cuando ocurriere la venta judicial de bienes pignorados, el registrador
+- Artículo 1193: En el registro de testamentos y donaciones por causa de
+- Artículo 1194: Muerto el testador se presentará el testimonio del testamento abierto
+- Artículo 1195: La propiedad horizontal deberá inscribirse formando tantas fincas separadas
+- Artículo 1196: Los planos deben detallar la situación, dimensiones y colindancias del
+- Artículo 1197: La inscripción del edificio, como finca matriz, se debe practicar
+- Artículo 1198: Cada piso, departamento o habitación que reúna los requisitos que
+- Artículo 1199: La inscripción del edificio en la finca matriz ha de
+- Artículo 1200: En la inscripción deben expresarse los elementos comunes a favor
+- Artículo 1201: Al inscribirse un piso, departamento o habitación, se deben expresar
+- Artículo 1202: Para que cada piso, departamento o habitación, pueda inscribirse
+- Artículo 1203: La parte proporcional o porcentaje en los elementos comunes que
+- Artículo 1204: La adición de nuevos pisos o la adquisición de nuevas
+- Artículo 1205: La cancelación total o parcial de gravámenes que afecten el
+- Artículo 1206: Las inscripciones de que trata este capítulo deberán hacerse con
+- Artículo 1207: Los buques y naves aéreas, canales, muelles, ferrocarriles, y otras
+- Artículo 1208: La inscripción de una de las obras mencionadas la hará
+- Artículo 1209: Si la inscripción se hace durante la construcción de la
+- Artículo 1210: En cuanto el concesionario adquiera en forma legal, el terreno
+- Artículo 1211: Las estaciones, almacenes, presas, puentes, acueductos y demás obras que
+- Artículo 1212: El dominio del Estado sobre los hidrocarburos naturales en sus
+- Artículo 1213: El dominio útil de los hidrocarburos, carbones minerales y minas,
+- Artículo 1214: La inscripción de un bien mueble identificable se hará en
+- Artículo 1215: La primera inscripción de un buque o nave particular será
+- Artículo 1216: El registro de la Propiedad de la zona central con
+- Artículo 1217: La inspección de cada registro la tendrá a su cargo
+- Artículo 1218: Los jueces de Primera Instancia visitarán el registro de su
+- Artículo 1219: Si los jueces notaren alguna falta de formalidad por parte
+- Artículo 1220: En los registros es obligatorio llevar los siguientes libros principales
+- Artículo 1221: El registrador llevará, asimismo, los libros que sean necesarios para
+- Artículo 1222: Los libros de los registros serán públicos; no se sacarán
+- Artículo 1223: Sólo harán fe los libros del registro llevados legalmente
+- Artículo 1224: Los libros que se encuentren destruidos o deteriorados de tal
+- Artículo 1225: Cada registro estará a cargo de un registrador propietario, nombrado
+- Artículo 1226: Para ser nombrado registrador de la Propiedad se requiere ser
+- Artículo 1227: El cargo de registrador es incompatible con el ejercicio de
+- Artículo 1228: Los registradores antes de entrar a ejercer sus cargos, garantizarán
+- Artículo 1229: La garantía de que trata el artículo anterior no se
+- Artículo 1230: Si la garantía fuere hipotecaria y quedare un saldo insoluto
+- Artículo 1231: Los registradores enviarán al registrador de la capital, durante el
+- Artículo 1232: En el mes de febrero de cada año, el registrador
+- Artículo 1233: En cada Registro habrá un registrador sustituto, de nombramiento del
+- Artículo 1234: El registrador sustituto hará las veces del propietario accidentalmente,
+- Artículo 1235: Los registradores no son parte en ningún litigio en que
+- Artículo 1236: Quien por culpa del registrador aparezca en el registro indebidamente
+- Artículo 1237: El juez de 1ª
+- Artículo 1238: Las infracciones de esta ley o de los reglamentos relativos
+- Artículo 1239: Lo dispuesto en los artículos anteriores, en cuanto a la
+- Artículo 1240: Cuando un registrador fuere condenado a la vez a la
+- Artículo 1241: Los registradores percibirán los honorarios que fije el Arancel y
+- Artículo 1242: Los registradores, antes de firmar y sellar los asientos del
+- Artículo 1243: No podrán corregirse los errores u omisiones cometidos en los
+- Artículo 1244: Los registradores no pueden rectificar sin consentimiento del interesado los
+- Artículo 1245: Los errores de concepto no pueden rectificarse sino por acuerdo
+- Artículo 1246: Se entenderá que se comete error de concepto, cuando alguna
+- Artículo 1247: El registrador o cualquiera de los interesados en un asiento,
+- Artículo 1248: Los errores de concepto se rectifican por un nuevo asiento,
+- Artículo 1249: Cuando los errores materiales o de concepto anulen una inscripción,
+- Artículo 1250: Respecto a los detalles sobre el modo de llevar el
+
+### [05-libro-quinto-del-derecho-de-obligaciones.md](05-libro-quinto-del-derecho-de-obligaciones.md) — LIBRO QUINTO DEL DERECHO DE OBLIGACIONES
+
+**LIBRO QUINTO DEL DERECHO DE OBLIGACIONES**
+**TÍTULO I DEL NEGOCIO JURÍDICO**
+**CAPÍTULO I DE LA DECLARACIÓN DE VOLUNTAD**
+**CAPÍTULO II VICIOS DE LA DECLARACIÓN DE VOLUNTAD**
+**CAPÍTULO III NEGOCIOS JURÍDICOS CONDICIONALES**
+**CAPÍTULO IV DEL PLAZO**
+**CAPÍTULO V DE LA SIMULACIÓN**
+**CAPÍTULO VI DE LA REVOCACIÓN**
+**CAPÍTULO VII DE LA NULIDAD**
+**TÍTULO II DE LAS OBLIGACIONES SUS MODALIDADES Y EFECTOS**
+**CAPÍTULO I DISPOSICIONES PRELIMINARES**
+**CAPÍTULO II OBLIGACIONES ALTERNATIVAS**
+**CAPÍTULO III OBLIGACIONES FACULTATIVAS**
+**CAPÍTULO IV OBLIGACIONES MANCOMUNADAS**
+**CAPÍTULO V OBLIGACIONES DIVISIBLES E INDIVISIBLES**
+**CAPÍTULO VI CUMPLIMIENTO DE LAS OBLIGACIONES**
+**CAPÍTULO VII INCUMPLIMIENTO DE LAS OBLIGACIONES**
+**TÍTULO III TRANSMISIÓN DE LAS OBLIGACIONES**
+**CAPÍTULO I CESIÓN DE DERECHOS**
+**CAPÍTULO II SUBROGACIÓN**
+**CAPÍTULO III TRANSMISIÓN DE DEUDAS**
+**TÍTULO IV EXTINCIÓN DE OBLIGACIONES**
+**CAPÍTULO I COMPENSACIÓN**
+**CAPÍTULO II NOVACIÓN**
+**CAPÍTULO III REMISIÓN**
+**CAPÍTULO IV CONFUSIÓN**
+**CAPÍTULO V PRESCRIPCIÓN EXTINTIVA**
+**TÍTULO V OBLIGACIONES PROVENIENTES DE CONTRATO**
+**CAPÍTULO I DISPOSICIONES GENERALES**
+**CAPÍTULO II SANEAMIENTO**
+**CAPÍTULO III FORMA DE LOS CONTRATOS**
+**CAPÍTULO IV RESCISIÓN DE LOS CONTRATOS**
+**CAPÍTULO V DIVISIÓN DE LOS CONTRATOS**
+**CAPÍTULO VI INTERPRETACIÓN DE LOS CONTRATOS**
+**TÍTULO VI OBLIGACIONES PROVENIENTES DE HECHOS LÍCITOS SIN CONVENIO**
+**CAPÍTULO I GESTIÓN DE NEGOCIOS**
+**CAPÍTULO II ENRIQUECIMIENTO SIN CAUSA**
+**CAPÍTULO III DE LA DECLARACIÓN UNILATERAL DE LA VOLUNTAD**
+**TÍTULO VII OBLIGACIONES QUE PROCEDEN DE HECHOS Y ACTOS ILÍCITOS**
+**CAPÍTULO ÚNICO TODO DAÑO DEBE INDEMNIZARSE**
+**TÍTULO I DE LA PROMESA Y DE LA OPCIÓN**
+**TÍTULO II DEL MANDATO**
+**CAPÍTULO I DISPOSICIONES GENERALES**
+**CAPÍTULO II OBLIGACIONES DEL MANDATARIO**
+**CAPÍTULO III OBLIGACIONES DEL MANDANTE**
+**CAPÍTULO IV TERMINACIÓN DEL MANDATO**
+**TÍTULO III DE LA SOCIEDAD.**
+**TÍTULO IV DE LA COMPRAVENTA**
+**CAPÍTULO I DISPOSICIONES GENERALES**
+**CAPÍTULO II OBLIGACIONES DEL VENDEDOR**
+**CAPÍTULO III DE LAS OBLIGACIONES DEL COMPRADOR**
+**CAPÍTULO IV COMPRAVENTA POR ABONOS CON O SIN RESERVA DE DOMINIO**
+**CAPÍTULO V PACTOS DE RESCISIÓN**
+**TÍTULO V DE LA PERMUTA**
+**TÍTULO VI DONACIÓN ENTRE VIVOS**
+**TÍTULO VII DEL ARRENDAMIENTO**
+**CAPÍTULO I DISPOSICIONES GENERALES**
+**CAPÍTULO II OBLIGACIONES Y DERECHOS DEL ARRENDADOR**
+**CAPÍTULO III OBLIGACIONES Y DERECHOS DEL ARRENDATARIO**
+**CAPÍTULO IV DE LAS MEJORAS**
+**CAPÍTULO V DEL MODO DE TERMINAR EL ARRENDAMIENTO**
+**CAPÍTULO VI DISPOSICIONES ESPECIALES RELATIVAS AL ALQUILER DE CASAS Y LOCALES**
+**TÍTULO VIII DEL MUTUO**
+**TÍTULO IX DEL COMODATO**
+**TÍTULO X DEL DEPOSITO**
+**TÍTULO XI DEL CONTRATO DE OBRA O EMPRESA**
+**TÍTULO XII DE LOS SERVICIOS PROFESIONALES**
+**TÍTULO XIII DEL CONTRATO DE EDICIÓN**
+**TÍTULO XIV DE LOS CONTRATOS DE DIFUSION POR RADIO, TELEVISION, CINEMATOGRAFIA O GRABACION, Y DE REPRESENTACION TEATRAL O ESCENICA.**
+**TÍTULO XV DEL HOSPEDAJE**
+**TÍTULO XVI DEL TRANSPORTE**
+**TÍTULO XVII DE LA FIANZA**
+**TÍTULO XVIII DE LA RENTA VITALICIA**
+**TÍTULO XIX LOTERÍAS Y RIFAS; APUESTAS Y JUEGOS**
+**TÍTULO XX LA TRANSACCIÓN**
+**TÍTULO XXI DEL COMPROMISO**
+**TÍTULO FINAL**
+
+- Artículo 1251: El negocio jurídico requiere para su validez
+- Artículo 1252: La manifestación de voluntad puede ser expresa o tácita y
+- Artículo 1253: El silencio no se considerará como manifestación tácita de voluntad
+- Artículo 1254: Toda persona es legalmente capaz para hacer declaración de voluntad
+- Artículo 1255: La incapacidad relativa de una de las partes no puede
+- Artículo 1256: Cuando la ley no declare una forma específica para un
+- Artículo 1257: Es anulable el negocio jurídico cuando la declaración de voluntad
+- Artículo 1258: El error es causa de nulidad cuando recae sobre la
+- Artículo 1259: El error sobre la persona sólo invalidará el negocio jurídico
+- Artículo 1260: El error de cuenta sólo dará lugar a su corrección
+- Artículo 1261: Dolo es toda sugestión o artificio que se emplee para
+- Artículo 1262: El dolo de una de las partes y el dolo
+- Artículo 1263: La omisión dolosa produce los mismos efectos que la acción dolosa
+- Artículo 1264: Será ineficaz el consentimiento prestado por violencia o intimidación
+- Artículo 1265: La violencia o intimidación deben ser de tal naturaleza que
+- Artículo 1266: Para calificar la violencia o intimidación, debe atenderse a la
+- Artículo 1267: La amenaza del ejercicio regular de un derecho y el
+- Artículo 1268: Si habiendo cesado la violencia o siendo conocido el error
+- Artículo 1269: En los negocios jurídicos condicionales, la adquisición de los derechos,
+- Artículo 1270: El negocio condicional surte efectos desde el cumplimiento de la
+- Artículo 1271: Se puede estipular cualesquiera condiciones que no sean contrarias a
+- Artículo 1272: Es nulo el negocio contraído bajo una condición cuyo cumplimiento
+- Artículo 1273: Se tendrá por cumplida la condición cuando el obligado impide
+- Artículo 1274: El negocio jurídico sujeto a la condición de que se
+- Artículo 1275: Si la condición es de que no se verifique cierto
+- Artículo 1276: El acreedor puede, antes del cumplimiento de la condición, ejercitar
+- Artículo 1277: El cumplimiento de la condición es indivisible, aunque consista en
+- Artículo 1278: La condición resolutoria expresa, opera de pleno derecho
+- Artículo 1279: El plazo solamente fija el día o fecha de la
+- Artículo 1280: No puede exigirse el cumplimiento de la prestación antes del
+- Artículo 1281: Perderá el deudor el derecho de utilizar el plazo
+- Artículo 1282: El plazo se presume convenido en favor del deudor, a
+- Artículo 1283: Si el negocio no señala plazo, pero de su naturaleza
+- Artículo 1284: La simulación tiene lugar
+- Artículo 1285: La simulación es absoluta cuando la declaración de voluntad nada
+- Artículo 1286: La simulación absoluta no produce ningún efecto jurídico
+- Artículo 1287: La simulación no anula el negocio jurídico cuando no tiene
+- Artículo 1288: La acción de simulación es imprescriptible entre las partes que
+- Artículo 1289: Si la persona favorecida por la simulación ha transferido a
+- Artículo 1290: Todo acreedor puede pedir la revocación de los negocios celebrados
+- Artículo 1291: Los negocios de disposición a título gratuito realizados por el
+- Artículo 1292: Si el negocio fuere oneroso, la revocación sólo tendrá lugar
+- Artículo 1293: La revocación puede tener lugar, tanto en los negocios en
+- Artículo 1294: La acción revocatoria debe seguirse a instancia del acreedor
+- Artículo 1295: La acción revocatoria cesará luego que el deudor satisfaga su
+- Artículo 1296: Revocado el negocio fraudulento del deudor, los bienes se devolverán
+- Artículo 1297: La acción concedida al acreedor contra el primer adquirente, no
+- Artículo 1298: Son también revocables los pagos hechos en estado de insolvencia,
+- Artículo 1299: Se presumen fraudulentos
+- Artículo 1300: La acción revocatoria prescribe en un año, contado desde la
+- Artículo 1301: Hay nulidad absoluta en un negocio jurídico, cuando su objeto
+- Artículo 1302: La nulidad puede ser declarada de oficio por el juez
+- Artículo 1303: El negocio jurídico es anulable
+- Artículo 1304: Los negocios que adolecen de nulidad relativa pueden revalidarse
+- Artículo 1305: La revalidación expresa debe hacerse con los mismos requisitos que
+- Artículo 1306: La confirmación expresa o tácita de un negocio viciado de
+- Artículo 1307: La confirmación surte efectos desde la fecha de la celebración
+- Artículo 1308: La nulidad de una o más de las disposiciones de
+- Artículo 1309: El negocio que adolece de nulidad relativa surte todos sus
+- Artículo 1310: La nulidad que se funde en vicios del consentimiento de
+- Artículo 1311: La nulidad procede con respecto a las obligaciones de los
+- Artículo 1312: El derecho de pedir la nulidad relativa dura dos años
+- Artículo 1313: Si la nulidad se fundare en violencia o temor grave,
+- Artículo 1314: Las partes deben restituirse recíprocamente lo que han recibido o
+- Artículo 1315: En los casos en que ambas partes han percibido frutos,
+- Artículo 1316: La restitución de las cosas debe hacerse en el estado
+- Artículo 1317: Si a una de las partes le fuere imposible la
+- Artículo 1318: La devolución de las cosas, declarada la nulidad, debe hacerse
+- Artículo 1319: Toda obligación resultante de un acto o declaración de voluntad
+- Artículo 1320: La obligación de dar cosa determinada comprende su entrega y
+- Artículo 1321: En las obligaciones de dar cosa determinada únicamente por su
+- Artículo 1322: En los casos a que se refiere el artículo anterior,
+- Artículo 1323: En las obligaciones de hacer, el incumplimiento del obligado da
+- Artículo 1324: Si el acreedor prefiere la prestación por el deudor, pedirá
+- Artículo 1325: Si la obligación de hacer resultare imposible sin culpa del
+- Artículo 1326: Si la obligación es de no hacer, el obligado incurre
+- Artículo 1327: El acreedor tiene derecho para exigir que se obligue al
+- Artículo 1328: Si no fuere posible destruir lo que se hubiere hecho
+- Artículo 1329: La obligación personal queda garantizada con los bienes enajenables que
+- Artículo 1330: Cuando las condiciones bajo las cuales fuere contraída la obligación
+- Artículo 1331: La pérdida o deterioro de la cosa objeto de la
+- Artículo 1332: Si el deterioro de la cosa fuere de tal importancia
+- Artículo 1333: Las mejoras originadas por la naturaleza de la cosa o
+- Artículo 1334: El obligado alternativamente a diversas prestaciones, cumple ejecutando
+- Artículo 1335: La elección corresponde al deudor, a menos que expresamente se
+- Artículo 1336: El deudor perderá el derecho de elección cuando de las
+- Artículo 1337: El acreedor tendrá derecho a la indemnización de daños y
+- Artículo 1338: Cuando la elección corresponde al acreedor, la obligación cesará de
+- Artículo 1339: Cuando la elección debe ser hecha por varias personas, el
+- Artículo 1340: Si el deudor es omiso en hacer la elección, el
+- Artículo 1341: Obligación facultativa es la que, no teniendo por objeto sino
+- Artículo 1342: La naturaleza de la obligación facultativa se determina únicamente por
+- Artículo 1343: La obligación facultativa será nula por un vicio inherente a
+- Artículo 1344: La obligación facultativa se extingue cuando la cosa que forma
+- Artículo 1345: No tendrán influencia alguna sobre la prestación principal, ni la
+- Artículo 1346: En caso de duda sobre si la obligación es alternativa
+- Artículo 1347: Hay mancomunidad cuando en la misma obligación son varios los
+- Artículo 1348: Por la simple mancomunidad no queda obligado cada uno de
+- Artículo 1349: Los actos de uno solo de los acreedores, dirigidos contra
+- Artículo 1350: La mora o la culpa de uno de los deudores no afecta a los demás
+- Artículo 1351: Para que la prescripción de una obligación se interrumpa respecto
+- Artículo 1352: La obligación mancomunada es solidaria cuando varios deudores están
+- Artículo 1353: La solidaridad no se presume; debe ser expresa por convenio
+- Artículo 1354: Cada uno de los acreedores o deudores solidarios puede hacer
+- Artículo 1355: El deudor podrá hacer el pago a cualquiera de los
+- Artículo 1356: Cada uno de los deudores solidarios es responsable del hecho
+- Artículo 1357: El acreedor puede dirigirse contra cualquiera de los deudores solidarios,
+- Artículo 1358: El pago total por uno de los deudores solidarios extingue la obligación
+- Artículo 1359: Si uno de los deudores solidarios resulta insolvente, la parte
+- Artículo 1360: El deudor solidario podrá utilizar contra el acreedor todas las
+- Artículo 1361: Cualquier acto que interrumpa la prescripción en favor de uno
+- Artículo 1362: Si el acreedor de uno de los deudores solidarios, sólo
+- Artículo 1363: La sentencia condenatoria obtenida por uno de los acreedores solidarios
+- Artículo 1364: La novación hecha por el acreedor con uno de los
+- Artículo 1365: La novación o transacción hecha entre uno de los acreedores
+- Artículo 1366: El pago parcial aceptado por el acreedor y la quita
+- Artículo 1367: Si uno de los acreedores solidarios libera solamente a uno
+- Artículo 1368: La confusión libera a los otros codeudores por la parte
+- Artículo 1369: El deudor solidario no puede oponer compensación al acreedor por
+- Artículo 1370: Si el acreedor hubiere renunciado a la solidaridad respecto a
+- Artículo 1371: Si la cosa debida perece por culpa de cualquiera de
+- Artículo 1372: Cada uno de los sucesores de un deudor solidario estará
+- Artículo 1373: Las obligaciones son divisibles cuando su objeto es susceptible de
+- Artículo 1374: El deudor no puede obligar al acreedor a recibir por
+- Artículo 1375: La solidaridad no da a la obligación el carácter de
+- Artículo 1376: La obligación se considera indivisible
+- Artículo 1377: En las obligaciones indivisibles, el acreedor no puede dirigir su
+- Artículo 1378: Cuando es indivisible la obligación contraída con cláusula de indemnización,
+- Artículo 1379: Si es divisible la obligación contraída con cláusula de indemnización,
+- Artículo 1380: El cumplimiento de la prestación puede ser ejecutado por un
+- Artículo 1381: En las obligaciones de hacer, el acreedor no puede ser
+- Artículo 1382: El que pague por cuenta de otro puede repetir lo
+- Artículo 1383: Para hacer pago válidamente en las obligaciones de dar en
+- Artículo 1384: El pago debe hacerse al acreedor o a quien tenga
+- Artículo 1385: No es válido el pago que se haga directamente al menor o incapaz
+- Artículo 1386: No se puede obligar al acreedor a aceptar cosa distinta
+- Artículo 1387: El pago deberá hacerse del modo que se hubiere pactado,
+- Artículo 1388: No extingue la obligación el deudor que paga a su
+- Artículo 1389: Es válido el pago hecho de buena fe al que
+- Artículo 1390: El deudor que paga tiene derecho de exigir el documento
+- Artículo 1391: El portador de un recibo se reputa autorizado para recibir
+- Artículo 1392: La entrega del documento original que justifica el crédito, hecha
+- Artículo 1393: El pago hecho al tenedor de un título al portador extingue la deuda
+- Artículo 1394: El pago hecho por medio de cheque, queda sujeto a
+- Artículo 1395: El pago en moneda nacional lo hará el deudor entregando
+- Artículo 1396: (Derogado por Decreto Número 17-2002 del Congreso de la República,
+- Artículo 1397: Si el pago tuviere que hacerse en especie y hubiere
+- Artículo 1398: El pago se hará en el lugar designado en el contrato
+- Artículo 1399: Los gastos extrajudiciales y judiciales que ocasione el pago serán
+- Artículo 1400: El acreedor que después de celebrado el contrato cambia voluntariamente
+- Artículo 1401: Las obligaciones deben ser ejecutadas sin demora, a no ser
+- Artículo 1402: En los pagos periódicos la constancia de pago del último
+- Artículo 1403: El pago del capital supone el de los intereses, salvo
+- Artículo 1404: El deudor de diversas obligaciones a favor del mismo acreedor,
+- Artículo 1405: Si el deudor, no obstante la imputación hecha por él,
+- Artículo 1406: No expresándose a qué deuda debe hacerse la imputación, se
+- Artículo 1407: El que debe capital e intereses no puede, sin consentimiento
+- Artículo 1408: Se paga por consignación, depositando la suma o cosa que
+- Artículo 1409: La consignación procede
+- Artículo 1410: Para que la consignación produzca efecto, es necesario
+- Artículo 1411: Declarada válida la consignación, la obligación quedará extinguida desde la
+- Artículo 1412: El deudor puede retirar la consignación mientras el acreedor no
+- Artículo 1413: Declarada válida la consignación, el deudor sólo puede retirarla con
+- Artículo 1414: Si lo debido es cosa cierta y determinada que deba
+- Artículo 1415: Si se tratare de un inmueble o de una cosa
+- Artículo 1416: El deudor puede hacer cesión de bienes a sus acreedores
+- Artículo 1417: La cesión de bienes puede ser extrajudicial o judicial
+- Artículo 1418: La cesión judicial de bienes debidamente aprobada, produce los efectos
+- Artículo 1419: Los acreedores, una vez aceptada la cesión judicial, pueden celebrar
+- Artículo 1420: Dentro de un año posterior a la aprobación del convenio
+- Artículo 1421: El deudor puede recobrar los bienes o parte de ellos
+- Artículo 1422: La cesión judicial de bienes está sujeta al procedimiento señalado
+- Artículo 1423: El incumplimiento de la obligación por el deudor se presume
+- Artículo 1424: La culpa consiste en una acción u omisión perjudicial a
+- Artículo 1425: La responsabilidad por culpa debe graduarse atendiendo a la naturaleza
+- Artículo 1426: El deudor no es responsable de la falta de cumplimiento
+- Artículo 1427: La deuda de cosa determinada proveniente de hechos ilícitos, obligará
+- Artículo 1428: El deudor de una obligación exigible se constituye en mora
+- Artículo 1429: El acreedor también incurre en mora cuando sin motivo legal
+- Artículo 1430: El requerimiento para constituir en mora al deudor o al
+- Artículo 1431: No es necesario el requerimiento
+- Artículo 1432: En las obligaciones recíprocas ninguno de los obligados incurre en
+- Artículo 1433: Establecida legalmente la situación de mora, el deudor está obligado
+- Artículo 1434: Los daños, que consisten en las pérdidas que el acreedor
+- Artículo 1435: Si la obligación consiste en el pago de una suma
+- Artículo 1436: Las partes pueden fijar anticipadamente una cantidad que deberá pagar
+- Artículo 1437: El acreedor puede exigir el cumplimiento de la obligación o
+- Artículo 1438: Si la obligación hubiere sido cumplida en parte, imperfectamente o
+- Artículo 1439: En caso de exigirse la indemnización, el acreedor no está
+- Artículo 1440: La indemnización convenida anticipadamente por las partes no puede
+- Artículo 1441: La cláusula de indemnización será insubsistente cuando se trate de
+- Artículo 1442: Las arras dadas en garantía del cumplimiento de una obligación,
+- Artículo 1443: El acreedor puede ceder sus derechos sin el consentimiento del
+- Artículo 1444: La cesión comprende todos los derechos accesorios cuando no se
+- Artículo 1445: La cesión debe hacerse en escritura pública si se trata
+- Artículo 1446: Las acciones o títulos nominativos se transfieren por endoso, a
+- Artículo 1447: Si la cesión no comprendiere la totalidad del derecho y
+- Artículo 1448: La cesión no produce efecto contra el deudor ni contra
+- Artículo 1449: La notificación de la cesión deberá hacerla el cedente o
+- Artículo 1450: Cuando no se trate de títulos a la orden o
+- Artículo 1451: El que cede un crédito u otro derecho, sólo responde
+- Artículo 1452: La responsabilidad del cedente que se compromete a garantizar la
+- Artículo 1453: La subrogación tiene lugar cuando el acreedor sustituye en el
+- Artículo 1454: El que subroga no puede ejercer los derechos y acciones
+- Artículo 1455: La subrogación tiene lugar por ministerio de la ley, sin
+- Artículo 1456: Cuando la deuda fuere pagada por el deudor con dinero
+- Artículo 1457: La subrogación legal en provecho del que ha pagado una
+- Artículo 1458: Si el subrogado lo hubiere sido sólo en parte y
+- Artículo 1459: La sustitución del deudor en una obligación personal y su
+- Artículo 1460: La sustitución también puede convenirse entre el deudor y el
+- Artículo 1461: Se presume que el acreedor consiente en la sustitución del
+- Artículo 1462: El acreedor que exonera al antiguo deudor aceptando otro en
+- Artículo 1463: El deudor sustituto queda obligado en los mismos términos en
+- Artículo 1464: Si la obligación estuviere garantizada con hipoteca o prenda, la
+- Artículo 1465: La persona que adquiere un patrimonio o una empresa con
+- Artículo 1466: Cuando dos empresas se fusionan, transfiriéndose recíprocamente su activo
+- Artículo 1467: El deudor sustituto puede oponer al acreedor las excepciones que
+- Artículo 1468: Cuando se declara nula la sustitución del deudor, la antigua
+- Artículo 1469: La compensación tiene lugar cuando dos personas reúnen la calidad
+- Artículo 1470: La compensación no puede tener lugar en perjuicio de tercero
+- Artículo 1471: Para que la compensación produzca sus efectos es necesario que
+- Artículo 1472: La prescripción no impide la compensación cuando no se había
+- Artículo 1473: No procede la compensación
+- Artículo 1474: El corredor o cualquiera otra persona intermediaria, no puede compensar
+- Artículo 1475: El fiador, o el que ha dado sus bienes en
+- Artículo 1476: Cuando las deudas deban ser pagadas en diferentes lugares, se
+- Artículo 1477: Cuando haya varias deudas compensables debidas por la misma persona,
+- Artículo 1478: Hay novación cuando deudor y acreedor alteran sustancialmente la
+- Artículo 1479: La novación extingue las garantías y obligaciones accesorias, a menos
+- Artículo 1480: La novación no altera el orden y preferencia de las
+- Artículo 1481: La prórroga del plazo de una deuda no constituye novación,
+- Artículo 1482: La sola reducción del plazo no constituye novación, pero no
+- Artículo 1483: Cuando la nueva obligación consista simplemente en añadir o quitar
+- Artículo 1484: Si la nueva obligación se limita a señalar una cantidad
+- Artículo 1485: La reducción del tipo de interés en las deudas consistentes
+- Artículo 1486: La simple mutación del lugar para el pago, deja subsistentes
+- Artículo 1487: La novación no produce efectos si la antigua obligación era
+- Artículo 1488: Si solamente la nueva obligación fuere nula, la anterior renacerá
+- Artículo 1489: La remisión de la deuda hecha por el acreedor y
+- Artículo 1490: El perdón de la deuda hecha al deudor, aunque no
+- Artículo 1491: La condonación hecha a uno de los deudores simplemente mancomunados,
+- Artículo 1492: La condonación hecha a uno de los fiadores simples, no
+- Artículo 1493: Si el deudor cayere en insolvencia, el acreedor cobrará su
+- Artículo 1494: Se presume la remisión de la obligación accesoria de prenda
+- Artículo 1495: La reunión en una misma persona de la calidad de
+- Artículo 1496: Si por cualquier causa el acto que originó la confusión
+- Artículo 1497: La confusión que se verifica en el deudor principal aprovecha a sus fiadores
+- Artículo 1498: La confusión que se verifica en la persona del fiador
+- Artículo 1499: Si concurre la calidad de acreedor en uno de varios
+- Artículo 1500: Los créditos y deudas del heredero que no haya sido
+- Artículo 1501: La prescripción extintiva, negativa o liberatoria, ejercitada como acción o
+- Artículo 1502: Las personas impedidas de administrar sus bienes, pueden reclamar contra
+- Artículo 1503: Los que tienen capacidad para obligarse pueden renunciar la prescripción
+- Artículo 1504: Se entiende renunciada la prescripción, si el deudor confiesa deber
+- Artículo 1505: No corre el término para la prescripción
+- Artículo 1506: La prescripción se Interrumpe
+- Artículo 1507: El efecto de la interrupción es inutilizar para la prescripción
+- Artículo 1508: La prescripción extintiva se verifica en todos los casos no
+- Artículo 1509: En las obligaciones a plazo y en las condiciones, se
+- Artículo 1510: La prescripción de la acción de garantía por razón de
+- Artículo 1511: En las obligaciones con intereses, la prescripción del capital, vencido
+- Artículo 1512: La prescripción de la obligación de rendir cuentas comienza a
+- Artículo 1513: Prescribe en un año la responsabilidad civil proveniente de delito
+- Artículo 1514: Prescriben en dos años
+- Artículo 1515: La obligación de rendir cuentas que tienen todos los que
+- Artículo 1516: Las disposiciones del presente capítulo se entienden sin perjuicio de
+- Artículo 1517: Hay contrato cuando dos o más personas convienen en crear,
+- Artículo 1518: Los contratos se perfeccionan por el simple consentimiento de las
+- Artículo 1519: Desde que se perfecciona un contrato obliga a los contratantes
+- Artículo 1520: Los contratos de adhesión, en que las condiciones que regulan
+- Artículo 1521: La persona que propone a otra la celebración de un
+- Artículo 1522: La oferta contendrá las condiciones del contrato y se hará
+- Artículo 1523: Cuando la oferta se haga a persona ausente, el contrato
+- Artículo 1524: El contrato por teléfono se considera celebrado entre presentes, y
+- Artículo 1525: Si por alguna circunstancia la aceptación llegare tardíamente a conocimiento
+- Artículo 1526: Si el negocio fuere de aquellos en que no se
+- Artículo 1527: Se considera inexistente la aceptación, si antes de ella o
+- Artículo 1528: No tendrá efecto la oferta si el proponente falleciere o
+- Artículo 1529: Los derechos y obligaciones de los contratantes pasan a los
+- Artículo 1530: Se puede prometer por el hecho de un tercero con
+- Artículo 1531: El que estipulare en favor de un tercero tiene derecho
+- Artículo 1532: Cuando se dejare al tercero favorecido por el contrato el
+- Artículo 1533: El estipulante puede reservarse el derecho de substituir al tercero
+- Artículo 1534: Los que celebren un contrato, están obligados a concluirlo y
+- Artículo 1535: En todo contrato bilateral hay condición resolutoria y ésta se
+- Artículo 1536: También se podrá pedir la resolución del contrato, aun después
+- Artículo 1537: El que ha dado motivo para la falta de cumplimiento
+- Artículo 1538: No sólo las cosas que existen pueden ser objeto de
+- Artículo 1539: Se prohíbe todo contrato sobre el derecho de suceder en
+- Artículo 1540: Si después de celebrado un contrato bilateral sobreviniere a una
+- Artículo 1541: Mientras las partes no estén conformes sobre todos los extremos
+- Artículo 1542: La persona que aprovechándose de la posición que ocupe, o
+- Artículo 1543: El enajenante está sujeto al saneamiento por evicción o por
+- Artículo 1544: Los contratantes pueden ampliar o restringir por pacto expreso los
+- Artículo 1545: Cuando ha sido renunciado el saneamiento, llegado que sea el
+- Artículo 1546: El adquirente puede pedir la rescisión del contrato en lugar
+- Artículo 1547: Si por razón del saneamiento estuviere obligado el enajenante a
+- Artículo 1548: Tendrá lugar la evicción cuando se prive al adquirente, por
+- Artículo 1549: Si el derecho del demandante no era perfecto antes de
+- Artículo 1550: Promovido juicio contra el adquirente en los casos en que
+- Artículo 1551: Si el enajenante comparece y quiere tomar la defensa, se
+- Artículo 1552: Si el enajenante se allana al saneamiento, podrá siempre el
+- Artículo 1553: El precio que el enajenante está obligado a sanear, es
+- Artículo 1554: Realizada la evicción, tendrá derecho el adquirente a exigir del
+- Artículo 1555: Si el juicio terminare por sentencia absolutoria en favor del
+- Artículo 1556: Si se perdiera solamente una parte de la cosa, el
+- Artículo 1557: El enajenante que ha procedido de mala fe está obligado,
+- Artículo 1558: El adquirente pierde el derecho al saneamiento por evicción, en
+- Artículo 1559: El enajenante está obligado al saneamiento por los vicios o
+- Artículo 1560: El enajenante no es responsable de los defectos o vicios
+- Artículo 1561: Por los vicios ocultos de la cosa tiene el adquirente
+- Artículo 1562: Si se probare que el enajenante conocía los defectos de
+- Artículo 1563: El enajenante sufre la pérdida de la cosa, enajenándose dos
+- Artículo 1564: En las ventas judiciales no habrá lugar a la responsabilidad
+- Artículo 1565: Enajenándose dos o más cosas conjuntamente, sea por un precio
+- Artículo 1566: En la adquisición de un tiro, yunta o pareja de
+- Artículo 1567: Si el animal que se enajena muere dentro de los
+- Artículo 1568: No serán objeto de contrato los ganados y animales que
+- Artículo 1569: El saneamiento por los vicios ocultos de los animales y
+- Artículo 1570: Si la cosa enajenada fuere inmueble y resultare gravado con
+- Artículo 1571: Si el enajenante ha garantizado el buen funcionamiento de la
+- Artículo 1572: La acción redhibitoria o la estimatoria deben deducirse dentro de
+- Artículo 1573: La acción redhibitoria excluye la estimatoria, y viceversa; intentada una
+- Artículo 1574: Toda persona puede contratar y obligarse
+- Artículo 1575: El contrato cuyo valor exceda de trescientos quetzales, debe constar
+- Artículo 1576: Los contratos que tengan que inscribirse o anotarse en los
+- Artículo 1577: Deberán constar en escritura pública los contratos calificados expresamente
+- Artículo 1578: La ampliación, ratificación o modificación de un contrato debe hacerse
+- Artículo 1579: Los contratos válidamente celebrados pendientes de cumplimiento, pueden
+- Artículo 1580: En caso de haberse perjudicado un tercero por la rescisión,
+- Artículo 1581: La condición resolutoria convenida por los contratantes deja sin efecto
+- Artículo 1582: La resolución de un contrato por efecto de la condición
+- Artículo 1583: Verificada o declarada la rescisión o resolución de un contrato,
+- Artículo 1584: En la rescisión por mutuo consentimiento ninguna de las partes
+- Artículo 1585: La acción para pedir la rescisión dura un año, contado
+- Artículo 1586: Son aplicables a la rescisión y resolución las disposiciones de
+- Artículo 1587: Los contratos son unilaterales, si la obligación recae solamente sobre
+- Artículo 1588: Son consensuales cuando basta el consentimiento de las partes para
+- Artículo 1589: Son principales, cuando subsisten por sí solos; y accesorios, cuando
+- Artículo 1590: Es contrato oneroso aquel en que se estipulan provechos y
+- Artículo 1591: El contrato oneroso es conmutativo cuando las prestaciones que se
+- Artículo 1592: Son condicionales los contratos cuya realización o cuya subsistencia depende
+- Artículo 1593: Cuando los términos o conceptos del contrato son claros y
+- Artículo 1594: Por muy generales que sean los términos en que aparezca
+- Artículo 1595: Las frases y palabras que puedan interpretarse en diverso sentido,
+- Artículo 1596: Si alguna cláusula permitiere diversos o contrarios sentidos, deberá
+- Artículo 1597: Cuando dos o más cláusulas se contradigan entre sí, de
+- Artículo 1598: Las cláusulas de los contratos se interpretarán las unas por
+- Artículo 1599: Las cláusulas ambiguas se interpretarán con arreglo a lo que
+- Artículo 1600: Las cláusulas oscuras, ambiguas o contradictorias de un contrato, insertas
+- Artículo 1601: Cuando en un contrato se ha expresado un caso para
+- Artículo 1602: Si la duda no puede resolverse por los medios indicados
+- Artículo 1603: Tratándose de una obligación, debe estarse, en caso de duda,
+- Artículo 1604: Cuando por los términos en que está concebido el contrato,
+- Artículo 1605: El que sin convenio se encarga voluntariamente de los negocios
+- Artículo 1606: El gestor debe dar aviso de su gestión al dueño,
+- Artículo 1607: El gestor queda sujeto, en el ejercicio de la gestión,
+- Artículo 1608: Cuando dos o más personas tomaren a su cargo la
+- Artículo 1609: El juez apreciará para fijar la amplitud de la responsabilidad,
+- Artículo 1610: El gestor responderá del caso fortuito cuando verifique operaciones distintas
+- Artículo 1611: La ratificación de la gestión por parte del dueño, produce
+- Artículo 1612: Aunque no hubiese ratificado expresamente la gestión ajena, el dueño
+- Artículo 1613: La utilidad o necesidad del gasto en que incurra el
+- Artículo 1614: Cuando sin conocimiento del obligado a prestar alimentos, los diese
+- Artículo 1615: Los gastos funerarios suministrados por quien no tenía obligación, y
+- Artículo 1616: La persona que sin causa legítima se enriquece con perjuicio
+- Artículo 1617: No hay enriquecimiento sin causa en los contratos celebrados lícitamente,
+- Artículo 1618: El que ha pagado alguna cosa por error de haberse
+- Artículo 1619: Si el que recibe lo indebido fuere menor o incapaz,
+- Artículo 1620: Si el que de buena fe recibe la cosa indebida
+- Artículo 1621: Si actuó de mala fe el que recibió lo que
+- Artículo 1622: En el caso de haberse perdido en todo o en
+- Artículo 1623: Si el que recibió con mala fe la cosa indebidamente
+- Artículo 1624: El que de buena fe hubiere aceptado un pago indebido,
+- Artículo 1625: No se puede recobrar lo pagado que no habiéndose podido
+- Artículo 1626: Está sujeto a las reglas del pago indebido el que
+- Artículo 1627: Pasan a los respectivos herederos los derechos y obligaciones sobre
+- Artículo 1628: La acción para recobrar lo indebidamente pagado prescribe en un
+- Artículo 1629: La persona que ofrezca al público objetos en determinado precio,
+- Artículo 1630: El que hace oferta por la prensa u otro medio
+- Artículo 1631: La promesa pública de recompensa podrá revocarse, cuando exista justa
+- Artículo 1632: La revocación obliga al promitente a reembolsar los gastos hechos
+- Artículo 1633: El que hubiere realizado la prestación o comenzado a ejecutarla,
+- Artículo 1634: Si el hecho por el cual se prometió la recompensa
+- Artículo 1635: En los concursos en que haya promesa de recompensa, es
+- Artículo 1636: La persona o personas designadas para la calificación de los
+- Artículo 1637: El promitente sólo podrá exigir la propiedad de la obra
+- Artículo 1638: Son títulos al portador los que no están expedidos a
+- Artículo 1639: El poseedor de un título al portador puede reclamar del
+- Artículo 1640: El emisor está obligado a pagar a cualquiera que le
+- Artículo 1641: El emisor no puede oponer más excepciones que las que
+- Artículo 1642: El suscriptor de un título al portador está obligado, aun
+- Artículo 1643: No podrán emitirse títulos al portador en serie, que contengan
+- Artículo 1644: La reposición de títulos que por su deterioro no estuvieren
+- Artículo 1645: Toda persona que cause daño o perjuicio a otra, sea
+- Artículo 1646: El responsable de un delito doloso o culposo, está obligado
+- Artículo 1647: La exención de responsabilidad penal no libera de la responsabilidad
+- Artículo 1648: La culpa se presume, pero esta presunción admite prueba en contrario
+- Artículo 1649: En los accidentes de trabajo son responsables los patronos, aunque
+- Artículo 1650: La persona o empresa que habitual o accidentalmente ejerciere una
+- Artículo 1651: Las empresas o el dueño de cualquier medio de transporte,
+- Artículo 1652: La responsabilidad a que se refiere el artículo anterior, cesa
+- Artículo 1653: El exceso y mala fe en el ejercicio de un
+- Artículo 1654: Si la persona que reclama la indemnización ha contribuido a
+- Artículo 1655: Si el daño consiste en lesiones corporales, la víctima tiene
+- Artículo 1656: En caso de difamación, calumnia o injuria, la reparación se
+- Artículo 1657: Si varias personas son culpables del daño o perjuicio derivado
+- Artículo 1658: El que causa daño o perjuicio para preservarse a sí
+- Artículo 1659: El que causa daño o perjuicio estando privado accidentalmente de
+- Artículo 1660: El menor de edad, pero mayor de quince años, y
+- Artículo 1661: Los directores de establecimientos de enseñanza y los jefes de
+- Artículo 1662: La responsabilidad a que se refieren los dos artículos anteriores
+- Artículo 1663: Los patronos y los dueños de talleres, hoteles, establecimientos mercantiles
+- Artículo 1664: Las personas jurídicas son responsables de los daños o perjuicios
+- Artículo 1665: El Estado y las municipalidades son responsables de los daños
+- Artículo 1666: En los casos de los tres artículos anteriores, el que
+- Artículo 1667: El que origina un apremio o prisión ilegales y el
+- Artículo 1668: El profesional es responsable por los daños o perjuicios que
+- Artículo 1669: El dueño o poseedor de un animal, o el que
+- Artículo 1670: El que se hallare amenazado de un daño o perjuicio
+- Artículo 1671: El propietario de un edificio es responsable del daño o
+- Artículo 1672: Los propietarios, arrendatarios, poseedores y, en general, las personas que
+- Artículo 1673: La acción para pedir la reparación de los daños o
+- Artículo 1674: Se puede asumir por contrato la obligación de celebrar un contrato futuro
+- Artículo 1675: La promesa de contrato puede ser unilateral o bilateral
+- Artículo 1676: La promesa unilateral es la estipulación que una persona hace
+- Artículo 1677: La opción puede ser contrato independiente o celebrarse como pacto
+- Artículo 1678: La aceptación del optante debe ser expresa y no puede
+- Artículo 1679: La promesa bilateral de contrato obliga a ambas partes y
+- Artículo 1680: Cuando la promesa se refiera a enajenación de bienes inmuebles
+- Artículo 1681: El plazo en el contrato de promesa no podrá exceder
+- Artículo 1682: Si no se fijare plazo convencional, se entenderá que las
+- Artículo 1683: Si el promitente se negare a otorgar la escritura para
+- Artículo 1684: La acción para exigir el cumplimiento de la promesa, deberá
+- Artículo 1685: Cuando en la promesa se conviene en el pago de
+- Artículo 1686: Por el mandato, una persona encomienda a otra la realización
+- Artículo 1687: El mandato debe constar en escritura pública como requisito esencial
+- Artículo 1688: Pueden ser objeto de mandato, todos los actos o negocios
+- Artículo 1689: Sólo es gratuito el mandato si el mandatario hace constar,
+- Artículo 1690: El mandato es general o especial
+- Artículo 1691: Los representantes de los menores, incapaces o ausentes, no pueden
+- Artículo 1692: Se necesita poder especial para donar entre vivos, contraer matrimonio,
+- Artículo 1693: El poder general necesita cláusula especial para enajenar, hipotecar, afianzar,
+- Artículo 1694: No se puede ejercer al mismo tiempo poder de varias
+- Artículo 1695: El marido no puede, sin el consentimiento expreso de la
+- Artículo 1696: Por las personas jurídicas confieren poder las personas individuales que
+- Artículo 1697: Para que las personas jurídicas puedan ejercer mandato, es necesario
+- Artículo 1698: No puede ejercer mandato el fallido mientras no se le
+- Artículo 1699: El mandato es esencialmente revocable, aun cuando se haya conferido
+- Artículo 1700: Es válido el poder otorgado en el extranjero con sujeción
+- Artículo 1701: El poder que se da a dos o más personas
+- Artículo 1702: El mandato en que se le confiere al apoderado la
+- Artículo 1703: Es nulo lo que el apoderado haga excediéndose de los
+- Artículo 1704: El testimonio de la escritura pública del mandato y el
+- Artículo 1705: El mandatario queda obligado por la aceptación, a desempeñar con
+- Artículo 1706: El mandatario debe sujetarse a las instrucciones del mandante, y
+- Artículo 1707: El apoderado debe desempeñar personalmente el mandato y sólo podrá
+- Artículo 1708: Aceptado el mandato no puede el apoderado renunciarlo sin justa
+- Artículo 1709: Cuando el mandatario queda inhabilitado o le sobrevienen causas de
+- Artículo 1710: Sin la autorización previa y escrita del mandante, no puede
+- Artículo 1711: Si una causa imprevista y fundada hiciere perjudicial a juicio
+- Artículo 1712: El mandante debe cumplir todas las obligaciones que el mandatario
+- Artículo 1713: El mandante debe anticipar al mandatario, si éste lo pide,
+- Artículo 1714: Debe también el mandante indemnizar al mandatario de todos los
+- Artículo 1715: El mandatario podrá retener las cosas que son objeto del
+- Artículo 1716: Si dos o más personas han nombrado un mandatario para
+- Artículo 1717: El mandato termina
+- Artículo 1718: La revocación deberá notificarse tanto al mandatario como a las
+- Artículo 1719: La revocación notificada únicamente al mandatario no puede oponerse a
+- Artículo 1720: El nombramiento de nuevo mandatario para que se encargue del
+- Artículo 1721: Por la revocación que el mandante haga del mandato quedan
+- Artículo 1722: Muerto el mandante, el apoderado deberá continuar ejerciendo el mandato,
+- Artículo 1723: Lo que haya hecho el mandatario después de la muerte
+- Artículo 1724: En caso de muerte del mandatario, sus herederos o cualquier
+- Artículo 1725: Pasa a los herederos del mandatario la obligación de rendir
+- Artículo 1726: El mandato general que no exprese duración, se considera conferido
+- Artículo 1727: Las acciones derivadas del mandato que no tengan término especial
+- Artículo 1728: La sociedad es un contrato por el que dos o
+- Artículo 1729: La sociedad debe celebrarse por escritura pública e inscribirse en
+- Artículo 1730: La escritura de sociedad deberá expresar lo siguiente
+- Artículo 1731: Si la sociedad se constituye para propósito u objeto que
+- Artículo 1732: Son nulas y se tienen por no puestas las cláusulas
+- Artículo 1733: No pueden los socios hacer pacto alguno reservado, ni oponer
+- Artículo 1734: La aportación de bienes implica la transmisión de su dominio
+- Artículo 1735: El socio que contrate en nombre de la sociedad antes
+- Artículo 1736: Los cónyuges no pueden celebrar entre sí contrato de sociedad
+- Artículo 1737: Durante el matrimonio no puede la mujer, sin el consentimiento
+- Artículo 1738: El tutor y el guardador no pueden celebrar contrato de
+- Artículo 1739: No pueden celebrar contratos de sociedad los declarados en quiebra
+- Artículo 1740: Por los menores o incapaces podrán sus representantes celebrar contrato
+- Artículo 1741: La razón o firma social se formará con el nombre
+- Artículo 1742: Las obligaciones sociales se garantizan con los bienes de la
+- Artículo 1743: A la sociedad no pueden ser aportados como capital social
+- Artículo 1744: Los socios deben poner en la masa común dentro del
+- Artículo 1745: Cada socio está obligado a entregar y sanear a la
+- Artículo 1746: El socio que retarde la entrega de su capital, cualquiera
+- Artículo 1747: Los socios que ponen su industria en común, darán cuenta
+- Artículo 1748: El riesgo de las cosas ciertas y determinadas, no fungibles,
+- Artículo 1749: Cualquier daño o perjuicio causado en los intereses de la
+- Artículo 1750: Ningún socio puede distraer ni segregar del fondo común para
+- Artículo 1751: La sociedad abonará a los socios los gastos que hicieren
+- Artículo 1752: En caso de no haberse determinado en el contrato la
+- Artículo 1753: Si se estipuló la parte de las ganancias sin mencionarse
+- Artículo 1754: La parte que deba tener en la ganancia el socio
+- Artículo 1755: El socio industrial, sufrirá también las pérdidas, cuando sean mayores
+- Artículo 1756: No puede reclamar contra la distribución de las ganancias o
+- Artículo 1757: La administración de los negocios de la sociedad, debe sujetarse
+- Artículo 1758: A falta de convenios especiales sobre la administración, se observarán
+- Artículo 1759: El socio que no es administrador, no puede celebrar ningún
+- Artículo 1760: Ningún socio puede transmitir a otra persona, sin consentimiento de
+- Artículo 1761: Son obligatorios para todos los socios los contratos celebrados por
+- Artículo 1762: Quedan igualmente obligados todos los socios por la deuda de
+- Artículo 1763: No debe contraerse obligación nueva si expresamente lo contradice uno
+- Artículo 1764: Todos los socios tienen derecho de examinar el estado de
+- Artículo 1765: El pago hecho a uno de los socios administradores por
+- Artículo 1766: Puede rescindirse el contrato de la sociedad parcialmente, o disolverse
+- Artículo 1767: Rescindido parcialmente el contrato, queda el socio culpable excluido de
+- Artículo 1768: Se disuelve totalmente el contrato de sociedad
+- Artículo 1769: En los casos de los incisos 4º, 5º, 6º, y
+- Artículo 1770: La prórroga de una sociedad debe formalizarse antes del vencimiento
+- Artículo 1771: Si uno de los socios promete poner en común la
+- Artículo 1772: La cláusula de que muerto un socio continuarán en su
+- Artículo 1773: Si continúa la sociedad después del fallecimiento de un socio
+- Artículo 1774: La conclusión de la sociedad por voluntad de uno de
+- Artículo 1775: Ningún socio puede pedir la disolución de la sociedad celebrada
+- Artículo 1776: Los socios están obligados recíprocamente a darse cuenta de la
+- Artículo 1777: Terminada la sociedad, subsistirá la persona jurídica pero solamente para
+- Artículo 1778: La liquidación de la sociedad deberá hacerse en la forma
+- Artículo 1779: El liquidador es un mandatario y como tal deberá sujetarse
+- Artículo 1780: Si fueren varios los liquidadores deberán proceder conjuntamente, y su
+- Artículo 1781: El término para la liquidación no excederá de seis meses
+- Artículo 1782: Hecha la liquidación de la sociedad, se observará en los
+- Artículo 1783: Los socios no pueden exigir la restitución de su capital
+- Artículo 1784: Terminada la sociedad y practicada la liquidación, el reparto de
+- Artículo 1785: No estando determinadas las facultades del liquidador no podrá ejecutar
+- Artículo 1786: Además de los deberes que su título impone al liquidador, estará obligado
+- Artículo 1787: El liquidador nombrado por los socios puede ser removido por
+- Artículo 1788: Haciendo por sí mismos la liquidación, los socios se ajustarán
+- Artículo 1789: Las acciones de los acreedores contra los socios, las de
+- Artículo 1790: Por el contrato de compraventa el vendedor transfiere la propiedad
+- Artículo 1791: El contrato de compraventa queda perfecto entre las partes desde
+- Artículo 1792: El marido no puede comprar de su mujer ni ésta
+- Artículo 1793: No pueden comprar por sí ni por interpósita persona
+- Artículo 1794: Ninguno puede vender sino lo que es de su propiedad
+- Artículo 1795: Los representantes de menores, incapaces o ausentes y los depositarios,
+- Artículo 1796: No hay compraventa si los contratantes no convienen en el
+- Artículo 1797: Se considerará fijado el precio cuando los contratantes aceptan el
+- Artículo 1798: Se entiende fijado el precio en el contrato si las
+- Artículo 1799: Las cosas que se acostumbra comprar al gusto, o que
+- Artículo 1800: La compra sobre muestras, lleva implícita la condición de resolver
+- Artículo 1801: Vendida una cosa expresando su especie y calidad, el comprador
+- Artículo 1802: En la venta de cosas que están en tránsito, el
+- Artículo 1803: Cuando se estipula que la cosa debe ser entregada en
+- Artículo 1804: Si al tiempo de celebrarse el contrato se hubiere perdido
+- Artículo 1805: Pueden venderse las cosas futuras, antes de que existan en
+- Artículo 1806: Se puede vender un derecho hereditario, sin especificar los bienes
+- Artículo 1807: Si una misma cosa mueble se hubiere vendido a diferentes
+- Artículo 1808: Si la cosa vendida fuere inmueble o derecho real sobre
+- Artículo 1809: El vendedor está obligado a entregar la cosa vendida y
+- Artículo 1810: La entrega de la cosa vendida puede ser real, simbólica o legal
+- Artículo 1811: Si los contratantes no fijaren plazo, la entrega de la
+- Artículo 1812: La entrega de la cosa vendida se entiende verificada
+- Artículo 1813: El riesgo de la cosa recae sobre el contratante que
+- Artículo 1814: En caso de resolución del contrato por falta de entrega
+- Artículo 1815: La cosa vendida debe entregarse en el estado en que
+- Artículo 1816: Si después de perfeccionada la venta, el vendedor consume, altera
+- Artículo 1817: El comprador que contratare en conjunto una determinada cantidad de
+- Artículo 1818: Entregadas las cosas vendidas, el comprador no será oído sobre
+- Artículo 1819: Cuando las cosas fueren entregadas en fardos o bajo cubierta
+- Artículo 1820: Si la venta fuere de bienes inmuebles y se hubiese
+- Artículo 1821: Cuando el comprador no puede pagar inmediatamente la diferencia del
+- Artículo 1822: Si el exceso o falta en la extensión de la
+- Artículo 1823: Si un inmueble se ha vendido determinando expresamente sus linderos,
+- Artículo 1824: Salvo uso o pacto en contrario, el vendedor debe satisfacer
+- Artículo 1825: La obligación principal del comprador es pagar el precio en
+- Artículo 1826: El comprador que no ha pagado el precio y ha
+- Artículo 1827: Cuando se ha pagado parte del precio, y en el
+- Artículo 1828: Si el comprador fuere perturbado en la posesión o hubiere
+- Artículo 1829: En las ventas a plazos la retención a que se
+- Artículo 1830: El comprador está obligado a recibir la cosa en el
+- Artículo 1831: El comprador es responsable de la baja del precio y
+- Artículo 1832: El comprador tiene derecho de retener el precio mientras se
+- Artículo 1833: Si se ha fijado plazo para el pago del precio
+- Artículo 1834: Es válida la venta en pacto de reserva del dominio,
+- Artículo 1835: La venta con pago del precio en abonos, con o
+- Artículo 1836: El contrato de compraventa en abonos con reserva o no
+- Artículo 1837: Si la venta fuere de bienes muebles, el vendedor tiene
+- Artículo 1838: Serán por cuenta del comprador todos los gastos de uso,
+- Artículo 1839: La cosa será recuperada por el vendedor abonando el valor
+- Artículo 1840: El vendedor puede reservarse la entrega material de la cosa
+- Artículo 1841: Es nula la estipulación de que el comprador perderá a
+- Artículo 1842: La calificación de arrendamiento, depósito o cualquiera otra denominación
+- Artículo 1843: Las condiciones impuestas por las compañías o empresas lotificadoras o
+- Artículo 1844: Pueden las partes estipular en el contrato que la venta
+- Artículo 1845: La venta de cosas que no sean inmuebles se entenderá
+- Artículo 1846: Si estipulado el pacto de rescisión, el comprador paga más
+- Artículo 1847: Puede también estipularse en el contrato que la venta se
+- Artículo 1848: Estipulado el pacto a que se refiere el artículo anterior,
+- Artículo 1849: No procede la rescisión si se prueba colusión entre el
+- Artículo 1850: Las mejoras que hubiere hecho el comprador en la cosa
+- Artículo 1851: La rescisión voluntaria de la venta sin pacto especial previo,
+- Artículo 1852: La permuta es un contrato por el cual cada uno
+- Artículo 1853: Si la cosa que se entrega se ha de pagar
+- Artículo 1854: El permutante que sufra evicción de la cosa que recibió,
+- Artículo 1855: La donación entre vivos es un contrato por el cual
+- Artículo 1856: La donación entre vivos también puede ser remuneratoria y onerosa,
+- Artículo 1857: El donatario puede aceptar en el momento de la donación
+- Artículo 1858: Si el donante muere antes que el donatario haya aceptado
+- Artículo 1859: El donatario se subroga en todos los derechos y acciones
+- Artículo 1860: La donación puede hacerse por medio de apoderado; pero el
+- Artículo 1861: La donación que se haga a los menores, incapaces o
+- Artículo 1862: La donación de bienes inmuebles debe otorgarse y aceptarse por
+- Artículo 1863: Toda donación será estimada; y si comprendiere todos o la
+- Artículo 1864: El donatario quedará obligado con los acreedores y alimentistas del
+- Artículo 1865: En las donaciones onerosas, el donatario quedará obligado por la
+- Artículo 1866: La donación gratuita, y la onerosa en la parte que
+- Artículo 1867: La revocación de la donación por ingratitud sólo puede hacerse
+- Artículo 1868: Cuando el donatario cause voluntariamente la muerte del donante, se
+- Artículo 1869: La revocación que haga el donante por causa de ingratitud,
+- Artículo 1870: El donatario o sus herederos podrán oponerse a la revocación
+- Artículo 1871: Queda consumada la revocación que no fuere contradicha dentro de
+- Artículo 1872: No son revocables las donaciones remuneratorias, las que se hacen
+- Artículo 1873: La revocación de la donación perjudica a tercero desde que
+- Artículo 1874: La facultad de revocar la donación por causa de ingratitud
+- Artículo 1875: Si la donación fuere onerosa y el donatario no cumpliere
+- Artículo 1876: El donante que desmejora de fortuna puede reducir la donación
+- Artículo 1877: Si no fuere posible la devolución de las cosas donadas,
+- Artículo 1878: Los frutos y productos de las cosas donadas corresponden al
+- Artículo 1879: La acción para pedir la reducción o rescisión de la
+- Artículo 1880: El arrendamiento es el contrato por el cual una de
+- Artículo 1881: Puede dar bienes en arrendamiento el propietario que tenga capacidad
+- Artículo 1882: El marido necesita del consentimiento de su cónyuge para dar
+- Artículo 1883: El copropietario de cosa indivisa no puede darla en arrendamiento
+- Artículo 1884: No pueden tomar en arrendamiento
+- Artículo 1885: Cuando una misma cosa se hubiere arrendado a dos o
+- Artículo 1886: El plazo del arrendamiento será fijado por las partes
+- Artículo 1887: Vencido el plazo del arrendamiento, si el arrendatario no devuelve
+- Artículo 1888: En los arrendamientos cuya duración se cuenta por años forzosos
+- Artículo 1889: Las cláusulas del contrato que sean oscuras o dudosas sobre
+- Artículo 1890: El arrendatario podrá subarrendar en todo o en parte la
+- Artículo 1891: El subarrendatario no podrá usar la cosa en otros términos
+- Artículo 1892: Cesado el arrendamiento caducan los subarrendamientos aunque su plazo
+- Artículo 1893: Ninguna de las partes puede mudar la forma de la
+- Artículo 1894: Si durante el arrendamiento el arrendador enajena la cosa, el
+- Artículo 1895: Si el arrendatario abandonare la cosa arrendada, el contrato se
+- Artículo 1896: Los arrendamientos de bienes nacionales, municipales o de entidades
+- Artículo 1897: El arrendador está obligado a entregar la cosa en estado
+- Artículo 1898: El arrendador que de buena fe da en arrendamiento cosa
+- Artículo 1899: Si el arrendatario sabía que la cosa era ajena y
+- Artículo 1900: Si la cosa se destruye antes de la entrega, en
+- Artículo 1901: El arrendador está obligado
+- Artículo 1902: Si el arrendador no hiciere las reparaciones que sean necesarias
+- Artículo 1903: El arrendatario está obligado a pagar la renta desde el
+- Artículo 1904: Si el contrato se rescinde o se declara terminado antes
+- Artículo 1905: No es válida la estipulación de que el arrendatario pagará
+- Artículo 1906: Si el arrendatario se ve impedido, sin culpa suya, del
+- Artículo 1907: El arrendatario está obligado
+- Artículo 1908: El arrendatario que establece en el inmueble arrendado una industria
+- Artículo 1909: Serán de cuenta del arrendatario las reparaciones llamadas locativas, pero
+- Artículo 1910: Se entiende por reparaciones locativas las que según la costumbre
+- Artículo 1911: El arrendatario está obligado a poner inmediatamente en conocimiento del
+- Artículo 1912: El arrendatario es responsable del incendio del bien objeto del
+- Artículo 1913: Si son varios los arrendatarios, todos son responsables del incendio
+- Artículo 1914: Cesa la responsabilidad del arrendatario, en caso de incendio, si
+- Artículo 1915: El arrendatario tiene facultad de hacer en la cosa arrendada,
+- Artículo 1916: Las mejoras son necesarias, cuando tienen por objeto impedir la
+- Artículo 1917: Ninguna mejora es abonable al arrendatario, salvo convenio por escrito
+- Artículo 1918: Es nulo el contrato sobre abono de mejoras en que
+- Artículo 1919: Puede el arrendador autorizar al arrendatario para que invierta en
+- Artículo 1920: También puede autorizarse al arrendatario, para que de sus fondos
+- Artículo 1921: Cuando el arrendatario haya puesto mejoras con consentimiento del dueño,
+- Artículo 1922: La tasación de mejoras se arreglará
+- Artículo 1923: Siempre que se haga tasación de mejoras abonables al arrendatario,
+- Artículo 1924: Si son separables las mejoras que no se deben abonar,
+- Artículo 1925: Las mejoras que sean abonables por haberse puesto conforme a
+- Artículo 1926: Cuando en un contrato de arrendamiento se designa por renta
+- Artículo 1927: Si el arrendatario hubiese puesto sólo una parte más o
+- Artículo 1928: El arrendamiento termina por el cumplimiento del plazo fijado en
+- Artículo 1929: Termina también el arrendamiento
+- Artículo 1930: Puede rescindirse el arrendamiento
+- Artículo 1931: No podrá darse en arrendamiento una casa, habitación o local,
+- Artículo 1932: El arrendador que no realice las obras que ordene la
+- Artículo 1933: Los gastos corrientes que ocasionen las disposiciones sobre limpieza,
+- Artículo 1934: Si se alquila una casa o local amueblado, deberán especificarse
+- Artículo 1935: Salvo estipulación expresa, es a cargo del inquilino el consumo
+- Artículo 1936: El pago de la renta se hará en los períodos
+- Artículo 1937: El inquilino deberá devolver la casa o local al fin
+- Artículo 1938: La restitución del edificio la hará el arrendatario desocupándolo enteramente
+- Artículo 1939: El arrendatario podrá poner fin al arrendamiento dando aviso por
+- Artículo 1940: El arrendador podrá dar por terminado el arrendamiento en los
+- Artículo 1941: Las disposiciones consignadas en este capítulo regirán sin perjuicio de
+- Artículo 1942: Por el contrato de mutuo una persona entrega a otra
+- Artículo 1943: La cosa objeto del mutuo se transmite para su consumo
+- Artículo 1944: El mutuante es responsable de los daños que sufra el
+- Artículo 1945: Si el mutuante ignoraba los vicios ocultos de la cosa,
+- Artículo 1946: Salvo pacto en contrario, el deudor pagará intereses al acreedor
+- Artículo 1947: El interés legal es igual al promedio ponderado de las
+- Artículo 1948: Las partes pueden acordar el interés que les parezca
+- Artículo 1949: Queda prohibida la capitalización de intereses
+- Artículo 1950: Si en el contrato no se ha fijado plazo para
+- Artículo 1951: En los préstamos de dinero, el pago de los intereses
+- Artículo 1952: Si se han prestado cosas fungibles que no sean dinero,
+- Artículo 1953: Si las cosas fueren apreciadas al tiempo del contrato, el
+- Artículo 1954: Si no fuere posible al mutuario restituir en género, podrá
+- Artículo 1955: El préstamo en dinero se arreglará para la restitución, a
+- Artículo 1956: El deudor de una suma de dinero puede anticipar el
+- Artículo 1957: Por el contrato de comodato una persona entrega a otra,
+- Artículo 1958: Sólo pueden dar en comodato el que tiene la libre
+- Artículo 1959: Corresponden al comodante los aumentos de la cosa
+- Artículo 1960: Si fue tasada la cosa al entregarla, responderá el comodatario
+- Artículo 1961: El comodato se entiende otorgado en consideración a la persona
+- Artículo 1962: Son obligaciones del comodante
+- Artículo 1963: Si el comodante necesita con urgencia imprevista la cosa prestada,
+- Artículo 1964: Son obligaciones del comodatario
+- Artículo 1965: Si terminado el comodato y requerido el comodante demora recibir
+- Artículo 1966: El comodatario que demora la devolución de la cosa, responde
+- Artículo 1967: Es responsable el comodatario de la pérdida de la cosa
+- Artículo 1968: Cuando sea imposible devolver la cosa prestada, el comodatario entregará
+- Artículo 1969: Pagada la cosa prestada en caso de haberse perdido, si
+- Artículo 1970: Si la cosa fuere hallada por el comodante, podrá retenerla,
+- Artículo 1971: El comodatario no puede retener la cosa en seguridad ni
+- Artículo 1972: Cuando en el contrato de comodato sean varios los comodatarios,
+- Artículo 1973: El comodante que pagare las responsabilidades civiles provenientes de daños
+- Artículo 1974: Por el contrato de depósito una persona recibe de otra
+- Artículo 1975: No es necesaria la entrega de la cosa cuando el
+- Artículo 1976: El menor de edad que acepte el depósito está obligado
+- Artículo 1977: El depositario tiene derecho a exigir retribución por el depósito,
+- Artículo 1978: Son obligaciones del depositario
+- Artículo 1979: Los depositarios de documentos que devenguen intereses, están obligados a
+- Artículo 1980: Si por culpa del depositario se hubiere roto la cerradura
+- Artículo 1981: El depositante está obligado a satisfacer al depositario los gastos
+- Artículo 1982: El depositario podrá retener la cosa depositada mientras no se
+- Artículo 1983: Es de cuenta del depositante el deterioro o pérdida de
+- Artículo 1984: Cuando al celebrarse el contrato se faculta al depositario para
+- Artículo 1985: El depósito hecho en favor de un tercero, si éste
+- Artículo 1986: Si fueren dos o más los depositantes, todos concurrirán a
+- Artículo 1987: Si el depósito se hizo por un apoderado o administrador,
+- Artículo 1988: El depositario no debe restituir el depósito a la misma
+- Artículo 1989: En el caso segundo del artículo anterior, el depositario está
+- Artículo 1990: Por muerte del depositante se restituirá el depósito a sus herederos
+- Artículo 1991: La devolución del depósito se hará en el mismo lugar
+- Artículo 1992: No habiendo plazo, el depositario puede devolver la cosa depositada
+- Artículo 1993: Las cosas depositadas no podrán ser trasladadas fuera del lugar
+- Artículo 1994: Aun cuando se haya fijado plazo para la restitución del
+- Artículo 1995: El depositario que rehúse entregar el depósito, fuera de los
+- Artículo 1996: El depositario tiene derecho a que se le exonere del
+- Artículo 1997: Las cosas litigiosas pueden ser depositadas en un tercero por
+- Artículo 1998: El depósito judicial termina por orden de juez competente
+- Artículo 1999: El depósito de dinero en moneda corriente en las instituciones
+- Artículo 2000: Por el contrato de obra o empresa, el contratista se
+- Artículo 2001: El riesgo de la obra correrá a cargo del contratista
+- Artículo 2002: Cuando se haya invitado a varios constructores para hacer planos,
+- Artículo 2003: El contratista cuyo plano o presupuesto haya sido aceptado, no
+- Artículo 2004: Podrá también el autor del plano, diseño o presupuesto, cobrar
+- Artículo 2005: El contratista está obligado a hacer la obra de entera
+- Artículo 2006: Aceptado por el dueño el presupuesto, plano o diseño, no
+- Artículo 2007: Salvo pacto en contrario, el contratista que se encarga por
+- Artículo 2008: Si en el curso de la obra resultare indispensable introducir
+- Artículo 2009: El contratista es responsable del trabajo ejecutado por las personas
+- Artículo 2010: El contratista no puede encargar a otro la obra encomendada,
+- Artículo 2011: El dueño puede separarse del contrato pagando al contratista el
+- Artículo 2012: El contratista es responsable de la infracción de las leyes
+- Artículo 2013: El dueño está obligado a pagar el precio en la
+- Artículo 2014: Si requerido el dueño de la obra para recibirla no
+- Artículo 2015: El contratista es responsable por la destrucción o deterioro debidos
+- Artículo 2016: Igual responsabilidad corresponde cuando la destrucción o deterioro
+- Artículo 2017: La responsabilidad que establecen los artículos anteriores, es aplicable al
+- Artículo 2018: El contratista que recibiere anticipos a cuenta del precio convenido,
+- Artículo 2019: Cuando se ha encargado cierta obra a una persona por
+- Artículo 2020: Si muere el dueño de la obra no se rescindirá
+- Artículo 2021: El que se obliga a hacer una obra por piezas
+- Artículo 2022: La parte pagada se presume aprobada y recibida por el
+- Artículo 2023: Lo dispuesto en los dos artículos anteriores, no se observará
+- Artículo 2024: Cuando la obra fue ajustada sin designación del número de
+- Artículo 2025: Pagado el contratista de lo que le corresponde, según el
+- Artículo 2026: El constructor de una obra mueble tiene derecho de retenerla
+- Artículo 2027: Los profesionales que presten sus servicios y los que los
+- Artículo 2028: A falta de convenio, la retribución del profesional se regulará
+- Artículo 2029: El profesional tiene derecho, además de la retribución, a que
+- Artículo 2030: Si varias personas encomendaren un negocio o solicitaren servicios
+- Artículo 2031: Cuando varios profesionales hubieren prestado sus servicios en un mismo
+- Artículo 2032: Salvo pacto en contrario, los que prestaren servicios profesionales tendrán
+- Artículo 2033: El profesional está obligado a prestar sus servicios con toda
+- Artículo 2034: Cuando un profesional no pueda continuar prestando sus servicios, deberá
+- Artículo 2035: Si la persona que contrató los servicios no está conforme
+- Artículo 2036: Las personas que, sin tener título facultativo o autorización legal,
+- Artículo 2100: Por el contrato de fianza una persona se compromete a
+- Artículo 2101: La fianza debe constar por escrito para su validez
+- Artículo 2102: El fiador sólo será responsable por aquello a que expresamente
+- Artículo 2103: El fiador puede limitar su responsabilidad constituyendo prenda o hipoteca
+- Artículo 2104: Es nula la fianza qué recae sobre una obligación que no es válida
+- Artículo 2105: El fiador puede pedir que el fiado le garantice las resultas de la fianza
+- Artículo 2106: No puede compelerse al fiador a pagar al acreedor, sin
+- Artículo 2107: La excusión no tiene lugar
+- Artículo 2108: Para que el fiador pueda aprovecharse del beneficio de la
+- Artículo 2109: El fiador podrá hacer valer las excepciones que contra el
+- Artículo 2110: El fiador puede pedir que se le exonere de la
+- Artículo 2111: La cláusula de que el plazo de la obligación principal
+- Artículo 2112: Si el fiador viniere a estado de insolvencia, puede el
+- Artículo 2113: La solvencia del fiador, se estima atendiendo a sus bienes
+- Artículo 2114: El fiador que paga o cumple la obligación del deudor
+- Artículo 2115: Si fueren varios los fiadores, el que satisfaga la deuda
+- Artículo 2116: El fiador de una obligación que pagare la deuda de
+- Artículo 2117: La prórroga concedida al deudor sin el expreso consentimiento del
+- Artículo 2118: Si la fianza se prestó por tiempo indeterminado y no
+- Artículo 2119: El fiador del fiador no está obligado para con el
+- Artículo 2120: Los derechos y obligaciones del fiador pasan a sus herederos
+- Artículo 2121: Por el contrato aleatorio de renta vitalicia, una persona transmite
+- Artículo 2122: Para la validez del contrato se requiere su otorgamiento en
+- Artículo 2123: El rentista puede ser persona jurídica, pero en tal caso,
+- Artículo 2124: El contrato es nulo si la persona sobre cuya vida
+- Artículo 2125: Si al constituirse la renta a favor de varias personas,
+- Artículo 2126: El que está obligado a pagar alimentos no podrá hacer
+- Artículo 2127: Si la renta hubiere sido destinada para alimentos, o si
+- Artículo 2128: El deudor de renta vitalicia debe prestar garantía suficiente a
+- Artículo 2129: Si la garantía prestada hubiere disminuido o se hiciere insuficiente,
+- Artículo 2130: La renta vitalicia se extingue con la muerte de la
+- Artículo 2131: La falta de pago de la renta sólo da derecho
+- Artículo 2132: La renta correspondiente al período en que muere el que
+- Artículo 2133: Si la renta a título gratuito debe comenzar a pagarse
+- Artículo 2134: En la renta instituida para ser pagada a la muerte
+- Artículo 2135: El tercero rentista a título gratuito, no puede enajenar ni
+- Artículo 2136: Si el deudor fuere responsable criminalmente de la muerte del
+- Artículo 2137: La participación o interés en una lotería o rifa, sólo
+- Artículo 2138: Los derechos que se deriven del billete al portador corresponden
+- Artículo 2139: El sorteo deberá hacerse con intervención de la autoridad competente;
+- Artículo 2140: El producto de la venta de billetes se mantendrá en
+- Artículo 2141: Si por cualquier motivo no se corriere el sorteo en
+- Artículo 2142: El billete o documento de participación legalmente expedido, es título
+- Artículo 2143: El empresario o persona responsable están obligados a pagar el
+- Artículo 2144: Fuera de las disposiciones anteriores, las loterías o rifas, cuando
+- Artículo 2145: No hay acción para reclamar lo que se gane en apuestas o juegos
+- Artículo 2146: También procede la repetición a solicitud del cónyuge del que
+- Artículo 2147: Las deudas de juego o apuestas no pueden compensarse ni
+- Artículo 2148: El que hubiere firmado una obligación que se derive de
+- Artículo 2149: Si a una obligación de juego o de apuesta se
+- Artículo 2150: Cuando las personas se sirvan del medio de la suerte
+- Artículo 2151: La transacción es un contrato por el cual las partes,
+- Artículo 2152: Para que la transacción sea válida se requiere
+- Artículo 2153: La transacción puede referirse a todos o solamente a alguno
+- Artículo 2154: La renuncia que se haga de derechos, acciones y pretensiones,
+- Artículo 2155: La transacción celebrada por uno o algunos de los interesados,
+- Artículo 2156: Si una cosa que fue materia de transacción resulta ajena,
+- Artículo 2157: Ha lugar al saneamiento en las transacciones, cuando una de
+- Artículo 2158: Se prohíbe transigir
+- Artículo 2159: Los representantes de menores, Incapaces o ausentes no pueden transigir
+- Artículo 2160: El marido no puede sin el consentimiento de la mujer,
+- Artículo 2161: Los que administran bienes nacionales o municipales, sólo podrán transigir
+- Artículo 2162: Las asociaciones se ajustarán para transigir, a la ley de
+- Artículo 2163: Ni aun después de que el menor haya cumplido la
+- Artículo 2164: Los depositarios sólo podrán transigir sobre sus derechos y gastos
+- Artículo 2165: Para que el socio administrador o representante pueda transigir sobre
+- Artículo 2166: Son causas especiales de nulidad en las transacciones
+- Artículo 2167: El error de cálculo en las transacciones debe enmendarse y
+- Artículo 2168: Si los interesados convinieren en la transacción una pena adicional,
+- Artículo 2169: La transacción debe redactarse por escrito, sea en escritura pública
+- Artículo 2170: Y 2171
+- Artículo 2172: No se puede someter a árbitros los asuntos en que está prohibido transigir
+- Artículo 2173: El marido no puede sin el consentimiento de la mujer,
+- Artículo 2174: Los representantes de menores, incapaces y ausentes necesitan autorización
+- Artículo 2175: y  2176
+- Artículo 2177: En cuanto al modo de proceder en los compromisos y
+- Artículo 2178: Este Código entrará en vigor el primero de julio de
+- Artículo 2179: Al entrar en vigor el nuevo Código, queda derogado el
+- Artículo 2180: Los conflictos en la aplicación de preceptos contradictorios entre lo

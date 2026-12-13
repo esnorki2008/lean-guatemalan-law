@@ -1,0 +1,260 @@
+# Código de Migración (Decreto 44-2016)
+
+Fuente original: `leyes_raw/CODIGO_DE_MIGRACION_44-2016.pdf`. 242 artículos en 1 archivo(s).
+
+> **Aviso de calidad:** OCR de la edición del Diario de Centro América; puede haber errores de reconocimiento. Ante dudas, el PDF es la fuente de verdad.
+
+> Números de artículo no reconocidos en el PDF (derogados, omitidos o con encabezado ilegible; consultar el PDF): 12, 18, 96, 110.
+
+## Resumen por archivo
+
+| Archivo | Contenido | Artículos |
+|---|---|---|
+| [ley-completa.md](ley-completa.md) | Texto completo | 1 a 246 |
+
+## Detalle: estructura y artículos por archivo
+
+### [ley-completa.md](ley-completa.md) — Texto completo
+
+- Artículo 1: Derecho a migrar
+- Artículo 2: Acceso a dependencias del Estado
+- Artículo 3: Derecho a la nacionalidad guatemalteca
+- Artículo 4: Derecho a la familia
+- Artículo 5: Derecho a la propiedad e inversión
+- Artículo 6: Derecho al trabajo
+- Artículo 7: Derecho a la educación
+- Artículo 8: Derechos inherentes a la persona
+- Artículo 9: 
+- Artículo 10: Derecho de protección del Estado
+- Artículo 11: Derecho de los niños, niñas o adolescentes migrantes no acompañados
+- Artículo 13: Maternidad y salud sexuaL La mu;er migrante con o sin
+- Artículo 14: Personas adultas mayores
+- Artículo 15: Familia
+- Artículo 16: Derecho al abrigo y cuidado temporal
+- Artículo 17: Derecho a la información y documentación
+- Artículo 19: Derecho a la comunicación y contacto familiar
+- Artículo 20: Derecho a ser retornado al país de origen o de procedencia
+- Artículo 21: Reconocimiento
+- Artículo 22: lndubio Pro Operario
+- Artículo 23: Derechos sociales mínimos
+- Artículo 24: Seguro social
+- Artículo 25: Clases pasivas
+- Artículo 26: Categorías de trabajador migratorio
+- Artículo 27: Familiares o acompañantes
+- Artículo 28: Información con sus representantes de país
+- Artículo 29: Identidad cultural y religiosa
+- Artículo 30: Ingresos y egresos
+- Artículo 31: Bienes y propiedades
+- Artículo 32: Transferencia de bienes y dineros
+- Artículo 33: Solicitudes para ejercicio de derecho de votacion
+- Artículo 34: Derecho a cooperativas
+- Artículo 35: Impuestos
+- Artículo 36: Renuncias o despidos
+- Artículo 37: Justicia laboral
+- Artículo 38: Derechos
+- Artículo 39: Hogar de protección y abrigo
+- Artículo 40: Controles migratorios
+- Artículo 41: Repatriación de migrantes víctimas
+- Artículo 42: Protocolos
+- Artículo 43: Refugio
+- Artículo 44: Asilo
+- Artículo 45: Refugio
+- Artículo 46: No devolución
+- Artículo 47: No otorgamiento del estatuto de refugiado
+- Artículo 48: Estatus de residente temporal a niños, niñas, adolescentes y adultos
+- Artículo 49: Protección especial a migrantes por violencia sexual
+- Artículo 50: Sanción
+- Artículo 51: Igualdad
+- Artículo 52: 
+- Artículo 53: Identidad
+- Artículo 54: Asistencia humanitaria
+- Artículo 55: Registro unificado de entidades de asistencia humanitaria
+- Artículo 56: Derecho migratorio
+- Artículo 57: Finalidad
+- Artículo 58: Interpretación
+- Artículo 59: Limitación
+- Artículo 60: Principios
+- Artículo 61: Obligaciones de las personas guatemaltecas
+- Artículo 62: Obligaciones
+- Artículo 63: Observancia obligatoria
+- Artículo 64: Reglas generales
+- Artículo 65: Ingreso ordinario de personas extranjeras al territorio nacional
+- Artículo 66: 
+- Artículo 67: Ingreso de centroamericanos
+- Artículo 68: Ingreso de personas por razones humanitarias
+- Artículo 69: Ingresos a solicitud de autoridad competente
+- Artículo 70: Ingresos temporales por razones de transporte
+- Artículo 71: Situaciones no previstas
+- Artículo 72: Permanencia
+- Artículo 73: Estatus ordinario migratorio
+- Artículo 74: Turistas o viajeros
+- Artículo 75: Residentes temporales
+- Artículo 76: Reglas generales del estatus de residente temporal
+- Artículo 77: Regla especial para el estatus de residente temporal de estudio
+- Artículo 78: Residentes permanentes
+- Artículo 79: Disposiciones administrativas
+- Artículo 80: Registros
+- Artículo 81: Estatus extraordinario de permanencia
+- Artículo 82: Estatus de pennanencla provisional
+- Artículo 83: Categorlas de estatus de permanencia de atención especial
+- Artículo 84: Residencia temporal para solicitantes de la condición de refugiado
+- Artículo 85: Estatus de permanencia por razón humanitaria
+- Artículo 86: Órganos internacionales
+- Artículo 87: Estatus especial
+- Artículo 88: Egreso ordinario de personas extranjeras de Guatemala
+- Artículo 89: Impedimentos migratorios de egreso
+- Artículo 90: Documentos de viaje
+- Artículo 91: Obtención del pasaporte
+- Artículo 92: Ciases de pasaportes
+- Artículo 93: Documento Especial de Viaje
+- Artículo 94: Características y vigencia de los pasaportes
+- Artículo 95: Nulidad y anulabilidad
+- Artículo 97: Verificación en razón de protección
+- Artículo 98: Derecho especial de pasaportes diplomáticos
+- Artículo 99: 
+- Artículo 100: Identidad de Jos residentes temporales y permanentes
+- Artículo 101: Identidad de estatus extraordinario migratorio
+- Artículo 102: Identidad de las personas con estatus migratorio especial
+- Artículo 103: Documentos de viaje
+- Artículo 104: Documento de viaje para asílados o refugiados, refugio o por
+- Artículo 105: Visas
+- Artículo 106: Planes de regularización
+- Artículo 107: Extranjero en situación irregular
+- Artículo 108: Emisión de los planes de regularización
+- Artículo 109: Solicitud del plan de regularización
+- Artículo 111: Características
+- Artículo 112: Sistema Migratorio Guatemalteco
+- Artículo 113: Confonnación
+- Artículo 114: Política Migratoria
+- Artículo 115: Principios de la Política Migratoria
+- Artículo 116: Autoridad Migratoria Nacional
+- Artículo 117: Integración
+- Artículo 118: Funciones
+- Artículo 119: Rectoría política internacional
+- Artículo 120: Creación y descentralización
+- Artículo 121: Misión
+- Artículo 122: Funciones
+- Artículo 123: Rectirsos financieros
+- Artículo 124: Director General
+- Artículo 125: Selección
+- Artículo 126: Calidades para ser Director General
+- Artículo 127: Prohibiciones para ser Director General
+- Artículo 128: Suspensión de funciones
+- Artículo 129: Remoción del cargo
+- Artículo 130: Sustitución
+- Artículo 131: Funciones generales
+- Artículo 132: , Funciones especificas
+- Artículo 133: Representación
+- Artículo 134: Subdirector General
+- Artículo 135: Funciones del Subdirector General
+- Artículo 136: Subdirecciones
+- Artículo 137: Autoridad y jerarquía de las subdirecciones
+- Artículo 138: Nombramientos
+- Artículo 139: Estructura orgánica de las subdirecciones
+- Artículo 140: Definición de las estructuras administrativas y operativas
+- Artículo 141: Definición de la estructura de apoyo técnico
+- Artículo 142: Definición de la estructura administrativa
+- Artículo 143: Ampliación, creación, modificación y fusión
+- Artículo 144: Subdirección de Auditoría Interna
+- Artículo 145: Órganos asesores
+- Artículo 146: Nombramiento y autoridad de los departamentos
+- Artículo 147: Función
+- Artículo 148: Ampliación
+- Artículo 149: Carrera migratoria
+- Artículo 150: Manual
+- Artículo 151: Oposición
+- Artículo 152: Dirección, El Subdirector General tiene a su cargo aprobar y
+- Artículo 153: Relación con órganos de derechos humanos
+- Artículo 154: Relación con la Comisión de Migrantes del Congreso de la República
+- Artículo 155: Relación con instancias Internacionales
+- Artículo 156: Relación con entidades de la sociedad civil
+- Artículo 157: Relación con otras dependencias del Estado
+- Artículo 158: Complementariedad
+- Artículo 159: Fortalecimiento mutuo
+- Artículo 160: Acciones, conjuntas
+- Artículo 161: Consejo de Atención y Protección
+- Artículo 162: Conformación
+- Artículo 163: Integración
+- Artículo 164: Sesiones ordinarias y extraordinarias
+- Artículo 165: Distribución de responsabilidades
+- Artículo 166: Seguridad
+- Artículo 167: Coordinación
+- Artículo 168: Detención
+- Artículo 169: Niñez mlgrante no acompañada y separada de sus familias
+- Artículo 170: Principios
+- Artículo 171: Unidad de Oficiales de Protección de la Infancia
+- Artículo 172: Apoyo y asístencia a cónsules
+- Artículo 173: Niflez y adolescencia migrante no acompañada y separada de su
+- Artículo 174: Niñez y adolescencia guatemalteca migrante no acompañada
+- Artículo 175: Proceso de recepción del niño, niña o adolescente
+- Artículo 176: Proceso judicial de protección
+- Artículo 177: Autoridad competente
+- Artículo 178: Solicitud
+- Artículo 179: Solicitud especial
+- Artículo 180: Representación legal e intérprete
+- Artículo 181: Confidencialidad
+- Artículo 182: Recursos
+- Artículo 183: Denegación definitiva
+- Artículo 184: Cesación del estatuto de refugiado
+- Artículo 185: Opción a la residencia
+- Artículo 186: Agilización del procedimiento
+- Artículo 187: Reglamentación
+- Artículo 188: Procedimiento general
+- Artículo 189: Plazos
+- Artículo 190: Recursos
+- Artículo 191: Reglamentación
+- Artículo 192: Potestad sancionatoria
+- Artículo 193: Faltas
+- Artículo 194: Sanciones
+- Artículo 195: Sanción de abandono inmediato del país
+- Artículo 196: Recursos_ Las personas sancionadas tienen derecho a recurrir la decisión
+- Artículo 197: Procedimiento independiente Las sanciones administrativas son distintas
+- Artículo 198: Reporte de desaparición
+- Artículo 199: Atención institucional
+- Artículo 200: Mecanismo de búsqueda
+- Artículo 201: Facilitación de traslados
+- Artículo 202: , Repatriación de cadáveres
+- Artículo 203: Migrantes extranjeros desaparecidos de forma presunta en el territorio
+- Artículo 204: Prohibición de cremación
+- Artículo 205: Amparo y exhibición personal
+- Artículo 206: Facilitación de mecanismos de búsqueda
+- Artículo 207: Búsqueda de niños, niñas y adolescentes migrantes no acompañados
+- Artículo 208: Supervisión
+- Artículo 209: Asistencia y protección
+- Artículo 210: Colaboración privada
+- Artículo 211: Prohibición
+- Artículo 212: 
+- Artículo 213: Obligación
+- Artículo 214: Puesto migratorio
+- Artículo 215: Trabajadores de los medios de transporte
+- Artículo 216: Listados
+- Artículo 217: Pasajeros en tránsito
+- Artículo 218: Trabajadores guatemaltecos migrantes y reclutadores
+- Artículo 219: Auxilio y asistencia de trabajadores migrantes guatemaltecos
+- Artículo 220: No afectación de derechos laborales
+- Artículo 221: Sindicatos
+- Artículo 222: Pacto colectivo
+- Artículo 223: Incorporación a carrera
+- Artículo 224: Plena vigencia de derechos
+- Artículo 225: Clases pasivas
+- Artículo 226: Del inicio de las actividades
+- Artículo 227: De la conformación de la Autoridad Migratoria Nacional y el
+- Artículo 228: Gradualidad de la transición
+- Artículo 229: , Acompaiiamíento de la Contraloria General de Cuentas
+- Artículo 230: Archivos
+- Artículo 231: Presupuesto
+- Artículo 232: Transferencia de bienes
+- Artículo 233: Puestos migrc
+- Artículo 234: Plan único de regularización
+- Artículo 235: Regularización de residentes
+- Artículo 236: Vigencias de solicitudes, procedimientos y trámites
+- Artículo 237: Fortalecimiento de la red de protección consular
+- Artículo 238: Reglamento
+- Artículo 239: Se reforma el pnmer párrafo y se derogan las literales
+- Artículo 240: Se reforma el articulo 8 del Decreto Número 46-2007 del
+- Artículo 241: Se deroga, del Decreto Número 95-98 del Congreso de la
+- Artículo 242: Se deroga el Acuerdo Gubernativo 383-2001, Reglamento para la
+- Artículo 243: Quedan derogadas todas las disposiciones legales y reglamentarias que en
+- Artículo 244: Los epígrafes de los artículos del presente Código no tienen
+- Artículo 245: Vigencia especial
+- Artículo 246: Vigencia

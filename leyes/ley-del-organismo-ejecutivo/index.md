@@ -1,0 +1,73 @@
+# Ley del Organismo Ejecutivo (Decreto 114-97)
+
+Fuente original: `leyes_raw/LEXIFINA_ley-del-organismo-ejecutivo.txt`. 55 artículos en 1 archivo(s).
+
+Fuente: copia secundaria `lexifina/guatemala-law` (decretos/1997/114-97-ley-del-organismo-ejecutivo), un archivo por artículo concatenados; Texto: copia secundaria de WIPO Lex, <https://www.wipo.int/wipolex/en/legislation/details/2017>. Sin reformas posteriores garantizadas; verificar vigencia.
+
+> Números de artículo no reconocidos en el PDF (derogados, omitidos o con encabezado ilegible; consultar el PDF): 38.
+
+## Resumen por archivo
+
+| Archivo | Contenido | Artículos |
+|---|---|---|
+| [ley-completa.md](ley-completa.md) | Texto completo | 1 a 56 |
+
+## Detalle: estructura y artículos por archivo
+
+### [ley-completa.md](ley-completa.md) — Texto completo
+
+- Artículo 1: AMBITO DE LA LEY
+- Artículo 2: COMPETENCIA DEL ORGANISMO EJECUTIVO
+- Artículo 3: DELEGACION
+- Artículo 4: PRINCIPIOS QUE RIGEN LA FUNCION ADMINISTRATIVA
+- Artículo 5: INTEGRACION DEL ORGANISMO EJECUTIVO
+- Artículo 6: AUTORIDAD SUPERIOR DEL ORGANISMO EJECUTIVO
+- Artículo 7: ATRIBUCIONES DEL PRESIDENTE Y VICEPRESIDENTE DE LA REPUBLICA
+- Artículo 8: NATURALEZA DE LAS SECRETARIAS DE LA PRESIDENCIA
+- Artículo 9: SECRETARIA GENERAL DE LA PRESIDENCIA
+- Artículo 10: SECRETARIA PRIVADA DE LA PRESIDENCIA
+- Artículo 11: SECRETARIA DE COORDINACION EJECUTIVA DE LA PRESIDENCIA
+- Artículo 12: SECRETARIA DE COMUNICACION SOCIAL DE LA PRESIDENCIA
+- Artículo 13: SECRETARIA DE ANALISIS ESTRATEGICO DE LA PRESIDENCIA
+- Artículo 14: TER
+- Artículo 15: ADECUACION DEL REGLAMENTO ORGANICO INTERNO
+- Artículo 16: CONSEJO DE MINISTROS
+- Artículo 17: FUNCIONES DEL CONSEJO DE MINISTROS
+- Artículo 18: GABINETES ESPECIFICOS
+- Artículo 19: MINISTERIOS
+- Artículo 20: MINISTROS DE ESTADO
+- Artículo 21: JERARQUIA ADMINISTRATIVA DE LOS MINISTROS DE ESTADO
+- Artículo 22: ACTUACION MINISTERIAL
+- Artículo 23: RECTORIA SECTORIAL
+- Artículo 24: ESTRUCTURA ADMINISTRATIVA DE LOS MINISTERIOS DE ESTADO
+- Artículo 25: UNIDADES ESPECIALES DE EJECUCION
+- Artículo 26: DEPENDENCIA ADMINISTRATIVA
+- Artículo 27: ATRIBUCIONES GENERALES DE LOS MINISTROS
+- Artículo 28: FUNCIONES ADMINISTRATIVAS DE LOS MINISTERIOS
+- Artículo 29: ?BIS?
+- Artículo 30: MINISTERIO DE COMUNICACIONES, TRANSPORTE, OBRAS PUBLICAS Y VIVIENDA
+- Artículo 31: MINISTERIO DE CULTURA Y DEPORTES
+- Artículo 32: MINISTERIO DE ECONOMIA
+- Artículo 33: MINISTERIO DE EDUCACION
+- Artículo 34: MINISTERIO DE ENERGIA Y MINAS
+- Artículo 35: MINISTERIO DE FINANZAS PUBLICAS
+- Artículo 36: MINISTERIO DE GOBERNACION
+- Artículo 37: MINISTERIO DE LA DEFENSA NACIONAL
+- Artículo 39: MINISTERIO DE SALUD PUBLICA Y ASISTENCIA SOCIAL
+- Artículo 40: MINISTERIO DE TRABAJO Y PREVISION SOCIAL
+- Artículo 41: GOBERNADORES DEPARTAMENTALES
+- Artículo 42: NOMBRAMIENTOS Y CALIDADES
+- Artículo 43: DESTITUCIONES
+- Artículo 44: JURISDICCION
+- Artículo 45: SEDE DE LA GOBERNACION
+- Artículo 46: DEPENDENCIA ADMINISTRATIVA
+- Artículo 47: ATRIBUCIONES DE LOS GOBERNADORES DEPARTAMENTALES
+- Artículo 48: FUNCIONAMIENTO DE LAS GOBERNACIONES DEPARTAMENTALES
+- Artículo 49: REGLAMENTO ORGANICO INTERNO DE LOS MINISTERIOS DE ESTADO
+- Artículo 50: REGLAMENTO ORGANICO INTERNO DE LAS SECRETARIAS DE LA PRESIDENCIA
+- Artículo 51: FONDOS SOCIALES
+- Artículo 52: TRANSITORIO
+- Artículo 53: Se reforma el artículo 18 del Código Civil, Decreto Ley 106, el cual queda así
+- Artículo 54: DEROGATORIAS
+- Artículo 55: TRANSITORIO
+- Artículo 56: VIGENCIA
