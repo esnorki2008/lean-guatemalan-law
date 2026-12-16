@@ -1,0 +1,62 @@
+import Guatemala.Textos.Migracion
+
+namespace Guatemala
+
+/- Lote 91: Código de Migración (Decreto 44-2016): derechos del migrante, refugio y asilo, estatus
+   migratorios, documentos de viaje, regularización y estructura institucional (texto con OCR). -/
+def reglasLote91 : List Regla := [
+  ⟨Migracion.art2, [.hecho "personaEnTerritorioNacional"], .derecho, "accederEnIgualdadAServiciosPublicosDeSaludEducacionTrabajoYVivienda"⟩,
+  ⟨Migracion.art4, [.hecho "personaExtranjera"], .derecho, "establecerseEnElPaisConSuFamiliaOParaFormarlaOReunificarla"⟩,
+  ⟨Migracion.art5, [.hecho "personaExtranjera"], .derecho, "obtenerPropiedadesEInvertirEnEmpresasLicitas"⟩,
+  ⟨Migracion.art8, [.hecho "derechosDeTratadosRatificadosPorGuatemala"], .afirma, "seConsideranIncorporadosAunqueNoFiguren"⟩,
+  ⟨Migracion.art10, [.hecho "personaNacionalOExtranjeraEnTerritorioNacional"], .derecho, "proteccionDelEstadoDeSuIntegridadVidaYLibertad"⟩,
+  ⟨Migracion.art14, [.hecho "personaAdultaMayorMigranteEnVulnerabilidad"], .derecho, "serAtendidaYAbrigada"⟩,
+  ⟨Migracion.art17, [.hecho "personaExtranjeraOGuatemaltecaRetornada"], .derecho, "recibirInformacionSobreSuSituacionYGestiones"⟩,
+  ⟨Migracion.art17, [.hecho "autoridadMigratoria"], .prohibe, "confiscarRetenerODestruirDocumentosDelMigrante"⟩,
+  ⟨Migracion.art21, [.hecho "personaTrabajadoraMigrante"], .derecho, "mismosDerechosLaboralesQueLosGuatemaltecos"⟩,
+  ⟨Migracion.art26, [.hecho "personaExtranjeraConActividadRemuneradaEnTerritorioNacional"], .afirma, "trabajadorMigratorio"⟩,
+  ⟨Migracion.art28, [.hecho "trabajadorMigratorioOSuFamilia"], .prohibe, "negarleComunicacionConRepresentantesConsularesODiplomaticos"⟩,
+  ⟨Migracion.art30, [.hecho "trabajadorMigranteDuranteSuEstadia"], .permite, "ingresarYEgresarDelPaisLasVecesNecesarias"⟩,
+  ⟨Migracion.art34, [.hecho "trabajadorMigranteOFamiliarAcompanante"], .permite, "serMiembroDeCooperativas"⟩,
+  ⟨Migracion.art43, [.hecho "personaExtranjeraEnPuestoMigratorioOficial"], .permite, "solicitarRefugioAlIngresar"⟩,
+  ⟨Migracion.art45, [.hecho "personaConEstatutoDeRefugiado"], .obliga, "cumplirLosDeberesPrevistosEnLaLeyGuatemalteca"⟩,
+  ⟨Migracion.art47, [.hecho "personaQueHaCometidoDelitoContraLaPazDeGuerraOContraLaHumanidad"], .prohibe, "otorgarleEstatutoDeRefugiado"⟩,
+  ⟨Migracion.art49, [.hecho "migranteSolicitanteDeRefugioPorViolenciaSexual"], .derecho, "medidasEspecialesDeProteccion"⟩,
+  ⟨Migracion.art51, [.hecho "solicitanteDeRefugioQueIngresoDeFormaRegular"], .derecho, "mismosDerechosYObligacionesDeLaLegislacionGuatemalteca"⟩,
+  ⟨Migracion.art52, [.hecho "personaSolicitanteDeRefugioORefugiada"], .afirma, "presenciaYTramitesConfidenciales"⟩,
+  ⟨Migracion.art53, [.hecho "solicitanteDeRefugioMientrasSeResuelve"], .derecho, "documentoPersonalDeIdentidadEspecial"⟩,
+  ⟨Migracion.art58, [.hecho "normaMigratoria"], .afirma, "seInterpretaEnFavorDeLosDerechosDeLosMigrantes"⟩,
+  ⟨Migracion.art59, [.hecho "disposicionDeSaludSeguridadOOrdenPublico"], .permite, "limitarElDerechoAMigrar"⟩,
+  ⟨Migracion.art59, [.hecho "ordenOSentenciaJudicial"], .permite, "limitarElDerechoAMigrar"⟩,
+  ⟨Migracion.art64, [.hecho "incumplimientoDeObligacionesDePersonaExtranjera"], .afirma, "generaResponsabilidadAdministrativaYPermiteSolicitarAbandonoOExpulsion"⟩,
+  ⟨Migracion.art64, [.hecho "personaExtranjeraQueHaCometidoDelito"], .afirma, "seProcedeConformeALasLeyesPenales"⟩,
+  ⟨Migracion.art66, [.hecho "ordenDeCapturaInternacional"], .prohibe, "ingresarAlPais"⟩,
+  ⟨Migracion.art66, [.hecho "senaladoDeDelitosDelEstatutoDeRoma"], .prohibe, "ingresarAlPais"⟩,
+  ⟨Migracion.art66, [.hecho "perseguidoPenalmentePorDelitosComunesContraVidaPropiedadOLibertad"], .prohibe, "ingresarAlPais"⟩,
+  ⟨Migracion.art68, [.hecho "catastrofeNaturalEnPaisesVecinos"], .permite, "ingresoPorRazonesHumanitarias"⟩,
+  ⟨Migracion.art68, [.hecho "emergenciaMedicaParaSalvarLaVida"], .permite, "ingresoPorRazonesHumanitarias"⟩,
+  ⟨Migracion.art73, [.hecho "personaExtranjeraTuristaOViajero"], .afirma, "estatusOrdinarioMigratorio"⟩,
+  ⟨Migracion.art73, [.hecho "personaExtranjeraResidenteTemporal"], .afirma, "estatusOrdinarioMigratorio"⟩,
+  ⟨Migracion.art73, [.hecho "personaExtranjeraResidentePermanente"], .afirma, "estatusOrdinarioMigratorio"⟩,
+  ⟨Migracion.art76, [.hecho "personaQueDeseaResidenciaTemporal", .hecho "condicionesMigratoriasRegularesEnGuatemala"], .permite, "iniciarTramiteAnteInstitutoGuatemaltecoDeMigracion"⟩,
+  ⟨Migracion.art78, [.hecho "residenteTemporal", .minimo "aniosComoResidenteTemporal" 5], .permite, "obtenerResidenciaPermanente"⟩,
+  ⟨Migracion.art78, [.hecho "matrimonioOUnionDeHechoConPersonaGuatemalteca", .minimo "aniosDeMatrimonioOUnion" 1], .permite, "obtenerResidenciaPermanente"⟩,
+  ⟨Migracion.art82, [.hecho "ordenJudicialParaComparecerComoTestigoPeritoOVictima"], .permite, "permanenciaProvisional"⟩,
+  ⟨Migracion.art82, [.hecho "solicitudDeRefugio", .maximo "diasDePermanenciaProvisional" 30], .permite, "permanenciaProvisionalProrrogable"⟩,
+  ⟨Migracion.art83, [.hecho "victimaDeTorturaTrataOViolenciaSexual"], .permite, "permanenciaDeAtencionEspecial"⟩,
+  ⟨Migracion.art85, [.hecho "ingresoPorRazonesDelArticulo68"], .afirma, "permanenciaPorRazonHumanitaria"⟩,
+  ⟨Migracion.art93, [.hecho "personaRefugiadaReconocidaPorGuatemala"], .derecho, "documentoEspecialDeViajeParaUnaSolaSalidaYEntrada"⟩,
+  ⟨Migracion.art97, [.hecho "documentoDeViajeParaMenorNoAcompanadoEnElExterior"], .obliga, "consulVerificarConLaProcuraduriaQueNoEsteReportadoComoDesaparecido"⟩,
+  ⟨Migracion.art105, [.hecho "visaDeGuatemala"], .afirma, "autorizaIngresarTransitarPermanecerYEgresarPorElTiempoDelDocumento"⟩,
+  ⟨Migracion.art107, [.hecho "extranjeroQueIngresoDeBuenaFe", .negativo "tieneEstatusOrdinarioMigratorio"], .afirma, "situacionIrregular"⟩,
+  ⟨Migracion.art108, [.hecho "solicitudDeLaAutoridadMigratoriaNacional"], .permite, "organismoEjecutivoEmitirPlanDeRegularizacionPorAcuerdoGubernativo"⟩,
+  ⟨Migracion.art111, [.hecho "planDeRegularizacionDeExtranjeros"], .afirma, "esTemporalYConPlazosDefinidos"⟩,
+  ⟨Migracion.art113, [.hecho "sistemaMigratorioGuatemalteco"], .obliga, "reunirseComoMinimoUnaVezAlAnio"⟩,
+  ⟨Migracion.art120, [.hecho "institutoGuatemaltecoDeMigracion"], .afirma, "competenciaExclusivaParaEjecutarLaPoliticaMigratoria"⟩,
+  ⟨Migracion.art125, [.hecho "directorGeneralDelInstitutoDeMigracion"], .afirma, "periodoDeCincoAniosProrrogables"⟩,
+  ⟨Migracion.art127, [.hecho "candidatoAlDirectorGeneralConProcesoPenalPendiente"], .prohibe, "nombrarloDirectorGeneral"⟩,
+  ⟨Migracion.art127, [.hecho "candidatoAlDirectorGeneralMinistroDeCultoOLiderReligioso"], .prohibe, "nombrarloDirectorGeneral"⟩,
+  ⟨Migracion.art129, [.hecho "directorGeneralCondenadoEnSentenciaFirmePorDelitoDoloso"], .permite, "presidenteRemoverloDelCargo"⟩
+]
+
+end Guatemala

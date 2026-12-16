@@ -982,3 +982,10 @@ Carpeta: `leyes/ley-reguladora-de-las-areas-de-reserva-territoriales/` · PDF: `
 - `leyes/ley-reguladora-de-las-areas-de-reserva-territoriales/ley-completa.md` — **Texto completo** · arts. 1 a 36
   - Estructura: —
   - Palabras clave: arrendamiento, áreas, estado, presente, ocret, reserva, metros, contrato, inmueble, territoriales, areas, control, trámite, vigencia
+
+## Ley del Servicio Cívico (Decreto 20-2003)
+Carpeta: `leyes/ley-del-servicio-civico/` · PDF: `leyes_raw/LEY_SERVICIO_CIVICO_20-2003.pdf` · 53 artículos
+
+- `leyes/ley-del-servicio-civico/ley-completa.md` — **Texto completo** · arts. 1 a 53
+  - Estructura: CAPITULO I DISPOSICIONES GENERALES; CAPITULO II ORGANIZACION; CAPITULO III FORMAS DE PARTICIPACION; CAPITULO IV EXCEPCIONES; CAPITULO V DERECHOS Y OBLIGACIONES DENTRO DEL SERVICIO CIVICO SOCIAL; CAPITULO VI FORMAS DE PRESTACION DEL SERVICIO CIVICO; CAPITULO VII RECURSOS; CAPITULO VIII DISPOSICIONES TRANSITORIAS Y FINALES
+  - Palabras clave: servicio, cívico, junta, social, nacional, prestación, ciudadano, prestar, forma, militar, juntas, convocatoria, sorteo, ciudadanos

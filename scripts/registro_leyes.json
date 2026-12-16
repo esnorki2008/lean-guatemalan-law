@@ -1,0 +1,529 @@
+[
+ {
+  "slug": "codigo-civil",
+  "nombre": "Código Civil (Decreto Ley 106, con reformas hasta 2010)",
+  "pdf": "leyes_raw/CODIGO_CIVIL_DL106.pdf",
+  "raw": "CODIGO_CIVIL_DL106.pdf",
+  "nota": "> Copia del ICNL (texto con reformas hasta 2010). Los artículos 560-578 y 2037-2042 no aparecen en el PDF fuente (posible derogación/omisión); verificar reformas posteriores."
+ },
+ {
+  "slug": "codigo-de-trabajo",
+  "nombre": "Código de Trabajo (Decreto 1441 del Congreso de la República)",
+  "pdf": "leyes_raw/CODIGO_DE_TRABAJO_1441.pdf",
+  "raw": "CODIGO_DE_TRABAJO_1441.pdf",
+  "fin": "^\\s*ANEXO\\s+I\\s*$",
+  "nota": "> Edición del Ministerio de Trabajo; se excluyen los anexos (reglamentos y convenios) que acompañan al código en el PDF. Verificar reformas posteriores (p. ej. Decreto 7-2017).",
+  "ini": "^\\s*ART[ÍI]CULO 1\\.\\s"
+ },
+ {
+  "slug": "codigo-de-comercio",
+  "nombre": "Código de Comercio (Decreto 2-70 del Congreso de la República)",
+  "pdf": "leyes_raw/CODIGO_DE_COMERCIO_2-70.pdf",
+  "raw": "CODIGO_DE_COMERCIO_2-70.pdf"
+ },
+ {
+  "slug": "codigo-procesal-civil-y-mercantil",
+  "nombre": "Código Procesal Civil y Mercantil (Decreto Ley 107)",
+  "pdf": "leyes_raw/CODIGO_PROCESAL_CIVIL_Y_MERCANTIL_DL107.pdf",
+  "raw": "CODIGO_PROCESAL_CIVIL_Y_MERCANTIL_DL107.pdf"
+ },
+ {
+  "slug": "ley-contra-la-delincuencia-organizada",
+  "nombre": "Ley contra la Delincuencia Organizada (Decreto 21-2006)",
+  "pdf": "leyes_raw/LEY_CONTRA_DELINCUENCIA_ORGANIZADA_21-2006.pdf",
+  "raw": "LEY_CONTRA_DELINCUENCIA_ORGANIZADA_21-2006.pdf"
+ },
+ {
+  "slug": "ley-de-acceso-a-la-informacion-publica",
+  "nombre": "Ley de Acceso a la Información Pública (Decreto 57-2008)",
+  "pdf": "leyes_raw/LEY_ACCESO_INFORMACION_PUBLICA_57-2008.pdf",
+  "raw": "LEY_ACCESO_INFORMACION_PUBLICA_57-2008.pdf"
+ },
+ {
+  "slug": "ley-de-contrataciones-del-estado",
+  "nombre": "Ley de Contrataciones del Estado (Decreto 57-92)",
+  "pdf": "leyes_raw/LEY_CONTRATACIONES_DEL_ESTADO_57-92.pdf",
+  "raw": "LEY_CONTRATACIONES_DEL_ESTADO_57-92.pdf"
+ },
+ {
+  "slug": "ley-contra-la-corrupcion",
+  "nombre": "Ley contra la Corrupción (Decreto 31-2012)",
+  "pdf": "leyes_raw/LEY_CONTRA_LA_CORRUPCION_31-2012.pdf",
+  "raw": "LEY_CONTRA_LA_CORRUPCION_31-2012.pdf"
+ },
+ {
+  "slug": "ley-contra-el-femicidio",
+  "nombre": "Ley contra el Femicidio y otras Formas de Violencia contra la Mujer (Decreto 22-2008)",
+  "pdf": "leyes_raw/LEY_CONTRA_FEMICIDIO_22-2008.pdf",
+  "raw": "LEY_CONTRA_FEMICIDIO_22-2008.pdf"
+ },
+ {
+  "slug": "ley-de-transito",
+  "nombre": "Ley de Tránsito (Decreto 132-96)",
+  "pdf": "leyes_raw/LEY_DE_TRANSITO_132-96.pdf",
+  "raw": "LEY_DE_TRANSITO_132-96.pdf"
+ },
+ {
+  "slug": "ley-contra-el-lavado-de-dinero",
+  "nombre": "Ley contra el Lavado de Dinero u Otros Activos (Decreto 67-2001)",
+  "pdf": "leyes_raw/LEY_CONTRA_LAVADO_DE_DINERO_67-2001.pdf",
+  "raw": "LEY_CONTRA_LAVADO_DE_DINERO_67-2001.pdf",
+  "nota": "> **Posiblemente derogada**: según Prensa Libre y un boletín de Andersen, el Decreto 15-2026 (publicado el 17-jun-2026, Ley Integral para la Prevención y Represión del Lavado de Dinero u Otros Activos y del Financiamiento del Terrorismo) deroga el Decreto 67-2001. Verificar. Texto histórico."
+ },
+ {
+  "slug": "ley-contra-la-narcoactividad",
+  "nombre": "Ley contra la Narcoactividad (Decreto 48-92 del Congreso de la República, con reformas)",
+  "pdf": "leyes_raw/LEY_CONTRA_NARCOACTIVIDAD_48-92.pdf",
+  "raw": "LEY_CONTRA_NARCOACTIVIDAD_48-92.pdf"
+ },
+ {
+  "slug": "ley-de-armas-y-municiones",
+  "nombre": "Ley de Armas y Municiones (Decreto 15-2009)",
+  "pdf": "leyes_raw/LEY_DE_ARMAS_Y_MUNICIONES_15-2009.pdf",
+  "raw": "LEY_DE_ARMAS_Y_MUNICIONES_15-2009.pdf"
+ },
+ {
+  "slug": "codigo-de-migracion",
+  "nombre": "Código de Migración (Decreto 44-2016)",
+  "pdf": "leyes_raw/CODIGO_DE_MIGRACION_44-2016.pdf",
+  "raw": "CODIGO_DE_MIGRACION_44-2016.pdf",
+  "nota": "> **Aviso de calidad:** OCR de la edición del Diario de Centro América; puede haber errores de reconocimiento. Ante dudas, el PDF es la fuente de verdad."
+ },
+ {
+  "slug": "ley-de-servicio-civil",
+  "nombre": "Ley de Servicio Civil (Decreto 1748 del Congreso de la República)",
+  "pdf": "leyes_raw/LEY_DE_SERVICIO_CIVIL_1748.pdf",
+  "raw": "LEY_DE_SERVICIO_CIVIL_1748.pdf"
+ },
+ {
+  "slug": "ley-de-probidad",
+  "nombre": "Ley de Probidad y Responsabilidades de Funcionarios y Empleados Públicos (Decreto 89-2002)",
+  "pdf": "leyes_raw/LEY_DE_PROBIDAD_89-2002.pdf",
+  "raw": "LEY_DE_PROBIDAD_89-2002.pdf"
+ },
+ {
+  "slug": "ley-organica-de-la-contraloria-general-de-cuentas",
+  "nombre": "Ley Orgánica de la Contraloría General de Cuentas (Decreto 31-2002, actualizada a 2016)",
+  "pdf": "leyes_raw/LEY_ORGANICA_CGC_31-2002.pdf",
+  "raw": "LEY_ORGANICA_CGC_31-2002.pdf"
+ },
+ {
+  "slug": "ley-organica-del-presupuesto",
+  "nombre": "Ley Orgánica del Presupuesto (Decreto 101-97, con reformas)",
+  "pdf": "leyes_raw/LEY_ORGANICA_DEL_PRESUPUESTO_101-97.pdf",
+  "raw": "LEY_ORGANICA_DEL_PRESUPUESTO_101-97.pdf",
+  "nota": "> Copia con reformas (Decreto 13-2013 y anteriores). Verificar reformas posteriores."
+ },
+ {
+  "slug": "ley-del-impuesto-al-valor-agregado",
+  "nombre": "Ley del Impuesto al Valor Agregado (Decreto 27-92), texto de copia del TSE",
+  "pdf": "leyes_raw/LEY_IVA_27-92.pdf",
+  "raw": "LEY_IVA_27-92.pdf",
+  "nota": "> Copia del TSE con reformas. Los artículos 179 y 181 que aparecen al final pertenecen al Decreto 10-2012 (reformas); los artículos 59-70 y 78-… no se reconocieron o fueron derogados; verificar vigencia."
+ },
+ {
+  "slug": "ley-organica-del-organismo-legislativo",
+  "nombre": "Ley Orgánica del Organismo Legislativo (Decreto 63-94 y sus reformas)",
+  "pdf": "leyes_raw/LEY_ORGANICA_ORGANISMO_LEGISLATIVO_63-94.pdf",
+  "raw": "LEY_ORGANICA_ORGANISMO_LEGISLATIVO_63-94.pdf"
+ },
+ {
+  "slug": "ley-de-proteccion-integral-de-la-ninez-y-adolescencia",
+  "nombre": "Ley de Protección Integral de la Niñez y Adolescencia (Decreto 27-2003)",
+  "pdf": "leyes_raw/LEY_PINA_27-2003.pdf",
+  "raw": "LEY_PINA_27-2003.pdf"
+ },
+ {
+  "slug": "codigo-municipal",
+  "nombre": "Código Municipal (Decreto 12-2002)",
+  "pdf": "leyes_raw/CODIGO_MUNICIPAL_12-2002.pdf",
+  "raw": "CODIGO_MUNICIPAL_12-2002.pdf"
+ },
+ {
+  "slug": "ley-del-organismo-judicial",
+  "nombre": "Ley del Organismo Judicial (Decreto 2-89 del Congreso de la República)",
+  "pdf": "leyes_raw/LEY_DEL_ORGANISMO_JUDICIAL_2-89.pdf",
+  "raw": "LEY_DEL_ORGANISMO_JUDICIAL_2-89.pdf"
+ },
+ {
+  "slug": "codigo-tributario",
+  "nombre": "Código Tributario (Decreto 6-91 del Congreso de la República)",
+  "pdf": "leyes_raw/CODIGO_TRIBUTARIO_6-91_wikisource.txt",
+  "raw": "CODIGO_TRIBUTARIO_6-91_wikisource.txt",
+  "nota": "> Transcripción de Wikisource (no es fuente oficial); puede diferir del texto vigente (reformas posteriores, p. ej. Decretos 20-2006 y 10-2012). Verificar contra el Diario de Centro América."
+ },
+ {
+  "slug": "ley-de-bancos-y-grupos-financieros",
+  "nombre": "Ley de Bancos y Grupos Financieros (Decreto 19-2002)",
+  "pdf": "leyes_raw/LEY_DE_BANCOS_19-2002.pdf",
+  "raw": "LEY_DE_BANCOS_19-2002.pdf",
+  "nota": "> Copia publicada por el Banguat (versión 2021); verificar reformas posteriores."
+ },
+ {
+  "slug": "ley-de-actualizacion-tributaria",
+  "nombre": "Ley de Actualización Tributaria (Decreto 10-2012: ISR, vehículos, IVA y otros)",
+  "pdf": "leyes_raw/LEY_ACTUALIZACION_TRIBUTARIA_10-2012.pdf",
+  "raw": "LEY_ACTUALIZACION_TRIBUTARIA_10-2012.pdf",
+  "nota": "> Copia del ICNL del texto original de 2012; no incorpora reformas posteriores (p. ej. 2019, 2022); verificar vigencia."
+ },
+ {
+  "slug": "ley-contra-la-violencia-intrafamiliar",
+  "nombre": "Ley para Prevenir, Sancionar y Erradicar la Violencia Intrafamiliar (Decreto 97-96)",
+  "pdf": "leyes_raw/LEY_VIOLENCIA_INTRAFAMILIAR_97-96.pdf",
+  "raw": "LEY_VIOLENCIA_INTRAFAMILIAR_97-96.pdf"
+ },
+ {
+  "slug": "ley-contra-la-violencia-sexual-explotacion-y-trata",
+  "nombre": "Ley contra la Violencia Sexual, Explotación y Trata de Personas (Decreto 9-2009)",
+  "pdf": "leyes_raw/LEY_VIOLENCIA_SEXUAL_TRATA_9-2009.pdf",
+  "raw": "LEY_VIOLENCIA_SEXUAL_TRATA_9-2009.pdf"
+ },
+ {
+  "slug": "ley-de-la-carrera-judicial",
+  "nombre": "Ley de la Carrera Judicial (Decreto 32-2016)",
+  "pdf": "leyes_raw/LEY_CARRERA_JUDICIAL_32-2016.pdf",
+  "raw": "LEY_CARRERA_JUDICIAL_32-2016.pdf",
+  "nota": "> Texto original de 2016; no incorpora el Decreto 17-2017 ni reformas posteriores; verificar vigencia."
+ },
+ {
+  "slug": "ley-de-consejos-de-desarrollo-urbano-y-rural",
+  "nombre": "Ley de los Consejos de Desarrollo Urbano y Rural (Decreto 11-2002)",
+  "pdf": "leyes_raw/LEY_CONSEJOS_DESARROLLO_11-2002.pdf",
+  "raw": "LEY_CONSEJOS_DESARROLLO_11-2002.pdf"
+ },
+ {
+  "slug": "ley-de-proteccion-y-mejoramiento-del-medio-ambiente",
+  "nombre": "Ley de Protección y Mejoramiento del Medio Ambiente (Decreto 68-86)",
+  "pdf": "leyes_raw/LEY_MEDIO_AMBIENTE_68-86.pdf",
+  "raw": "LEY_MEDIO_AMBIENTE_68-86.pdf",
+  "nota": "> Verificar reformas (Decretos 75-91, 1-93 y 90-2000)."
+ },
+ {
+  "slug": "ley-forestal",
+  "nombre": "Ley Forestal (Decreto 101-96)",
+  "pdf": "leyes_raw/LEY_FORESTAL_101-96.pdf",
+  "raw": "LEY_FORESTAL_101-96.pdf",
+  "nota": "> Copia del INAB; verificar reformas (p. ej. Decreto 90-2000)."
+ },
+ {
+  "slug": "ley-de-mineria",
+  "nombre": "Ley de Minería (Decreto 48-97)",
+  "pdf": "leyes_raw/LEY_DE_MINERIA_48-97.pdf",
+  "raw": "LEY_DE_MINERIA_48-97.pdf",
+  "nota": "> Copia del CENTER; verificar reformas y fallos de la Corte de Constitucionalidad (p. ej. art. 71).",
+  "fin": "^\\s*ANEXOS\\s*$"
+ },
+ {
+  "slug": "ley-de-propiedad-industrial",
+  "nombre": "Ley de Propiedad Industrial (Decreto 57-2000)",
+  "pdf": "leyes_raw/LEY_PROPIEDAD_INDUSTRIAL_57-2000.pdf",
+  "raw": "LEY_PROPIEDAD_INDUSTRIAL_57-2000.pdf",
+  "nota": "> Copia de FAOLEX del texto original; no incorpora reformas (Decreto 11-2006, 9-2003, 3-2013, etc.)."
+ },
+ {
+  "slug": "codigo-de-salud",
+  "nombre": "Código de Salud (Decreto 90-97)",
+  "pdf": "leyes_raw/CODIGO_DE_SALUD_90-97.pdf",
+  "raw": "CODIGO_DE_SALUD_90-97.pdf",
+  "nota": "> Copia de la BVS-USAC; verificar reformas."
+ },
+ {
+  "slug": "ley-de-educacion-nacional",
+  "nombre": "Ley de Educación Nacional (Decreto Legislativo 12-91)",
+  "pdf": "leyes_raw/LEY_EDUCACION_NACIONAL_12-91.pdf",
+  "raw": "LEY_EDUCACION_NACIONAL_12-91.pdf",
+  "nota": "> Copia de SITEAL/UNESCO; verificar reformas."
+ },
+ {
+  "slug": "ley-del-mercado-de-valores-y-mercancias",
+  "nombre": "Ley del Mercado de Valores y Mercancías (Decreto 34-96)",
+  "pdf": "leyes_raw/LEY_MERCADO_VALORES_34-96.pdf",
+  "raw": "LEY_MERCADO_VALORES_34-96.pdf",
+  "nota": "> Copia de la SSF de El Salvador que incluye las reformas del Decreto 49-2008; verificar reformas posteriores."
+ },
+ {
+  "slug": "ley-de-adopciones",
+  "nombre": "Ley de Adopciones (Decreto 77-2007)",
+  "pdf": "leyes_raw/LEY_ADOPCIONES_77-2007.pdf",
+  "raw": "LEY_ADOPCIONES_77-2007.pdf"
+ },
+ {
+  "slug": "ley-monetaria",
+  "nombre": "Ley Monetaria (Decreto 17-2002)",
+  "pdf": "leyes_raw/LEY_MONETARIA_17-2002.pdf",
+  "raw": "LEY_MONETARIA_17-2002.pdf",
+  "nota": "> Copia del Banguat; verificar reformas."
+ },
+ {
+  "slug": "ley-organica-del-banco-de-guatemala",
+  "nombre": "Ley Orgánica del Banco de Guatemala (Decreto 16-2002)",
+  "pdf": "leyes_raw/LEY_ORGANICA_BANGUAT_16-2002.pdf",
+  "raw": "LEY_ORGANICA_BANGUAT_16-2002.pdf",
+  "nota": "> Copia del Banguat (2013); verificar reformas."
+ },
+ {
+  "slug": "ley-de-supervision-financiera",
+  "nombre": "Ley de Supervisión Financiera (Decreto 18-2002)",
+  "pdf": "leyes_raw/LEY_SUPERVISION_FINANCIERA_18-2002.pdf",
+  "raw": "LEY_SUPERVISION_FINANCIERA_18-2002.pdf",
+  "nota": "> Copia del Banguat (2013); verificar reformas."
+ },
+ {
+  "slug": "ley-de-sociedades-financieras-privadas",
+  "nombre": "Ley de Sociedades Financieras Privadas (Decreto-Ley 208)",
+  "pdf": "leyes_raw/LEY_SOCIEDADES_FINANCIERAS_PRIVADAS_DL208.pdf",
+  "raw": "LEY_SOCIEDADES_FINANCIERAS_PRIVADAS_DL208.pdf",
+  "nota": "> Copia del Banguat; verificar reformas."
+ },
+ {
+  "slug": "ley-de-almacenes-generales-de-deposito",
+  "nombre": "Ley de Almacenes Generales de Depósito (Decreto 1746)",
+  "pdf": "leyes_raw/LEY_ALMACENES_GENERALES_DEPOSITO_1746.pdf",
+  "raw": "LEY_ALMACENES_GENERALES_DEPOSITO_1746.pdf",
+  "nota": "> Copia del Banguat; verificar reformas."
+ },
+ {
+  "slug": "ley-de-entidades-de-microfinanzas-y-de-microfinanzas-sin-fines-de-lucro",
+  "nombre": "Ley de Entidades de Microfinanzas y de Entidades de Microfinanzas sin Fines de Lucro (Decreto 25-2016)",
+  "pdf": "leyes_raw/LEY_MICROFINANZAS_25-2016.pdf",
+  "raw": "LEY_MICROFINANZAS_25-2016.pdf",
+  "nota": "> Copia del Banguat (2021)."
+ },
+ {
+  "slug": "ley-de-areas-protegidas",
+  "nombre": "Ley de Áreas Protegidas (Decreto 4-89)",
+  "pdf": "leyes_raw/LEY_AREAS_PROTEGIDAS_4-89.pdf",
+  "raw": "LEY_AREAS_PROTEGIDAS_4-89.pdf",
+  "nota": "> Copia de Defensores de la Naturaleza; verificar reformas (Decretos 18-89, 110-96, 117-97)."
+ },
+ {
+  "slug": "ley-general-de-descentralizacion",
+  "nombre": "Ley General de Descentralización (Decreto 14-2002)",
+  "pdf": "leyes_raw/LEY_DESCENTRALIZACION_14-2002.pdf",
+  "raw": "LEY_DESCENTRALIZACION_14-2002.pdf"
+ },
+ {
+  "slug": "ley-de-idiomas-nacionales",
+  "nombre": "Ley de Idiomas Nacionales (Decreto 19-2003)",
+  "pdf": "leyes_raw/LEY_IDIOMAS_NACIONALES_19-2003.pdf",
+  "raw": "LEY_IDIOMAS_NACIONALES_19-2003.pdf"
+ },
+ {
+  "slug": "ley-del-servicio-municipal",
+  "nombre": "Ley del Servicio Municipal (Decreto 1-87)",
+  "pdf": "leyes_raw/LEY_SERVICIO_MUNICIPAL_1-87.pdf",
+  "raw": "LEY_SERVICIO_MUNICIPAL_1-87.pdf",
+  "nota": "> Copia de la SCP; verificar reformas."
+ },
+ {
+  "slug": "ley-de-dignificacion-y-promocion-integral-de-la-mujer",
+  "nombre": "Ley de Dignificación y Promoción Integral de la Mujer (Decreto 7-99)",
+  "pdf": "leyes_raw/LEY_DIGNIFICACION_MUJER_7-99.pdf",
+  "raw": "LEY_DIGNIFICACION_MUJER_7-99.pdf"
+ },
+ {
+  "slug": "ley-de-desarrollo-social",
+  "nombre": "Ley de Desarrollo Social (Decreto 42-2001)",
+  "pdf": "leyes_raw/LEY_DESARROLLO_SOCIAL_42-2001.pdf",
+  "raw": "LEY_DESARROLLO_SOCIAL_42-2001.pdf"
+ },
+ {
+  "slug": "ley-de-vivienda",
+  "nombre": "Ley de Vivienda (Decreto 9-2012)",
+  "pdf": "leyes_raw/LEY_VIVIENDA_9-2012.pdf",
+  "raw": "LEY_VIVIENDA_9-2012.pdf"
+ },
+ {
+  "slug": "ley-del-fondo-de-tierras",
+  "nombre": "Ley del Fondo de Tierras (Decreto 24-99)",
+  "pdf": "leyes_raw/LEY_FONDO_DE_TIERRAS_24-99.pdf",
+  "raw": "LEY_FONDO_DE_TIERRAS_24-99.pdf",
+  "nota": "> Verificar reformas (Decreto 7-2010)."
+ },
+ {
+  "slug": "ley-del-registro-de-informacion-catastral",
+  "nombre": "Ley del Registro de Información Catastral (Decreto 41-2005)",
+  "pdf": "leyes_raw/LEY_REGISTRO_INFORMACION_CATASTRAL_41-2005.pdf",
+  "raw": "LEY_REGISTRO_INFORMACION_CATASTRAL_41-2005.pdf"
+ },
+ {
+  "slug": "ley-del-sistema-nacional-de-seguridad-alimentaria-y-nutricional",
+  "nombre": "Ley del Sistema Nacional de Seguridad Alimentaria y Nutricional (Decreto 32-2005)",
+  "pdf": "leyes_raw/LEY_SEGURIDAD_ALIMENTARIA_32-2005.pdf",
+  "raw": "LEY_SEGURIDAD_ALIMENTARIA_32-2005.pdf"
+ },
+ {
+  "slug": "ley-de-libre-negociacion-de-divisas",
+  "nombre": "Ley de Libre Negociación de Divisas (Decreto 94-2000)",
+  "pdf": "leyes_raw/LEY_NEGOCIACION_DIVISAS_94-2000.pdf",
+  "raw": "LEY_NEGOCIACION_DIVISAS_94-2000.pdf",
+  "nota": "> Copia del Banguat (2013); verificar reformas posteriores."
+ },
+ {
+  "slug": "ley-de-garantias-mobiliarias",
+  "nombre": "Ley de Garantías Mobiliarias (Decreto 51-2007)",
+  "pdf": "leyes_raw/LEY_GARANTIAS_MOBILIARIAS_51-2007.pdf",
+  "raw": "LEY_GARANTIAS_MOBILIARIAS_51-2007.pdf",
+  "nota": "> Copia del Banguat (2013, incorpora reformas hasta esa fecha); verificar reformas posteriores."
+ },
+ {
+  "slug": "ley-para-prevenir-y-reprimir-el-financiamiento-del-terrorismo",
+  "nombre": "Ley para Prevenir y Reprimir el Financiamiento del Terrorismo (Decreto 58-2005)",
+  "pdf": "leyes_raw/LEY_FINANCIAMIENTO_TERRORISMO_58-2005.pdf",
+  "raw": "LEY_FINANCIAMIENTO_TERRORISMO_58-2005.pdf",
+  "nota": "> **Posiblemente derogada**: según Prensa Libre y un boletín de Andersen, el Decreto 15-2026 (publicado el 17-jun-2026) la deroga junto con el Decreto 67-2001. Verificar. Texto histórico."
+ },
+ {
+  "slug": "ley-para-el-control-de-animales-peligrosos",
+  "nombre": "Ley para el Control de Animales Peligrosos (Decreto 22-2003)",
+  "pdf": "leyes_raw/LEY_ANIMALES_PELIGROSOS_22-2003.pdf",
+  "raw": "LEY_ANIMALES_PELIGROSOS_22-2003.pdf"
+ },
+ {
+  "slug": "ley-para-el-reconocimiento-de-las-comunicaciones-y-firmas-electronicas",
+  "nombre": "Ley para el Reconocimiento de las Comunicaciones y Firmas Electrónicas (Decreto 47-2008)",
+  "pdf": "leyes_raw/LEY_FIRMAS_ELECTRONICAS_47-2008.pdf",
+  "raw": "LEY_FIRMAS_ELECTRONICAS_47-2008.pdf",
+  "nota": "> Escaneo de la publicación del Diario de Centro América con capa de texto; puede traer texto ajeno al decreto y errores."
+ },
+ {
+  "slug": "reglamento-del-registro-nacional-forestal",
+  "nombre": "Reglamento del Registro Nacional Forestal (certificación del acta JD.26.2015 del INAB)",
+  "pdf": "leyes_raw/REGLAMENTO_REGISTRO_NACIONAL_FORESTAL_INAB.pdf",
+  "raw": "REGLAMENTO_REGISTRO_NACIONAL_FORESTAL_INAB.pdf",
+  "nota": "> Reglamento del Registro Nacional Forestal (no el Reglamento de la Ley Forestal). Verificar reformas."
+ },
+ {
+  "slug": "reglamento-de-la-ley-de-contrataciones-del-estado-1992",
+  "nombre": "Reglamento de la Ley de Contrataciones del Estado (Acuerdo Gubernativo 1056-92)",
+  "pdf": "leyes_raw/REGLAMENTO_CONTRATACIONES_1056-92.pdf",
+  "raw": "REGLAMENTO_CONTRATACIONES_1056-92.pdf",
+  "nota": "> **Derogado** por el Acuerdo Gubernativo 122-2016 (según fuentes secundarias); texto histórico. Falta el AG 122-2016 (ver PENDIENTES.md)."
+ },
+ {
+  "slug": "reglamento-de-la-ley-organica-del-presupuesto",
+  "nombre": "Reglamento de la Ley Orgánica del Presupuesto (Acuerdo Gubernativo 540-2013)",
+  "pdf": "leyes_raw/REGLAMENTO_PRESUPUESTO_540-2013.pdf",
+  "raw": "REGLAMENTO_PRESUPUESTO_540-2013.pdf",
+  "nota": "> Publicación del Diario de Centro América del 3-ene-2014 (copia USAC); no incorpora reformas posteriores."
+ },
+ {
+  "slug": "ley-de-transito-y-su-reglamento-compilado",
+  "nombre": "Ley de Tránsito y su Reglamento (compilado con reformas: AG 273-98, 395-2013, 335-2014)",
+  "pdf": "leyes_raw/LEY_TRANSITO_Y_REGLAMENTO_COMPILADO.pdf",
+  "raw": "LEY_TRANSITO_Y_REGLAMENTO_COMPILADO.pdf",
+  "nota": "> Compilado de terceros (Soy502). **La numeración de artículos se reinicia** entre la Ley (Decreto 132-96) y el Reglamento; verificar en el PDF."
+ },
+ {
+  "slug": "ley-del-organismo-ejecutivo",
+  "nombre": "Ley del Organismo Ejecutivo (Decreto 114-97)",
+  "pdf": "leyes_raw/LEXIFINA_ley-del-organismo-ejecutivo.txt",
+  "raw": "LEXIFINA_ley-del-organismo-ejecutivo.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/1997/114-97-ley-del-organismo-ejecutivo), un archivo por artículo concatenados; Texto: copia secundaria de WIPO Lex, <https://www.wipo.int/wipolex/en/legislation/details/2017>. Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-de-tarjetas-de-credito",
+  "nombre": "Ley de Tarjetas de Crédito (Decreto 2-2024)",
+  "pdf": "leyes_raw/LEXIFINA_ley-de-tarjetas-de-credito.txt",
+  "raw": "LEXIFINA_ley-de-tarjetas-de-credito.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/2024/2-2024-ley-de-tarjetas-de-credito), un archivo por artículo concatenados; Texto: copia secundaria, la copia escaneada que publica el Congreso (<https://www.congreso.gob.gt/assets/uploads/info_legislativo/decretos/0ede1-02-2024.pdf>), leída de la copia del Internet Archive < Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-organica-de-la-procuraduria-general-de-la-nacion",
+  "nombre": "Ley Orgánica de la Procuraduría General de la Nación (Decreto 7-2026)",
+  "pdf": "leyes_raw/LEXIFINA_ley-organica-de-la-procuraduria-general-de-la-nacion.txt",
+  "raw": "LEXIFINA_ley-organica-de-la-procuraduria-general-de-la-nacion.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/2026/7-2026-ley-organica-de-la-procuraduria-general-de-la-nacion), un archivo por artículo concatenados; Texto: copia secundaria, la edición del Diario de Centro América que publica el Congreso (<https://www.congreso.gob.gt/assets/uploads/info_legislativo/decretos/d6a1c-7-2026.pdf>), leída de la copia de Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-organica-del-credito-hipotecario-nacional",
+  "nombre": "Ley Orgánica del Crédito Hipotecario Nacional de Guatemala (Decreto 25-79)",
+  "pdf": "leyes_raw/LEXIFINA_ley-organica-del-credito-hipotecario-nacional.txt",
+  "raw": "LEXIFINA_ley-organica-del-credito-hipotecario-nacional.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/1979/25-79-ley-organica-del-credito-hipotecario-nacional-de-guatemala), un archivo por artículo concatenados; Decreto Número 25-79 del Congreso de la República de Guatemala. Publicado en el Diario de Centro América el 1979-05-30. En vigor desde 1979-06-14 (publication + 15 days (its own in-force clause); publ Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-de-la-autoridad-designada-del-sistema-portuario-nacional",
+  "nombre": "Ley de la Autoridad Designada del Sistema Portuario Nacional (Decreto 26-2024)",
+  "pdf": "leyes_raw/LEXIFINA_ley-de-la-autoridad-designada-del-sistema-portuario-nacional.txt",
+  "raw": "LEXIFINA_ley-de-la-autoridad-designada-del-sistema-portuario-nacional.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/2024/26-2024-ley-de-la-autoridad-designada-del-sistema-portuario-nacional), un archivo por artículo concatenados; Texto: copia secundaria, la edición del Diario de Centro América que publica el Congreso (<https://www.congreso.gob.gt/assets/uploads/info_legislativo/decretos/a4009-26-2024.pdf>), leída de la copia d Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-de-sanidad-vegetal-y-animal",
+  "nombre": "Ley de Sanidad Vegetal y Animal (Decreto 36-98)",
+  "pdf": "leyes_raw/LEXIFINA_ley-de-sanidad-vegetal-y-animal.txt",
+  "raw": "LEXIFINA_ley-de-sanidad-vegetal-y-animal.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/1998/36-98-ley-de-sanidad-vegetal-y-animal), un archivo por artículo concatenados; Texto: copia secundaria de FAOLEX, <https://faolex.fao.org/en/documents/LEX-FAOC014897/decreto-n-36-98-ley-de-sanidad-vegetal-y-animal-gtm-1998>. Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-general-de-pesca-y-acuicultura",
+  "nombre": "Ley General de Pesca y Acuicultura (Decreto 80-2002)",
+  "pdf": "leyes_raw/LEXIFINA_ley-general-de-pesca-y-acuicultura.txt",
+  "raw": "LEXIFINA_ley-general-de-pesca-y-acuicultura.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/2002/80-02-ley-general-de-pesca-y-acuicultura), un archivo por artículo concatenados; Texto: copia secundaria de FAOLEX, <https://faolex.fao.org/en/documents/LEX-FAOC038848/decreto-n-80-02-ley-general-de-pesca-y-acuicultura-gtm-2002>. Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-de-caza",
+  "nombre": "Ley de Caza (Decreto 36-2004)",
+  "pdf": "leyes_raw/LEXIFINA_ley-de-caza.txt",
+  "raw": "LEXIFINA_ley-de-caza.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/2004/36-04-ley-de-caza), un archivo por artículo concatenados; Texto: copia secundaria de FAOLEX, <https://faolex.fao.org/en/documents/LEX-FAOC054703/decreto-n-36-04-ley-de-caza-gtm-2004>. Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-para-la-atencion-integral-del-cancer",
+  "nombre": "Ley para la Atención Integral del Cáncer (Decreto 7-2024)",
+  "pdf": "leyes_raw/LEXIFINA_ley-para-la-atencion-integral-del-cancer.txt",
+  "raw": "LEXIFINA_ley-para-la-atencion-integral-del-cancer.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/2024/7-2024-ley-para-la-atencion-integral-del-cancer), un archivo por artículo concatenados; Texto: copia secundaria, la edición del Diario de Centro América que publica el Congreso (<https://www.congreso.gob.gt/assets/uploads/info_legislativo/decretos/bef42-07-2024.pdf>), leída de la copia d Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-de-vacunacion",
+  "nombre": "Ley de Vacunación (Decreto 25-2024)",
+  "pdf": "leyes_raw/LEXIFINA_ley-de-vacunacion.txt",
+  "raw": "LEXIFINA_ley-de-vacunacion.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/2024/25-2024-ley-de-vacunacion), un archivo por artículo concatenados; Texto: copia secundaria, la edición del Diario de Centro América que publica el Congreso (<https://www.congreso.gob.gt/assets/uploads/info_legislativo/decretos/15302-25-2024.pdf>), leída de la copia d Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-de-escuelas-e-institutos-normales-con-especialidades",
+  "nombre": "Ley de Escuelas e Institutos Normales con Especialidades (Decreto 4-2026)",
+  "pdf": "leyes_raw/LEXIFINA_ley-de-escuelas-e-institutos-normales-con-especialidades.txt",
+  "raw": "LEXIFINA_ley-de-escuelas-e-institutos-normales-con-especialidades.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/2026/4-2026-ley-de-escuelas-e-institutos-normales-con-especialidades), un archivo por artículo concatenados; Texto: copia secundaria, la edición del Diario de Centro América que publica el Congreso (<https://www.congreso.gob.gt/assets/uploads/info_legislativo/decretos/594ac-4-2026.pdf>), leída de la copia de Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-organica-del-instituto-guatemalteco-de-turismo",
+  "nombre": "Ley Orgánica del Instituto Guatemalteco de Turismo (Decreto 1701)",
+  "pdf": "leyes_raw/LEXIFINA_ley-organica-del-instituto-guatemalteco-de-turismo.txt",
+  "raw": "LEXIFINA_ley-organica-del-instituto-guatemalteco-de-turismo.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/1967/1701-ley-organica-del-instituto-guatemalteco-de-turismo), un archivo por artículo concatenados; Texto: copia secundaria de FAOLEX, <https://faolex.fao.org/en/documents/LEX-FAOC206964/decreto-n-1701-ley-organica-del-instituto-guatemalteco-de-tu-gtm-1967>. Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-reguladora-de-las-areas-de-reserva-territoriales",
+  "nombre": "Ley Reguladora de las Áreas de Reserva Territoriales del Estado (Decreto 126-97)",
+  "pdf": "leyes_raw/LEXIFINA_ley-reguladora-de-las-areas-de-reserva-territoriales.txt",
+  "raw": "LEXIFINA_ley-reguladora-de-las-areas-de-reserva-territoriales.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/1997/126-97-ley-reguladora-de-las-areas-de-reserva-territoriales), un archivo por artículo concatenados; Texto: copia secundaria de FAOLEX, <https://faolex.fao.org/en/documents/LEX-FAOC061842/decreto-n-126-97-ley-reguladora-de-las-areas-de-reserva-terr-gtm-1997>. Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-de-parcelamientos-urbanos",
+  "nombre": "Ley de Parcelamientos Urbanos (Decreto 1427)",
+  "pdf": "leyes_raw/LEXIFINA_ley-de-parcelamientos-urbanos.txt",
+  "raw": "LEXIFINA_ley-de-parcelamientos-urbanos.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/1961/1-427-61-ley-de-parcelamientos-urbanos), un archivo por artículo concatenados; Texto: copia secundaria de FAOLEX, <https://faolex.fao.org/en/documents/LEX-FAOC061742/decreto-n-1-427-61-ley-de-parcelamientos-urbanos-gtm-1961>. Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-de-canteras",
+  "nombre": "Ley de Canteras (Decreto 47-69)",
+  "pdf": "leyes_raw/LEXIFINA_ley-de-canteras.txt",
+  "raw": "LEXIFINA_ley-de-canteras.txt",
+  "nota": "Fuente: copia secundaria `lexifina/guatemala-law` (decretos/1969/47-69-y-mo-1-o-ley-de-canteras), un archivo por artículo concatenados; Decreto Número 47-69 del Congreso de la República de Guatemala. Publicado en el Diario de Centro América el 1969-09-19. En vigor desde 1969-09-20 (publication + 1 day (its own in-force clause); public Sin reformas posteriores garantizadas; verificar vigencia."
+ },
+ {
+  "slug": "ley-del-servicio-civico",
+  "nombre": "Ley del Servicio Cívico (Decreto 20-2003)",
+  "pdf": "leyes_raw/LEY_SERVICIO_CIVICO_20-2003.pdf",
+  "raw": "LEY_SERVICIO_CIVICO_20-2003.pdf",
+  "nota": "Fuente: copia del PDF incluida como fixture en el repo público `aleg001/legalize-gt` (engine/tests/fixtures/gt/sample-civic-service.pdf; SHA-256 e07588e40dd31d32ced019398de8d1cf2117fee3119a128f3b118adc09eab18e), de origen declarado oficial (Congreso). No se pudo descargar el original del Congreso. Texto con capa digital; reformas posteriores no verificadas."
+ }
+]

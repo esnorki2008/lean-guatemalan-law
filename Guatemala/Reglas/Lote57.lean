@@ -1,0 +1,58 @@
+import Guatemala.Textos.Civil
+
+namespace Guatemala
+
+/- Lote 57: Código Civil, Libro II, arts. 700–759: accesión por especificación, usufructo (constitución,
+   derechos, obligaciones, extinción), uso, habitación y servidumbres (concepto y clases). -/
+def reglasLote57 : List Regla := [
+  ⟨Civil.art700, [.hecho "nuevaEspecieHechaDeMalaFe"], .permite, "duenoDeLaMateriaQuedarseConLaObraSinPagar"⟩,
+  ⟨Civil.art702, [.hecho "cosaComunEntrePropietariosDeLasMaterias"], .permite, "cadaUnoPedirSuVentaPorCuentaDeLosInteresados"⟩,
+  ⟨Civil.art703, [.hecho "usufructo"], .afirma, "frutosNaturalesYCivilesPertenecenAlUsufructuario"⟩,
+  ⟨Civil.art704, [.hecho "usufructo"], .afirma, "seConstituyePorContratoOActoDeUltimaVoluntad"⟩,
+  ⟨Civil.art705, [.hecho "usufructo"], .prohibe, "constituirseAPerpetuidad"⟩,
+  ⟨Civil.art706, [.hecho "usufructoSinTiempoFijado"], .afirma, "constituidoPorTodaLaVidaDelUsufructuario"⟩,
+  ⟨Civil.art707, [.hecho "usufructoAFavorDeVariasPersonasSimultaneamente", .negativo "derechoDeAcrecerExpreso"], .niega, "derechoDeAcrecer"⟩,
+  ⟨Civil.art708, [.hecho "acreedoresDelUsufructuario"], .permite, "embargarLosProductosDelUsufructo"⟩,
+  ⟨Civil.art710, [.hecho "frutosCiviles"], .afirma, "pertenecenAlUsufructuarioDiaPorDia"⟩,
+  ⟨Civil.art711, [.hecho "usufructoDeCosasMueblesQueSeDeterioranLentamente"], .permite, "usarlasSegunSuNaturalezaYDestino"⟩,
+  ⟨Civil.art712, [.hecho "usufructoDeHeredad"], .obliga, "conservarBosquesYReponerArbolesDerribados"⟩,
+  ⟨Civil.art713, [.hecho "usufructoDeCosasQueSeConsumenConElUso"], .obliga, "restituirIgualGeneroCantidadYCalidad"⟩,
+  ⟨Civil.art716, [.hecho "usufructuario"], .permite, "gozarPorSiArrendarOEnajenarSuDerecho"⟩,
+  ⟨Civil.art717, [.hecho "mejorasDelUsufructuario"], .niega, "derechoAAbonoDeMejoras"⟩,
+  ⟨Civil.art718, [.hecho "usufructoCedidoATercero"], .afirma, "cedenteYCesionarioSolidariamenteResponsables"⟩,
+  ⟨Civil.art719, [.hecho "usufructuario"], .prohibe, "constituirServidumbresPerpetuas"⟩,
+  ⟨Civil.art720, [.hecho "usufructuarioQueTomaPosesion"], .requiere, "inventarioDeMueblesYDescripcionDeInmuebles"⟩,
+  ⟨Civil.art721, [.hecho "usufructuario", .negativo "donanteConReservaDeUsufructo", .negativo "dispensadoPorElInstituyente"], .obliga, "garantizarElBuenUsoDeSuDerecho"⟩,
+  ⟨Civil.art722, [.hecho "usufructuarioQueNoPrestaGarantiaDebida"], .permite, "propietarioExigirAdministracionOVentaDeLosBienes"⟩,
+  ⟨Civil.art724, [.hecho "retardoEnDarGarantia"], .niega, "perdidaDelDerechoSobreLosFrutos"⟩,
+  ⟨Civil.art725, [.hecho "usufructuarioQueAbusaCausandoDeterioros"], .obliga, "darGarantiaAunSiNoEstabaObligado"⟩,
+  ⟨Civil.art726, [.hecho "usufructuario"], .obliga, "hacerLasReparacionesOrdinariasIndispensables"⟩,
+  ⟨Civil.art727, [.hecho "reparacionesExtraordinarias"], .afirma, "aCargoDelPropietario"⟩,
+  ⟨Civil.art727, [.hecho "necesidadUrgenteDeReparacionesExtraordinarias"], .obliga, "usufructuarioAvisarAlPropietario"⟩,
+  ⟨Civil.art728, [.hecho "omisionDelAvisoOportunoAlPropietario"], .afirma, "usufructuarioResponsableDeLaDestruccionPerdidaOMenoscabo"⟩,
+  ⟨Civil.art729, [.hecho "propietarioQueHaceReparacionesExtraordinarias"], .derecho, "interesLegalDeLoInvertidoMientrasDureElUsufructo"⟩,
+  ⟨Civil.art731, [.hecho "usufructoATituloGratuito"], .obliga, "usufructuarioSoportarImpuestosYContribuciones"⟩,
+  ⟨Civil.art732, [.hecho "fincaEmbargadaOVendidaJudicialmentePorDeudaDelPropietario"], .niega, "perjuicioAlUsufructoSalvoGravamenesAnterioresInscritos"⟩,
+  ⟨Civil.art734, [.hecho "perturbacionDeTerceroAlDerechoDelPropietario", .negativo "avisoDelUsufructuario"], .afirma, "usufructuarioResponsable"⟩,
+  ⟨Civil.art735, [.hecho "pleitoPorUsufructoOnerosoYGastosYCostas"], .afirma, "aCargoDelPropietario"⟩,
+  ⟨Civil.art738, [.hecho "muerteDelUsufructuario"], .afirma, "usufructoExtinguido"⟩,
+  ⟨Civil.art738, [.hecho "vencimientoDelPlazoORealizacionDeLaCondicionResolutoria"], .afirma, "usufructoExtinguido"⟩,
+  ⟨Civil.art738, [.hecho "reunionDelUsufructoYLaPropiedadEnUnaPersona"], .afirma, "usufructoExtinguido"⟩,
+  ⟨Civil.art738, [.hecho "renunciaDelUsufructuario", .negativo "fraudeDeAcreedores"], .afirma, "usufructoExtinguido"⟩,
+  ⟨Civil.art738, [.hecho "perdidaTotalDeLaCosaUsufructuada"], .afirma, "usufructoExtinguido"⟩,
+  ⟨Civil.art739, [.hecho "abusoDelUsufructuarioQueDeterioraLosBienes"], .afirma, "extincionSoloPorResolucionJudicial"⟩,
+  ⟨Civil.art741, [.hecho "impedimentoTemporalPorCasoFortuitoOFuerzaMayor"], .niega, "extincionDelUsufructoNiIndemnizacion"⟩,
+  ⟨Civil.art745, [.hecho "derechoDeUso"], .afirma, "servirseDeCosaAjenaEnLoQueBasteALasNecesidadesDelUsuarioYSuFamilia"⟩,
+  ⟨Civil.art747, [.hecho "derechosDeUsoYHabitacion"], .afirma, "seRegulanPorElTituloQueLosConstituye"⟩,
+  ⟨Civil.art748, [.hecho "derechosDeUsoYHabitacion"], .prohibe, "enajenarGravarOArrendar"⟩,
+  ⟨Civil.art749, [.hecho "goceDeUsoOHabitacion"], .requiere, "garantiaPreviaEInventarioConCitacionDelPropietario"⟩,
+  ⟨Civil.art751, [.hecho "usuarioQueTomaTodosLosFrutosOHabitacionistaQueOcupaTodaLaCasa"], .obliga, "hacerGastosDeCultivoOReparacionesOrdinarias"⟩,
+  ⟨Civil.art752, [.hecho "gravamenSobreUnPredioParaUsoDeOtroDeDistintoDueno"], .afirma, "servidumbre"⟩,
+  ⟨Civil.art753, [.hecho "servidumbre"], .afirma, "consisteEnNoHacerOEnTolerar"⟩,
+  ⟨Civil.art755, [.hecho "servidumbre"], .afirma, "inseparableDelInmuebleAlQuePertenece"⟩,
+  ⟨Civil.art756, [.hecho "servidumbre"], .afirma, "indivisible"⟩,
+  ⟨Civil.art757, [.hecho "servidumbre"], .afirma, "derivaDeLaSituacionNaturalDeLaLeyODeLaVoluntad"⟩,
+  ⟨Civil.art759, [.hecho "constitucionDeUnaServidumbre"], .afirma, "seEntiendenConcedidosLosMediosNecesariosParaSuUso"⟩
+]
+
+end Guatemala

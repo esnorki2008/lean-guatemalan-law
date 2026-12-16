@@ -1,0 +1,58 @@
+import Guatemala.Textos.Penal
+
+namespace Guatemala
+
+/- Lote 37: Código Penal, arts. 291–358: seguridad colectiva (transportes, salud),
+   falsificación de moneda y documentos, usurpación, economía nacional, quiebra. -/
+def reglasLote37 : List Regla := [
+  ⟨Penal.art291, [.hecho "desastreMaritimoFluvialOAereoConNaufragioOCaida"], .afirma, "prisionDeCuatroADoceAnios"⟩,
+  ⟨Penal.art292, [.hecho "poneEnPeligroOtroMedioDeTransportePublico"], .afirma, "prisionDeUnoATresAnios"⟩,
+  ⟨Penal.art292, [.hecho "poneEnPeligroOtroMedioDeTransportePublico", .hecho "resultaSiniestro"], .afirma, "prisionDeDosACincoAnios"⟩,
+  ⟨Penal.art293, [.hecho "desastreCulposo"], .afirma, "prisionDeUnoATresAnios"⟩,
+  ⟨Penal.art293, [.hecho "desastreCulposo", .hecho "resultaMuerteOLesionesGraves"], .afirma, "prisionDeDosASeisAnios"⟩,
+  ⟨Penal.art294, [.hecho "poneEnPeligroServiciosDeAguaLuzOEnergia"], .afirma, "prisionDeUnoACincoAnios"⟩,
+  ⟨Penal.art295, [.hecho "interrumpeTelecomunicacionesOComunicacionesPostales"], .afirma, "prisionDeDosACincoAnios"⟩,
+  ⟨Penal.art296, [.hecho "acometeAConductorDeCorrespondenciaParaApoderarse"], .afirma, "prisionDeTresASeisAnios"⟩,
+  ⟨Penal.art301, [.hecho "propagaDePropositoEnfermedadPeligrosaOContagiosa"], .afirma, "prisionDeUnoASeisAnios"⟩,
+  ⟨Penal.art302, [.hecho "envenenaAguaOSustanciaAlimenticiaOMedicinal"], .afirma, "prisionDeDosAOchoAnios"⟩,
+  ⟨Penal.art303, [.hecho "elaboraSustanciasAlimenticiasEnFormaPeligrosaParaLaSalud"], .afirma, "prisionDeUnoACincoAnios"⟩,
+  ⟨Penal.art303Bis, [.hecho "adulteraMedicamentos"], .afirma, "prisionDeSeisADiezAnios"⟩,
+  ⟨Penal.art304, [.hecho "suministraMedicamentosSinPrescripcionFacultativaNecesaria"], .afirma, "multaDeDoscientosATresMilQuetzales"⟩,
+  ⟨Penal.art306, [.hecho "siembraOCultivaPlantasProductorasDeEstupefacientesSinAutorizacion"], .afirma, "prisionDeTresACincoAniosYMultaDeQuinientosACincoMilQuetzales"⟩,
+  ⟨Penal.art307, [.hecho "introduceIlegalmenteFarmacosDrogasOEstupefacientes"], .afirma, "prisionDeTresACincoAniosYMultaDeQuinientosACincoMilQuetzales"⟩,
+  ⟨Penal.art308, [.hecho "trafico", .hecho "enCentrosEducativosOSusAlrededores"], .afirma, "penaAumentadaEnUnaTercera"⟩,
+  ⟨Penal.art309, [.hecho "facilitaLocalParaElTraficoOConsumoDeEstupefacientes"], .afirma, "prisionDeDosMesesAUnAnio"⟩,
+  ⟨Penal.art310, [.hecho "induceAlUsoDeEstupefacientes"], .afirma, "prisionDeTresACincoAniosYMultaDeQuinientosACincoMilQuetzales"⟩,
+  ⟨Penal.art311, [.hecho "inhumaOExhumaCadaverContraDisposicionesSanitarias"], .afirma, "prisionDeUnMesASeisMesesYMultaDeCincuentaATrescientosQuetzales"⟩,
+  ⟨Penal.art312, [.hecho "delitoCulposoDeLosArticulos301A304"], .afirma, "penaRebajadaEnDosTerceras"⟩,
+  ⟨Penal.art313, [.hecho "fabricaMonedaFalsa"], .afirma, "prisionDeDosADiezAnios"⟩,
+  ⟨Penal.art314, [.hecho "alteraMonedaLegitima"], .afirma, "prisionDeDosADiezAnios"⟩,
+  ⟨Penal.art315, [.hecho "introduceAlPaisMonedaFalsaOAlteradaASabiendas"], .afirma, "mismaPenaQueLaFabricacionOAlteracion"⟩,
+  ⟨Penal.art316, [.hecho "poneEnCirculacionMonedaFalsaOAlteradaASabiendas"], .afirma, "mismaPenaQueLaFabricacionOAlteracion"⟩,
+  ⟨Penal.art317, [.hecho "cercenaMonedaLegitima"], .afirma, "prisionDeSeisMesesADosAnios"⟩,
+  ⟨Penal.art318, [.hecho "recibioDeBuenaFeMonedaFalsaYLaPoneEnCirculacionASabiendas"], .afirma, "multaDeCincuentaADosMilQuetzales"⟩,
+  ⟨Penal.art319, [.hecho "emiteOHaceCircularPiezasMonetariasIlegitimamente"], .afirma, "prisionDeTresADoceAnios"⟩,
+  ⟨Penal.art321, [.hecho "haceDocumentoPublicoFalsoOAlteraUnoVerdadero"], .afirma, "prisionDeDosASeisAnios"⟩,
+  ⟨Penal.art322, [.hecho "insertaDeclaracionesFalsasEnDocumentoPublico"], .afirma, "prisionDeDosASeisAnios"⟩,
+  ⟨Penal.art323, [.hecho "falsificaDocumentoPrivado"], .afirma, "prisionDeUnoATresAnios"⟩,
+  ⟨Penal.art325, [.hecho "usaDocumentoFalsificadoASabiendas"], .afirma, "mismaPenaQueElAutorDeLaFalsificacion"⟩,
+  ⟨Penal.art326, [.hecho "facultativoExtiendeCertificadoFalsoDeEnfermedadOLesion"], .afirma, "multaDeTrescientosATresMilQuetzales"⟩,
+  ⟨Penal.art329, [.hecho "falsificaBilletesDeLoteria"], .afirma, "prisionDeDosASeisAnios"⟩,
+  ⟨Penal.art330, [.hecho "falsificaPlacasODistintivosParaVehiculos"], .afirma, "prisionDeUnoATresAnios"⟩,
+  ⟨Penal.art331, [.hecho "falsificaMarcasContrasenasOFirmasOficiales"], .afirma, "prisionDeUnoACuatroAnios"⟩,
+  ⟨Penal.art335, [.hecho "ejerceActosDeAutoridadSinTituloNiCausaLegitima"], .afirma, "prisionDeUnoATresAnios"⟩,
+  ⟨Penal.art336, [.hecho "seArrogaTituloAcademicoOEjerceProfesionSinHabilitacion"], .afirma, "prisionDeCincoAOchoAniosYMultaDeCincuentaMilADoscientosMilQuetzales"⟩,
+  ⟨Penal.art337, [.hecho "usaPublicamenteNombreSupuesto"], .afirma, "multaDeQuinientosATresMilQuetzales"⟩,
+  ⟨Penal.art338, [.hecho "usaComoPropioDocumentoDeIdentidadAjena"], .afirma, "prisionDeUnoATresAnios"⟩,
+  ⟨Penal.art339, [.hecho "usaIndebidamenteUniformeOInsignias"], .afirma, "multaDeCienAQuinientosQuetzales"⟩,
+  ⟨Penal.art343, [.hecho "destruyeMateriasPrimasOProductosConGraveDanoALaEconomia"], .afirma, "prisionDeUnoATresAnios"⟩,
+  ⟨Penal.art344, [.hecho "propagaEnfermedadEnPlantasOAnimales"], .afirma, "multaDeTrescientosATresMilQuetzales"⟩,
+  ⟨Penal.art345, [.hecho "propagacionCulposaDeEnfermedadEnPlantasOAnimales"], .afirma, "multaDeCincuentaAMilQuetzales"⟩,
+  ⟨Penal.art348, [.hecho "quiebraFraudulenta"], .afirma, "prisionDeDosADiezAniosEInhabilitacionPorDobleTiempo"⟩,
+  ⟨Penal.art349, [.hecho "quiebraCulpable"], .afirma, "prisionDeUnoACincoAniosEInhabilitacionPorDobleTiempo"⟩,
+  ⟨Penal.art352, [.hecho "seAlzaConSusBienesParaNoPagarSusObligaciones"], .afirma, "alzamientoDeBienes"⟩,
+  ⟨Penal.art357, [.hecho "imputaFalsamenteUnHechoQueDanaElCreditoMercantil"], .afirma, "multaDeDoscientosADosMilQuetzales"⟩,
+  ⟨Penal.art358, [.hecho "actoDeCompetenciaDesleal"], .afirma, "multaDeCincuentaMilACienMilQuetzales"⟩
+]
+
+end Guatemala

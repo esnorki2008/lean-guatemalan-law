@@ -1,0 +1,63 @@
+import Guatemala.Textos.Civil
+
+namespace Guatemala
+
+/- Lote 109: Código Civil (Decreto Ley 106), arts. 329–445: administración y cuentas de la tutela,
+   patrimonio familiar, Registro Civil (nacimientos, defunciones, matrimonios, extranjeros) y bienes.
+   Plazos en días o años; porcentajes en puntos; montos en quetzales. -/
+def reglasLote109 : List Regla := [
+  ⟨Civil.art330, [.hecho "tutorConMenorPupilo"], .obliga, "destinarAlMenorALaCarreraOficioOProfesionQueEligia"⟩,
+  ⟨Civil.art334, [.hecho "capitalDelPupiloImproductivoPorOmisionDelTutor"], .afirma, "tutorResponsableDeLosInteresesLegales"⟩,
+  ⟨Civil.art335, [.hecho "tutorQueLiquidaLaEmpresaDelMenorOCambiaSuGiro", .negativo "autorizacionJudicial"], .prohibe, "liquidarLaEmpresaOVariarElComercio"⟩,
+  ⟨Civil.art337, [.hecho "parienteDelTutorQueContrataSobreBienesDelPupilo", .negativo "coherederoOCoparticipeDelPupilo"], .prohibe, "contratarSobreLosBienesDelPupilo"⟩,
+  ⟨Civil.art338, [.hecho "tutorQueReconoceHijosDelPupilo", .negativo "consentimientoExpresoDelPupilo"], .prohibe, "reconocerlos"⟩,
+  ⟨Civil.art340, [.hecho "tutorOProtutorSinRemocionPorCulpa", .intervalo "porcentajeAnualDeRentasLiquidas" 5 15], .derecho, "retribucionAnualDeCincoAQuincePorCientoDeLasRentas"⟩,
+  ⟨Civil.art341, [.hecho "tutorYProtutorRemovidosPorSuCulpa"], .niega, "retribucion"⟩,
+  ⟨Civil.art343, [.hecho "tutor"], .obliga, "rendirCuentasAnualmenteYAlConcluirseLaTutela"⟩,
+  ⟨Civil.art344, [.hecho "rendicionAnualDeCuentasDeLaTutela"], .requiere, "intervencionDelProtutorYDelMinisterioPublico"⟩,
+  ⟨Civil.art345, [.hecho "terminoDelEjercicioDeLaTutela", .maximo "diasParaLaRendicionFinalDeCuentas" 60], .obliga, "tutorOHerederosRendirCuentasFinalesAlExpupilo"⟩,
+  ⟨Civil.art348, [.hecho "rendicionDeCuentasDeLaTutela"], .afirma, "gastosACargoDelMenorOIncapacitado"⟩,
+  ⟨Civil.art349, [.hecho "concluidaLaTutela"], .obliga, "tutorEntregarAlExpupiloTodosLosBienesYDocumentos"⟩,
+  ⟨Civil.art351, [.hecho "accionesEntreTutorYExpupilo", .minimo "aniosDesdeLaConclusionDeLaTutela" 5], .afirma, "seExtinguen"⟩,
+  ⟨Civil.art352, [.hecho "patrimonioFamiliar"], .afirma, "destinaBienesALaProteccionDelHogarYElSostenimientoDeLaFamilia"⟩,
+  ⟨Civil.art354, [.hecho "familia"], .afirma, "soloPuedeFundarseUnPatrimonioFamiliar"⟩,
+  ⟨Civil.art355, [.hecho "patrimonioFamiliarAlConstituirse", .maximo "valorEnQuetzales" 100000], .requiere, "valorNoMayorDeCienMilQuetzales"⟩,
+  ⟨Civil.art356, [.hecho "bienesConstituidosEnPatrimonioFamiliar"], .afirma, "indivisiblesInalienablesInembargablesYSinGravamen"⟩,
+  ⟨Civil.art357, [.hecho "constitucionDePatrimonioFamiliarEnFraudeDeAcreedores"], .prohibe, "hacerla"⟩,
+  ⟨Civil.art358, [.hecho "miembrosDeLaFamiliaBeneficiaria"], .obliga, "habitarLaCasaOExplotarPersonalmenteElBien"⟩,
+  ⟨Civil.art361, [.hecho "constitucionDelPatrimonioFamiliar"], .requiere, "aprobacionJudicialEInscripcionEnElRegistroDeLaPropiedad"⟩,
+  ⟨Civil.art362, [.hecho "representanteLegalDeLaFamilia"], .afirma, "administradorDelPatrimonioFamiliar"⟩,
+  ⟨Civil.art363, [.hecho "todosLosBeneficiariosCesanDeTenerDerechoAAlimentos"], .afirma, "terminaElPatrimonioFamiliar"⟩,
+  ⟨Civil.art366, [.hecho "extincionDelPatrimonioPorExpropiacion"], .obliga, "depositarLaIndemnizacionEnInstitucionBancaria"⟩,
+  ⟨Civil.art368, [.hecho "constitucionExtincionORedaccionDelPatrimonioFamiliar"], .afirma, "intervieneElMinisterioPublico"⟩,
+  ⟨Civil.art369, [.hecho "registroCivil"], .afirma, "institucionPublicaQueHaceConstarLosActosDelEstadoCivil"⟩,
+  ⟨Civil.art371, [.hecho "certificacionDeActasDelRegistroCivil"], .afirma, "pruebaElEstadoCivilDeLasPersonas"⟩,
+  ⟨Civil.art372, [.hecho "imposibleFijarLaFechaDeNacimiento"], .obliga, "juezAtribuirLaEdadFijadaPorExpertos"⟩,
+  ⟨Civil.art373, [.hecho "registroDelEstadoCivilDeUnMunicipio"], .afirma, "aCargoDeUnRegistradorNombradoPorElConcejoMunicipal"⟩,
+  ⟨Civil.art375, [.hecho "registradorCivil"], .afirma, "depositarioDelRegistroConFePublica"⟩,
+  ⟨Civil.art383, [.hecho "librosDelRegistroCivil"], .requiere, "cerrarseElTreintaYUnoDeDiciembreDeCadaAnio"⟩,
+  ⟨Civil.art385, [.hecho "registradorCivilMunicipal", .maximo "diaDelMesParaRemitirElCuadro" 10], .obliga, "remitirAlRegistradorDeLaCabeceraUnCuadroDelMovimiento"⟩,
+  ⟨Civil.art388, [.hecho "registrosDelEstadoCivil"], .afirma, "publicosYConInscripcionesGratuitas"⟩,
+  ⟨Civil.art391, [.hecho "nacimientoOcurridoEnLaRepublica", .maximo "diasParaDeclararElNacimiento" 30], .obliga, "declararloAlRegistroCivilParaSuInscripcion"⟩,
+  ⟨Civil.art392, [.hecho "nacimientoDeUnNino"], .obliga, "declararloElPadreOLaMadreOLasPersonasQueAsistieronAlParto"⟩,
+  ⟨Civil.art394, [.hecho "nacimientoEnHospitalCasaDeMaternidadOCarcel"], .obliga, "administradorDelEstablecimientoDeclararlo"⟩,
+  ⟨Civil.art395, [.hecho "actaDeNacimiento"], .prohibe, "consignarLaCondicionDeLosHijosOElEstadoCivilDeLosPadres"⟩,
+  ⟨Civil.art397, [.hecho "personaQueHallaAbandonadoARecienNacido"], .obliga, "declararElHecho"⟩,
+  ⟨Civil.art399, [.hecho "dosOMasRecienNacidosDelMismoParto"], .afirma, "inscripcionEnPartidaSeparadaParaCadaUno"⟩,
+  ⟨Civil.art400, [.hecho "muerteDelRecienNacido"], .niega, "eximirDeLaObligacionDeRegistrarElNacimientoYLaDefuncion"⟩,
+  ⟨Civil.art401, [.hecho "nacimientoDuranteUnViaje"], .afirma, "seInscribeEnElRegistroDeLaJurisdiccionDondeSeEfectuoElParto"⟩,
+  ⟨Civil.art405, [.hecho "defuncionEnLaRepublica"], .requiere, "inscribirseEnElRegistroCivilDelLugarDelFallecimiento"⟩,
+  ⟨Civil.art408, [.hecho "partidaDeDefuncion"], .requiere, "constanciaMedica"⟩,
+  ⟨Civil.art414, [.hecho "sepulturaDeCadaver", .negativo "constanciaDeDefuncionInscrita"], .prohibe, "sepultarlo"⟩,
+  ⟨Civil.art418, [.hecho "sentenciaQueDeclaraLaPresuncionDeMuerte"], .requiere, "inscripcionEnElRegistroCivilDelDomicilioDelPresuntoMuerto"⟩,
+  ⟨Civil.art420, [.hecho "muerteFueraDelLugarDelDomicilio", .maximo "diasParaComunicarAlRegistroDelDomicilio" 10], .obliga, "registradorInscribirlaYComunicarla"⟩,
+  ⟨Civil.art421, [.hecho "inhumacionClandestina", .negativo "mandatoJudicial"], .prohibe, "inscribirLaDefuncion"⟩,
+  ⟨Civil.art424, [.hecho "capitulacionesMatrimonialesOSuModificacion"], .requiere, "inscripcionEnElLibroRespectivo"⟩,
+  ⟨Civil.art429, [.hecho "reconocimientoPorSentenciaDeLosTribunales"], .obliga, "juezEnviarAlRegistroCopiaDeLaEjecutoria"⟩,
+  ⟨Civil.art432, [.hecho "extranjeroDomiciliadoEnLaRepublica"], .obliga, "inscribirseEnElRegistroCivil"⟩,
+  ⟨Civil.art434, [.hecho "domicilioDeLosExtranjerosEnLaRepublica"], .requiere, "certificacionDeLaPartidaDeInscripcionEnElRegistroCivil"⟩,
+  ⟨Civil.art442, [.hecho "cosaApropiable"], .afirma, "bienInmuebleOMueble"⟩,
+  ⟨Civil.art443, [.hecho "cosaNoExcluidaDelComercio"], .afirma, "puedeSerObjetoDeApropiacion"⟩
+]
+
+end Guatemala

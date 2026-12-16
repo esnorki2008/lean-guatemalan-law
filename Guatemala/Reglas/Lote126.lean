@@ -1,0 +1,63 @@
+import Guatemala.Textos.OrganismoLegislativo
+
+namespace Guatemala
+
+/- Lote 126: Ley Orgánica del Organismo Legislativo (Decreto 63-94), arts. 1–147 seleccionados:
+   órganos, Pleno, Junta Directiva, sesiones, debates, votaciones, iniciativas y veto. -/
+def reglasLote126 : List Regla := [
+  ⟨OrganismoLegislativo.art1, [.hecho "potestadLegislativa"], .afirma, "correspondeAlCongresoDeLaRepublica"⟩,
+  ⟨OrganismoLegislativo.art2, [.hecho "organismoLegislativo"], .afirma, "integradoPorLosDiputadosYElPersonalTecnicoYAdministrativo"⟩,
+  ⟨OrganismoLegislativo.art3, [.hecho "resolucionesDeEventosInternacionales"], .niega, "naturalezaDefinitiva"⟩,
+  ⟨OrganismoLegislativo.art7, [.hecho "pleno", .negativo "casoDeExcepcion"], .requiere, "quorumDeLaMitadMasUnoDeLosDiputados"⟩,
+  ⟨OrganismoLegislativo.art9, [.hecho "eleccionDeJuntaDirectiva"], .requiere, "mayoriaAbsolutaDeLosDiputadosQueIntegranElCongreso"⟩,
+  ⟨OrganismoLegislativo.art10, [.hecho "miembrosDeJuntaDirectiva"], .afirma, "duranUnAnoYPuedenSerReelectos"⟩,
+  ⟨OrganismoLegislativo.art12, [.hecho "inicioDeNuevoPeriodoLegislativo", .maximo "diasDeEneroParaSesionesPreparatorias" 10], .afirma, "seRealizanLasSesionesPreparatorias"⟩,
+  ⟨OrganismoLegislativo.art14, [.hecho "convocatoriaASesionOrdinaria", .minimo "horasDeAnticipacion" 24], .obliga, "juntaDirectivaCitarPorElMedioMasExpedito"⟩,
+  ⟨OrganismoLegislativo.art15, [.hecho "juntaDirectiva"], .obliga, "levantarActasDeLoQueDeliberaYResuelve"⟩,
+  ⟨OrganismoLegislativo.art15, [.hecho "diputado"], .derecho, "accesoALasActasDeLaJuntaDirectiva"⟩,
+  ⟨OrganismoLegislativo.art16Bis, [.hecho "presidenteJuntaDirectivaYDirectorGeneral"], .obliga, "administrarElPatrimonioDelCongresoSolidariaYMancomunadamente"⟩,
+  ⟨OrganismoLegislativo.art17, [.hecho "presidenteDelCongreso"], .afirma, "funcionarioDeMasAltaJerarquiaDelOrganismoLegislativo"⟩,
+  ⟨OrganismoLegislativo.art19, [.hecho "ausenciaOFaltaDelPresidente"], .afirma, "losVicepresidentesLoSustituyenEnSuOrden"⟩,
+  ⟨OrganismoLegislativo.art20, [.hecho "juntaDirectiva"], .afirma, "tieneCincoSecretariosConIgualesDerechos"⟩,
+  ⟨OrganismoLegislativo.art25, [.hecho "comisionDeDerechosHumanos"], .afirma, "seFormaPorUnDiputadoDeCadaPartidoPolitico"⟩,
+  ⟨OrganismoLegislativo.art35, [.hecho "comision"], .obliga, "elegirVicepresidenteYSecretarioYDarCuentaAlPleno"⟩,
+  ⟨OrganismoLegislativo.art39, [.hecho "comisionRequeridaPorElPleno"], .obliga, "presentarInformeODictamenParaIlustrarAlPleno"⟩,
+  ⟨OrganismoLegislativo.art43, [.hecho "asuntoQueRequiereDictamenDeMasDeUnaComision"], .afirma, "dictamenConjuntoSuscritoPorTodasLasComisiones"⟩,
+  ⟨OrganismoLegislativo.art46, [.hecho "diputadosDePartidoConRepresentacionLegislativa"], .afirma, "constituyenBloqueLegislativo"⟩,
+  ⟨OrganismoLegislativo.art49, [.hecho "bloqueLegislativo"], .derecho, "asignacionFijaIdenticaYAsignacionVariableSegunNumeroDeDiputados"⟩,
+  ⟨OrganismoLegislativo.art53, [.hecho "diputadoAlCongreso"], .afirma, "dignatarioDeLaNacionYRepresentanteDelPueblo"⟩,
+  ⟨OrganismoLegislativo.art58, [.hecho "diputadoElectoConCredencialYSinImpedimento"], .obliga, "prestarJuramentoDeAcatamientoYFidelidadALaConstitucion"⟩,
+  ⟨OrganismoLegislativo.art59, [.hecho "diputadoElectoQueNoSeposesiona"], .afirma, "congresoDeclaraLaVacanteYLaLlena"⟩,
+  ⟨OrganismoLegislativo.art61, [.hecho "inhabilitacionSobrevinienteDeDiputado", .hecho "audienciaPorDiezDiasComunes"], .permite, "congresoDeclararLaVacante"⟩,
+  ⟨OrganismoLegislativo.art65, [.hecho "diputadoConExcusaOLicencia"], .afirma, "seTieneComoPresenteYConservaElDerechoDeRazonarSuPosicion"⟩,
+  ⟨OrganismoLegislativo.art73, [.hecho "ministroDeEstado"], .permite, "asistirALasSesionesYParticiparConVozDeliberativa"⟩,
+  ⟨OrganismoLegislativo.art75, [.hecho "convocatoriaPorComisionPermanenteOPorElOrganismoEjecutivo"], .afirma, "congresoSeReuneEnSesionesExtraordinarias"⟩,
+  ⟨OrganismoLegislativo.art75, [.hecho "diputados", .minimo "porcentajeDeDiputados" 25], .derecho, "pedirALaComisionPermanenteLaConvocatoria"⟩,
+  ⟨OrganismoLegislativo.art75, [.hecho "solicitudDeLaMitadMasUnoDeLosDiputados"], .obliga, "comisionPermanenteConvocarInmediatamente"⟩,
+  ⟨OrganismoLegislativo.art77, [.hecho "asuntoQueRequiereTratamientoDeUrgencia"], .permite, "congresoDeclararseEnSesionPermanente"⟩,
+  ⟨OrganismoLegislativo.art82, [.hecho "presidenteDelCongreso"], .afirma, "directorDeDebatesYResponsableDeSuCorreccion"⟩,
+  ⟨OrganismoLegislativo.art88, [.hecho "amenazaDeUnDiputadoHaciaOtro"], .afirma, "gravisimaFaltaEnLaConductaDelDiputado"⟩,
+  ⟨OrganismoLegislativo.art89, [.hecho "sesionDelCongreso"], .requiere, "puntoDeAgendaParaMocionesOProposiciones"⟩,
+  ⟨OrganismoLegislativo.art91, [.hecho "cuestionPreviaFrivolaOImprocedente"], .permite, "presidenciaRechazarlaDePlano"⟩,
+  ⟨OrganismoLegislativo.art94, [.hecho "votacionNominal"], .afirma, "diputadosVotanPorSistemaElectronico"⟩,
+  ⟨OrganismoLegislativo.art95, [.hecho "sistemaElectronicoSinFuncionar"], .afirma, "votacionNominalDeVivaVoz"⟩,
+  ⟨OrganismoLegislativo.art96, [.hecho "sistemaElectronicoSinFuncionar", .hecho "casoDeMeroTramite"], .permite, "votacionBreve"⟩,
+  ⟨OrganismoLegislativo.art100, [.hecho "votacionEmpatadaQueNoDesapareceAlVotarDeNuevo"], .afirma, "negocioAplazadoParaLaSesionInmediata"⟩,
+  ⟨OrganismoLegislativo.art101, [.hecho "diputadoQueRazonaSuVotoDeVivaVoz", .maximo "minutosDeUso" 3], .permite, "razonarSuVoto"⟩,
+  ⟨OrganismoLegislativo.art102, [.hecho "eleccionDeCargos"], .afirma, "votacionPorSistemaElectronico"⟩,
+  ⟨OrganismoLegislativo.art104, [.hecho "votacion", .negativo "temaConQuorumReducido"], .requiere, "mitadMasUnoDelTotalDeDiputados"⟩,
+  ⟨OrganismoLegislativo.art107, [.hecho "mocionDePuntoResolutivo"], .requiere, "formaEscritaConPorteConsiderativaYResolutiva"⟩,
+  ⟨OrganismoLegislativo.art108, [.hecho "asuntoDeMeroTramiteSinDisposicionesLegislativas"], .afirma, "congresoEmiteResolucion"⟩,
+  ⟨OrganismoLegislativo.art110, [.hecho "unoOMasDiputados"], .derecho, "presentarProyectosDeLey"⟩,
+  ⟨OrganismoLegislativo.art115, [.hecho "mocionOProyectoEnDiscusionDelPleno", .negativo "autorizacionDelPleno"], .prohibe, "retirarElApoyoDeLosDiputados"⟩,
+  ⟨OrganismoLegislativo.art118, [.hecho "dictamenDefectuosoOIncompleto"], .permite, "plenoRetornarloALaComision"⟩,
+  ⟨OrganismoLegislativo.art119, [.hecho "proyectoConTitulosOCapitulos"], .afirma, "seDiscuteYVotaPrimeroCadaDivisionEnSuTotalidad"⟩,
+  ⟨OrganismoLegislativo.art127, [.hecho "proyectoNoAprobado", .negativo "permisoExpresoDelPleno", .maximo "mesesDesdeElRechazo" 11], .prohibe, "autorVolverAPresentarlo"⟩,
+  ⟨OrganismoLegislativo.art128, [.hecho "decretos"], .afirma, "numeracionCorrelativaAnualQueIniciaEnUno"⟩,
+  ⟨OrganismoLegislativo.art131, [.hecho "vetoRechazadoPorDosTercios"], .obliga, "ejecutivoSancionaYPromulgarDentroDeOchoDias"⟩,
+  ⟨OrganismoLegislativo.art131, [.hecho "vetoRechazadoPorDosTercios", .negativo "ejecutivoSancionaEnOchoDias"], .obliga, "juntaDirectivaOrdenarPublicacionEnTresDias"⟩,
+  ⟨OrganismoLegislativo.art132, [.hecho "proposicionParaEnmendarElDecretoVetado"], .afirma, "seTramitaComoProposicionParaNuevoDecreto"⟩,
+  ⟨OrganismoLegislativo.art147, [.hecho "diputado"], .permite, "pedirInclusionDeInformesYDocumentosAlActa"⟩
+]
+
+end Guatemala

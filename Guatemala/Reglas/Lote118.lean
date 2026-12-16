@@ -1,0 +1,60 @@
+import Guatemala.Textos.PropiedadIndustrial
+
+namespace Guatemala
+
+/- Lote 118: Ley de Propiedad Industrial (Decreto 57-2000), arts. 2–120: disposiciones generales, marcas,
+   marcas colectivas y de certificación, nombres comerciales, denominaciones de origen y patentes.
+   Plazos en días y meses; años enteros. -/
+def reglasLote118 : List Regla := [
+  ⟨PropiedadIndustrial.art2, [.hecho "personaIndividualOJuridicaDeCualquierNacionalidad"], .permite, "adquirirYGozarLosDerechosQueLaLeyOtorga"⟩,
+  ⟨PropiedadIndustrial.art6, [.hecho "solicitudOGestionAdministrativaSegunLaLey"], .obliga, "tramitarYResolverElRegistro"⟩,
+  ⟨PropiedadIndustrial.art7, [.hecho "solicitanteOTitularConDomicilioFueraDelPais"], .requiere, "mandatarioDomiciliadoEnGuatemalaAbogadoColegiadoActivo"⟩,
+  ⟨PropiedadIndustrial.art10, [.hecho "solicitudDeRenunciaOCancelacionVoluntariaDeDerechoRegistrado"], .requiere, "firmaDelTitularLegalizadaPorNotario"⟩,
+  ⟨PropiedadIndustrial.art11, [.hecho "declaracionDeNulidadAbsolutaDePatenteODeRegistro"], .afirma, "efectosSeRetrotraenALaFechaDeLaSolicitud"⟩,
+  ⟨PropiedadIndustrial.art13, [.hecho "resolucionDefinitivaDelRegistro"], .permite, "interponerRecursoDeRevocatoria"⟩,
+  ⟨PropiedadIndustrial.art14, [.hecho "solicitante"], .permite, "modificarSuSolicitudParaRestringirElAmbitoDeProteccionOCorregirErrores"⟩,
+  ⟨PropiedadIndustrial.art15, [.hecho "solicitante"], .permite, "desistirDeSuSolicitudPorEscritoConFirmaLegalizadaPorNotario"⟩,
+  ⟨PropiedadIndustrial.art17, [.hecho "marca"], .afirma, "bienMuebleCuyaPropiedadSeAdquierePorElRegistro"⟩,
+  ⟨PropiedadIndustrial.art17, [.hecho "prelacionParaObtenerElRegistroDeUnaMarca"], .afirma, "seRigePorLaFechaYHoraDePresentacionDeLaSolicitud"⟩,
+  ⟨PropiedadIndustrial.art19, [.hecho "cotitularidadDeMarcas", .negativo "acuerdoEnContrario"], .afirma, "seRigePorLasDisposicionesDelCodigoCivilSobreCopropiedad"⟩,
+  ⟨PropiedadIndustrial.art24, [.hecho "solicitudDeRegistroDeMarcaPresentada"], .obliga, "registroAnotarFechaYHoraAsignarExpedienteYEntregarRecibo"⟩,
+  ⟨PropiedadIndustrial.art26, [.hecho "solicitudSinObstaculoTrasElExamen"], .obliga, "registroEmitirEdictoYPublicarloTresVecesEnElDiarioOficialDentroDeQuinceDias"⟩,
+  ⟨PropiedadIndustrial.art34, [.hecho "titularQueSolicitaCorreccionQueAmpliaLaListaDeProductosOServicios", .negativo "errorImputableAlRegistro"], .prohibe, "admitirLaCorreccion"⟩,
+  ⟨PropiedadIndustrial.art34, [.hecho "titularQueSolicitaReducirLaListaDeProductosOServicios"], .requiere, "firmaLegalizadaPorNotario"⟩,
+  ⟨PropiedadIndustrial.art36, [.hecho "terceroQueUsaSuNombreOIndicacionesDeSusProductosDeBuenaFe", .negativo "usoCapazDeCausarConfusion"], .afirma, "elRegistroDeLaMarcaNoConfiereDerechoDeProhibirlo"⟩,
+  ⟨PropiedadIndustrial.art39, [.hecho "personaJuridicaConDenominacionQueIncluyeSignoDistintivoProtegidoDeTercero"], .prohibe, "inscribirlaEnUnRegistroPublico"⟩,
+  ⟨PropiedadIndustrial.art44, [.hecho "enajenacionDeUnaEmpresa", .negativo "estipulacionEnContrario"], .afirma, "comprendeElDerechoSobreTodaMarcaQueConformaSuNombreComercial"⟩,
+  ⟨PropiedadIndustrial.art48, [.hecho "marcaColectiva"], .afirma, "seLeAplicanLasNormasGeneralesDeMarcas"⟩,
+  ⟨PropiedadIndustrial.art49, [.hecho "solicitudDeRegistroDeMarcaColectiva"], .requiere, "tresEjemplaresDelReglamentoDeEmpleoDeLaMarca"⟩,
+  ⟨PropiedadIndustrial.art51, [.hecho "marcaColectiva"], .afirma, "seInscribeEnElMismoRegistroDeMarcasConCopiaDelReglamentoEnArchivoEspecial"⟩,
+  ⟨PropiedadIndustrial.art52, [.hecho "cambioEnElReglamentoDeEmpleoDeMarcaColectiva"], .obliga, "titularComunicarloAlRegistro"⟩,
+  ⟨PropiedadIndustrial.art54, [.hecho "titularDeMarcaColectiva", .hecho "tambienLaUsanLosAutorizadosPorElReglamento"], .permite, "usarlaPorSiMismo"⟩,
+  ⟨PropiedadIndustrial.art56, [.hecho "entidadPrivadaOPublicaCompetenteEnCertificacionDeCalidad"], .permite, "serTitularDeMarcaDeCertificacion"⟩,
+  ⟨PropiedadIndustrial.art59, [.hecho "productoOServicioQueCumpleElReglamentoDeUsoDeLaMarcaDeCertificacion"], .obliga, "titularAutorizarElUsoDeLaMarca"⟩,
+  ⟨PropiedadIndustrial.art62, [.hecho "vencimientoDelPlazoSinSolicitarRenovacion"], .afirma, "seExtingueElRegistroDeLaMarca"⟩,
+  ⟨PropiedadIndustrial.art62, [.hecho "faltaDeUsoDeLaMarca"], .afirma, "seExtingueElRegistroDeLaMarca"⟩,
+  ⟨PropiedadIndustrial.art62, [.hecho "sentenciaEjecutoriadaDeTribunalCompetente"], .afirma, "seExtingueElRegistroDeLaMarca"⟩,
+  ⟨PropiedadIndustrial.art65, [.hecho "titularQueProvocoOTolerioQueLaMarcaSeConvirtieraEnGenerica"], .permite, "autoridadJudicialOrdenarLaCancelacionOLimitarSuAlcance"⟩,
+  ⟨PropiedadIndustrial.art68, [.hecho "expresionOSenalDePublicidadComercial"], .afirma, "seLeAplicanLasNormasGeneralesDeMarcas"⟩,
+  ⟨PropiedadIndustrial.art69, [.hecho "expresionOSenalIgualOSimilarAOtraRegistradaOSolicitada"], .prohibe, "registrarla"⟩,
+  ⟨PropiedadIndustrial.art70, [.hecho "registroDeExpresionOSenalDePublicidad"], .afirma, "laProteccionAbarcaElConjuntoYNoSusPartesPorSeparado"⟩,
+  ⟨PropiedadIndustrial.art76, [.hecho "nombreComercial"], .afirma, "soloPuedeTransferirseConLaEmpresaOEstablecimientoQueLoEmplea"⟩,
+  ⟨PropiedadIndustrial.art77, [.hecho "emblema"], .afirma, "seRigePorLasDisposicionesDelNombreComercial"⟩,
+  ⟨PropiedadIndustrial.art82, [.hecho "signoContrarioALasBuenasCostumbresLaMoralOElOrdenPublico"], .prohibe, "registrarloComoDenominacionDeOrigen"⟩,
+  ⟨PropiedadIndustrial.art82, [.hecho "signoQueConstituyeDenominacionComunOGenericaDeProducto"], .prohibe, "registrarloComoDenominacionDeOrigen"⟩,
+  ⟨PropiedadIndustrial.art89, [.hecho "cambioEnLaInformacionDelRegistroDeDenominacionDeOrigen"], .permite, "modificarLaInscripcionEnCualquierTiempo"⟩,
+  ⟨PropiedadIndustrial.art93, [.hecho "invencion", .hecho "novedad", .hecho "nivelInventivo", .hecho "aplicacionIndustrial"], .afirma, "patentable"⟩,
+  ⟨PropiedadIndustrial.art93, [.hecho "variedadVegetal", .hecho "nueva", .hecho "distinta", .hecho "homogenea", .hecho "estable"], .afirma, "patentable"⟩,
+  ⟨PropiedadIndustrial.art95, [.hecho "invencionNoObviaParaPersonaCapacitadaEnLaMateria"], .afirma, "tieneNivelInventivo"⟩,
+  ⟨PropiedadIndustrial.art96, [.hecho "objetoProducibleOUtilizableEnCualquierIndustriaOActividadProductiva"], .afirma, "susceptibleDeAplicacionIndustrial"⟩,
+  ⟨PropiedadIndustrial.art97, [.hecho "explotacionDeLaVariedadEnElPaisIniciadaAntesDeLaSolicitud", .minimo "aniosDeExplotacionEnElPais" 1], .afirma, "sePierdeLaNovedad"⟩,
+  ⟨PropiedadIndustrial.art97, [.hecho "explotacionDeLaVariedadEnOtroPaisIniciadaAntesDeLaSolicitud", .minimo "aniosDeExplotacionEnOtroPais" 4], .afirma, "sePierdeLaNovedad"⟩,
+  ⟨PropiedadIndustrial.art100, [.hecho "invencionEnEjecucionDeContratoDeInvestigacion", .negativo "pactoEnContrario"], .afirma, "elDerechoAPatentarlaPerteneceAQuienContratoLaInvestigacion"⟩,
+  ⟨PropiedadIndustrial.art101, [.hecho "trabajadorNoObligadoAInventarQueRealizaUnaInvencion"], .obliga, "comunicarloInmediatamenteAlPatronoPorEscrito"⟩,
+  ⟨PropiedadIndustrial.art102, [.hecho "inventor", .negativo "declaracionExpresaDeNoQuererSerMencionado"], .afirma, "seMencionaComoTalEnLaPatenteYDocumentosOficiales"⟩,
+  ⟨PropiedadIndustrial.art107, [.hecho "solicitudDePatente"], .requiere, "unaSolaInvencionOGrupoVinculadoDeUnUnicoConceptoInventivo"⟩,
+  ⟨PropiedadIndustrial.art110, [.hecho "dibujosNecesariosParaComprenderOEjecutarLaInvencion"], .requiere, "presentarlosYSeConsideranParteDeLaDescripcion"⟩,
+  ⟨PropiedadIndustrial.art120, [.hecho "patenteInscrita"], .obliga, "registroExpedirElCertificadoCorrespondiente"⟩
+]
+
+end Guatemala

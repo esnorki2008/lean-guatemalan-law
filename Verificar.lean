@@ -7,10 +7,10 @@ def comprobar (ok : Bool) (detalle : String) : IO Unit := do
   unless ok do throw (IO.userError detalle)
 
 def verificarFuentes : IO Unit := do
-  comprobar (catalogo.length == 89 && (catalogo.map Entrada.ley).eraseDups.length == 89)
+  comprobar (catalogo.length == 90 && (catalogo.map Entrada.ley).eraseDups.length == 90)
     "Catálogo incompleto o duplicado"
-  comprobar (documentos.length == 208 &&
-    (documentos.map (·.fuente.archivo)).eraseDups.length == 208) "Documentos faltantes o repetidos"
+  comprobar (documentos.length == 209 &&
+    (documentos.map (·.fuente.archivo)).eraseDups.length == 209) "Documentos faltantes o repetidos"
   for e in catalogo do
     let items := e.documentos.flatMap Documento.articulos
     comprobar (items.length == e.encabezados && items.all (·.cita.ley == e.ley)) e.carpeta
@@ -29,7 +29,7 @@ def verificarFuentes : IO Unit := do
         s!"{d.fuente.archivo} línea {a.linea}"
       comprobar ((buscar a.cita).map (·.texto) == some a.texto) s!"Índice por cita {repr a.cita}"
   let ids := articulos.map Articulo.cita
-  comprobar (ids.length == 12960 && (Std.HashSet.ofList ids).size == ids.length)
+  comprobar (ids.length == 13013 && (Std.HashSet.ofList ids).size == ids.length)
     "Citas duplicadas o faltantes"
   for (ley, n) in [(.constitucion, 308), (.electoral, 277), (.amparo, 195),
                    (.pensamiento, 82), (.orden, 45), (.penal, 552), (.procesalPenal, 576),
@@ -211,7 +211,312 @@ def verificarIncorporaciones : IO Unit := do
     "Aviso inmediato en el supuesto excepcional"
   IO.println "Procedencia, excepciones y umbrales de las nuevas copias verificados."
 
+open Guatemala.Auditoria Guatemala.Vigencia Std.Time
+
+def verificarVigencia : IO Unit := do
+  comprobar (registro.length == 9 && (hallazgos.map (·.id)).eraseDups.length == 8 &&
+    hallazgos.length == 8) "Controles y fichas sin duplicar"
+  let _ ← tablaVigencia
+  let _ ← tablaHallazgos corte
+  comprobar ((porNorma Mineria.art20.cita).map (·.id) == ["CST-01"]) "Rastreo por artículo"
+  for n in [19,20,21,24,27,75,81] do
+    let some a := buscar (art .mineria n) | throw (IO.userError "Artículo minero ausente")
+    comprobar (estadoEn (date("2008-06-19")) a == .sinVerificar &&
+      estadoEn (date("2008-06-20")) a == .parcial) "Inicio del fallo general parcial"
+  comprobar (estadoEn corte Mineria.art86 == .excluido &&
+    estadoEn corte Mineria.art22 == .sinVerificar) "Baja previa y artículo sin revisar"
+  comprobar (estadoTexto (registro ++ registro) corte Mineria.art20 == .ambiguo)
+    "Eventos solapados requieren revisión"
+  let plazo := { Reformas.decreto34 with hasta := some (date("2025-01-01")) }
+  comprobar (plazo.cubre (date("2024-12-31")) && !plazo.cubre (date("2025-01-01")))
+    "Fin exclusivo"
+  comprobar (efectoGeneral (date("2024-02-28")) none == date("2024-02-29") &&
+    efectoGeneral (date("2024-02-28")) (some (date("2023-12-20"))) == date("2023-12-20"))
+    "Día siguiente y retroacción por publicación de la suspensión"
+  let solicitud : Caso := { hechos := ["solicitudLicenciaExplotacionMinera"] }
+  let silencio := { estudio20 with modo := Modo.permite, objeto := "aprobarPorSilencio" }
+  let intento := { estudio20 with condiciones := [] }
+  let rs := silencio :: intento :: reglas
+  comprobar ((consultar rs solicitud .permite .prohibe silencio.objeto).estado == .favorable &&
+    (consultarEn corte rs solicitud .permite .prohibe silencio.objeto).evidencia.estado == .indeterminado &&
+    revisarRegla corte intento == .bloqueada) "La mutación no hereda el respaldo del estudio"
+  comprobar ((consultarEn corte reglas solicitud .requiere .exime estudio20.objeto).evidencia.favor ==
+    [Mineria.art20.cita]) "Se conserva la exigencia del estudio"
+  let entidad : Caso := { hechos := ["organizacionPolitica"] }
+  let anterior := { Reformas.exclusion82 with modo := Modo.afirma }
+  let probar := fun d => consultarEn d [anterior] entidad .afirma .niega "aplicacionArt82"
+  comprobar ((probar (date("2024-12-06"))).evidencia.estado == .indeterminado &&
+    (probar (date("2024-12-07"))).evidencia.estado == .adverso &&
+    (probar corte).fundamentos.length == 1 && revisarRegla corte anterior == .bloqueada &&
+    (probar (corte.addDays 1)).evidencia.estado == .indeterminado)
+    "Versión previa, reforma y límite de cobertura"
+  comprobar (estadoEn corte { Mineria.art20 with marca := .derogado } == .marcaEditorial)
+    "Una marca editorial exige verificación"
+  IO.println "Fechas, fragmentos, versión reformada y trazabilidad verificados."
+
+open Guatemala.Proteccion in
+def verificarAuditoria : IO Unit := do
+  comprobar (revisarCompras 100 (some true) [49,51] &&
+    !revisarCompras 100 none [49,51] && !revisarCompras 100 (some true) [49,50] &&
+    !revisarCompras 100 (some false) [60,60]) "Indicios de compras agrupadas"
+  comprobar (demora 1 5 3 9 == 8 && demora 1 4 6 9 == 6 && demora 1 9 2 3 == 8)
+    "Intervalos solapados, disjuntos y contenidos"
+  comprobar (sinNuevaVotacion (Antejuicio.votar 160 106 54) 365 == .aDisposicionDelPleno)
+    "El tiempo por sí solo no resuelve el antejuicio"
+  for m in [59, 60, 61] do
+    for l in [false, true] do
+      let caso : Caso := {
+        hechos := ["penaFinalAceptacion", "condenaDelitoContraAdministracionPublica"]
+        cantidades := [("mesesPrision", m)]
+        lecturas := if l then ["conmutaLiteral491Sexies"] else [] }
+      let e := consultar reglas caso .permite .prohibe "conmutarPrision"
+      comprobar (choqueConmuta m true true l == (e.estado == .conflicto))
+        "La condición del choque debe coincidir con las reglas de la copia"
+  let a := evaluar documental
+  let b := evaluar contacto
+  comprobar (a.respetarOrden && a.revisionIndependiente && a.diligencia == .sinCruceIdentificado &&
+    b.respetarOrden && b.atenderRiesgoUrgente && b.evaluarViolencia &&
+    b.diligencia == .posibleInterferencia && b.revisionIndependiente)
+    "Distinguir actuaciones y preservar la atención urgente"
+  for d in [Dato.desconocido, Dato.contradictorio] do
+    comprobar ((evaluar {documental with ordenVigente := d}).diligencia == .aclararOrden &&
+      (evaluar {documental with alcanzaDiligencia := d}).diligencia == .aclararOrden &&
+      (evaluar {documental with requisitosProcesales := d}).diligencia == .verificarHabilitacion)
+      "La información dudosa no despeja una restricción"
+  comprobar ((evaluar {documental with riesgo := .contradictorio}).atenderRiesgoUrgente &&
+    (evaluar {documental with indiciosDeViolencia := .si}).evaluarViolencia)
+    "Una función pública no excluye violencia"
+  IO.println "Ocho fichas y escenarios de revisión independiente verificados."
+
+private def exigir {α : Type} (r : Except String α) : IO α :=
+  match r with
+  | .ok a => pure a
+  | .error msg => throw (IO.userError msg)
+
+private def rechazo {α : Type} : Except String α → Bool
+  | .error _ => true
+  | .ok _ => false
+
+open Guatemala.Motor in
+def verificarMotor : IO Unit := do
+  let conjunto := Reformas.exclusion82 :: reglas
+  exigir (validarReglas conjunto)
+  comprobar (inventario conjunto == vocabulario &&
+    (← IO.FS.readFile "datos/vocabulario.tsv").replace "\r\n" "\n" == vocabulario)
+    "Revisar el inventario y recompilar el diccionario"
+  for (rol, alias, canonico) in aliasEntrada do
+    comprobar (!conocido rol alias && (← exigir (clave rol alias)).nombre == canonico)
+      "Alias sin correspondencia o que tapa un término ya registrado"
+  for k in enlaces do
+    comprobar (conocido .hecho k && conocido .objeto k) s!"Enlace huérfano {k}"
+  comprobar (rechazo (clave .hecho "sociedadAnomima") &&
+    rechazo (clave .objeto "comercianteX") && rechazo (clave .cantidad "sociedadAnonima") &&
+    rechazo (validar { negativos := ["municipalidadd"] }) &&
+    rechazo (validar { lecturas := ["inventada"] }) &&
+    rechazo (validarReglas [{ estudio20 with objeto := "estudioIimpacto" }]))
+    "Los errores de clave o rol no pueden caer en indeterminado"
+  let sociedad : Caso := { hechos := ["sociedad anónima"] }
+  let socio ← exigir (preguntar reglas .documental sociedad .afirma .niega "comerciante")
+  comprobar (socio.evidencia.favor == [Comercio.art3.cita] &&
+    socio.rondas.flatten.any (·.origen.cita == Comercio.art10.cita))
+    "Cadena de los arts. 10 y 3 de Comercio con alias"
+  let conFecha ← exigir (preguntar reglas (.fechado corte) sociedad .afirma .niega "comerciante")
+  comprobar (conFecha.rondas.isEmpty && conFecha.evidencia.estado == .indeterminado)
+    "El control temporal también alcanza premisas intermedias"
+  let entidad ← exigir (preguntar reglas (.fechado corte) { hechos := ["organizacionPolitica"] }
+    .afirma .niega "aplicacionArt82")
+  comprobar (entidad.evidencia.estado == .adverso &&
+    entidad.control.any (fun x => x.evidencia == entidad.evidencia && x.fundamentos.length == 1))
+    "Conservar fundamento de una regla reformada"
+  let p : Caso := { hechos := ["reproduccionMecanicaDeIdeas", "paraFijarEnLugarPublico", "fijadoEnSitioPublico"] }
+  let impreso ← exigir (preguntar reglas .documental p .afirma .niega "publicado")
+  comprobar (impreso.evidencia.favor.contains Pensamiento.art4.cita &&
+    impreso.rondas.map (fun t => t.map (·.objeto)) == [["impreso"], ["cartel"]])
+    "Encadenamiento de tres artículos de Emisión del Pensamiento"
+  let misma ← exigir (preguntar reglas.reverse .documental p .afirma .niega "publicado")
+  comprobar (misma.evidencia == impreso.evidencia) "Cadena independiente del orden de los tres artículos"
+  let x : Regla := ⟨Pensamiento.art2, [.hecho "cartel"], .afirma, "impreso"⟩
+  let y : Regla := ⟨Pensamiento.art3, [.hecho "impreso"], .afirma, "cartel"⟩
+  let ciclo := [x,y]
+  comprobar ((cerrar ciclo {} []).rondas.isEmpty &&
+    (cerrar ciclo { hechos := ["cartel"] } []).rondas.length == 1)
+    "Los ciclos no se autojustifican y alcanzan punto fijo"
+  let t := cerrar [y, {y with modo := Modo.niega}] { hechos := ["impreso"] } []
+  comprobar (t.final.hechos.contains "cartel" && t.final.negativos.contains "cartel")
+    "Evidencia contradictoria permanece"
+  comprobar ((cerrar [{y with modo := Modo.requiere}] { hechos := ["impreso"] } []).rondas.isEmpty)
+    "Un requisito no se infiere como hecho"
+  for (hs, a, b, objeto, id) in [
+      (["variosFallecidos", "imposibleProbarOrdenDeMuertes"], Modo.prohibe, Modo.permite,
+       "alegarTransmisionEntreCofallecidos", Civil.art3.cita),
+      (["personaIndividual","prestaServiciosAPatronoBajoRelacionLaboral","ejercicioDerechoLaboral"],
+       .prohibe,.permite,"represaliaPorEjercicio", Trabajo.art10.cita),
+      (["malPorNegligenciaEnAccionLicita"], .requiere,.exime,
+       "punibilidadExpresaParaSancionarCulpa", Penal.art12.cita),
+      (["procesado"], .obliga,.prohibe,"tratoComoInocente", ProcesalPenal.art14.cita)] do
+    let r ← exigir (preguntar reglas .documental
+      { hechos := hs, negativos := ["sentenciaFirmeResponsabilidad"] } a b objeto)
+    comprobar (r.evidencia.favor.contains id) objeto
+  let puede := fun n => apoyos reglas { hechos := ["conciertoParaDelito", "resolucionDeEjecutarlo"],
+                                         cantidades := [("personasConcertadas", n)] } .afirma "conspiracionArt17"
+  comprobar ((puede 1).isEmpty && puede 2 == [Penal.art17.cita]) "Mínimo de personas en la lectura penal"
+  comprobar ((apoyos reglas { hechos := ["conyugesEnActividadMercantilConjunta"] }
+    .afirma "comerciante").isEmpty) "Una excepción desconocida queda abierta"
+  comprobar (!(indiciosTexto AceptacionCargos.art6).isEmpty &&
+    !(indiciosTexto Trabajo.art151).isEmpty && (indiciosTexto { Trabajo.art151 with texto := "Texto limpio" }).isEmpty)
+    "Señales de transcripción con control negativo"
+  IO.println "Vocabulario, encadenamiento, ciclos, cinco códigos y alertas de texto verificados."
+
+private def escenarioBase (xs : List Condicion) : Caso :=
+  xs.foldl (fun c p => match p with
+    | .hecho x => { c with hechos := x :: c.hechos }
+    | .negativo x => { c with negativos := x :: c.negativos }
+    | .minimo x n | .maximo x n | .intervalo x n _ =>
+      { c with cantidades := (x,n) :: c.cantidades }
+    | .lectura x => { c with lecturas := x :: c.lecturas }) {}
+
+def verificarMutaciones (rs : List Regla) : IO Unit := do
+  for r in rs do
+    let prueba := escenarioBase r.condiciones
+    let detalle := s!"{r.objeto} · {r.origen.fuente.archivo}#L{r.origen.linea}"
+    comprobar (r.aplica prueba && !r.condiciones.isEmpty) detalle
+    for c in r.condiciones do
+      comprobar (!r.aplica (escenarioBase (r.condiciones.erase c))) s!"Premisa redundante {detalle}"
+      let ensayar := fun (x : String) (n : Nat) =>
+        r.aplica { prueba with cantidades := (x,n) :: prueba.cantidades.filter (·.1 != x) }
+      match c with
+      | .minimo x n => comprobar (n == 0 || !ensayar x (n-1)) detalle
+      | .maximo x n => comprobar (!ensayar x (n+1)) detalle
+      | .intervalo x a b =>
+        comprobar (ensayar x b && !ensayar x (b+1) && (a == 0 || !ensayar x (a-1))) detalle
+      | _ => pure ()
+
+def verificarLote1 : IO Unit := do
+  for (nombre, rs) in lotes do
+    comprobar (!rs.isEmpty && rs.all (fun r => !r.condiciones.isEmpty)) s!"Lote vacío o sin condiciones: {nombre}"
+    verificarMutaciones rs
+  let abandono := fun (h : Nat) =>
+    consultar reglas { hechos := ["vehiculoEnViaPublica"], cantidades := [("horasEnViaPublica", h)] }
+      .afirma .niega "vehiculoAbandonado"
+  comprobar ((abandono 37).estado == .favorable && (abandono 36).estado == .indeterminado)
+    "Abandono de vehículo: umbral de 36 horas (Ley de Tránsito, art. 35)"
+  let cepo := fun (pago : Bool) =>
+    consultar reglas { hechos := ["vehiculoConCepo"] ++ (if pago then ["pagoDeMultaGastosYCostos"] else [])
+                       negativos := if pago then [] else ["pagoDeMultaGastosYCostos"] }
+      .permite .prohibe "liberarCepo"
+  comprobar ((cepo true).estado == .favorable && (cepo false).estado == .adverso)
+    "Liberación del cepo (Ley de Tránsito, art. 34)"
+
+def verificarDesarrollo : IO Unit := do
+  comprobar (reglasDesarrollo.length == 403 &&
+    (reglasDesarrollo.map (·.origen.cita)).eraseDups.length == 290) "Revisar el lote de desarrollo"
+  for r in reglasDesarrollo do
+    let prueba := escenarioBase r.condiciones
+    let detalle := s!"{r.objeto} · {r.origen.fuente.archivo}#L{r.origen.linea}"
+    comprobar (r.aplica prueba && !r.condiciones.isEmpty) detalle
+    for c in r.condiciones do
+      comprobar (!r.aplica (escenarioBase (r.condiciones.erase c))) s!"Premisa redundante {detalle}"
+      let ensayar := fun (x : String) (n : Nat) =>
+        r.aplica { prueba with cantidades := (x,n) :: prueba.cantidades.filter (·.1 != x) }
+      match c with
+      | .minimo x n => comprobar (n == 0 || !ensayar x (n-1)) detalle
+      | .maximo x n => comprobar (!ensayar x (n+1)) detalle
+      | .intervalo x a b =>
+        comprobar (ensayar x b && !ensayar x (b+1) && (a == 0 || !ensayar x (a-1))) detalle
+      | _ => pure ()
+  let contrato : Caso := { hechos := ["convenioCrearObligacion", "consentimientoPartes", "pactadoConformeLey"]
+                           cantidades := [("partesContrato",2)] }
+  let civil := fun c => Motor.preguntar reglas .documental c .obliga .exime "cumplirLoConvenido"
+  let falta ← exigir (civil contrato)
+  let completo ← exigir (civil {contrato with negativos := ["formalidadEsencialPorLey"]})
+  comprobar (falta.evidencia.estado == .indeterminado &&
+    completo.rondas.flatten.map (·.origen.cita) == [Civil.art1517.cita,Civil.art1518.cita] &&
+    completo.evidencia.favor == [Civil.art1519.cita]) "Cadena civil con excepción esencial"
+  let vacaciones := fun n => Motor.preguntar reglas .documental
+    { hechos := ["anioContinuoMismoPatrono"], cantidades := [("diasComputablesVacaciones", n)] }
+    .derecho .prohibe "vacacionesQuinceDiasHabilesMinimo"
+  comprobar ((← exigir (vacaciones 149)).evidencia.estado == .indeterminado &&
+    (← exigir (vacaciones 150)).evidencia.favor == [Trabajo.art130.cita])
+    "Días computables del año laboral"
+  let conf ← exigir (Motor.preguntar reglas .documental
+    { hechos := ["acreedorYDeudorMismoSujetoActivoTributario"] }
+    .afirma .niega "extincionObligacionTributaria")
+  comprobar (conf.evidencia.favor == [Tributario.art35.cita]) "Confusión tributaria"
+  let dato ← exigir (Motor.preguntar reglas .documental
+    { hechos := ["encuadreLegalExcepcion", "amenazaEfectivaInteres", "danoSuperaInteresPublico"]
+      negativos := ["amenazaEfectivaInteres"] } .afirma .niega "pruebaDeDano")
+  comprobar (dato.evidencia.estado == .conflicto) "La prueba de daño admite datos en conflicto"
+  let riesgo : Caso := { hechos := ["licitacionPublica", "satisfaceBasesSegunJunta"]
+                         cantidades := [("numeroOferentes", 1)] }
+  comprobar ((apoyos reglas riesgo .permite "adjudicarAOferenteUnico").isEmpty)
+    "Un único oferente que satisface las bases no prueba la conveniencia"
+  let excepciones := ["tribunalInicialIncompetente", "noProsecucionPorDefectoPromocionOEjercicio",
+    "juiciosDiferentesNoUnificables"]
+  let persecucion := fun (positivos negativos : List String) =>
+    consultar reglas {hechos := "segundaPersecucionMismoHecho" :: positivos, negativos}
+      .permite .prohibe "nuevaPersecucionMismoHecho"
+  comprobar ((persecucion [] excepciones).contra == [ProcesalPenal.art17.cita])
+    "Persecución reiterada sin excepciones"
+  for x in excepciones do
+    comprobar ((persecucion [x] []).favor == [ProcesalPenal.art17.cita] &&
+      (persecucion [] (excepciones.erase x)).estado == .indeterminado &&
+      (persecucion [x] excepciones).estado == .conflicto) s!"Excepción de persecución {x}"
+  let tramite ← exigir (Motor.preguntar reglas .documental
+    { hechos := ["suspensionCondicionalPersecucion", "nuevoDelitoDurantePrueba"] }
+    .afirma .niega "impidePorSiSolaSuspenderEjecucionPena")
+  comprobar (tramite.evidencia.contra == [ProcesalPenal.art29.cita] &&
+    tramite.rondas.flatten.any (·.objeto == "revocacionSuspension"))
+    "Separar suspensión de la persecución y suspensión de la ejecución"
+  let heredero : Caso := { hechos := ["delitoAccionPrivada", "muerteAgraviado",
+    "accionIniciadaPorOfendido"], negativos := ["excepcionCodigoPenalSucesores"] }
+  comprobar ((apoyos reglas heredero .afirma "extincionPersecucionPenal").isEmpty &&
+    apoyos reglas heredero .permite "continuarAccionPorHerederosOSucesores" == [ProcesalPenal.art32.cita])
+    "Revisar la continuación de la acción iniciada por el ofendido"
+  IO.println s!"{reglasDesarrollo.length} reglas verificadas con mutaciones de premisas y límites."
+
+open Guatemala.Logica in
+def verificarControles : IO Unit := do
+  let ids := Std.HashSet.ofList (controles.map (·.origen.cita))
+  comprobar (ids.size == 3922 && controles.length == 5487 &&
+    (controles.filter (·.esRango)).length == 880) "Cobertura de controles a revisar"
+  comprobar ((controlesDe Mineria.art20.cita).isEmpty &&
+    (controlesDe DelincuenciaOrganizada.art82.cita).isEmpty)
+    "No crear controles automáticos con las copias desplazadas"
+  for c in controles do
+    comprobar (c.trazable && c.simular {} == .insuficiente) c.ubicacion
+    match c.lectura with
+    | .rango u a b =>
+      let valor := fun n => c.simular { alcance := .si, cantidad := some (u,n) }
+      comprobar (valor a == .dentro && (a == 0 || valor (a-1) == .inferior)) c.ubicacion
+      if let some fin := b then
+        comprobar (valor fin == .dentro && valor (fin+1) == .superior) c.ubicacion
+      let otra := if u == .horas then Unidad.meses else Unidad.horas
+      comprobar (c.simular { alcance := .si, cantidad := some (otra,a) } == .unidadDistinta) c.ubicacion
+    | .clausula m pre _ salvedad =>
+      let s : Supuestos := { alcance := .si, condicion := .si, excepcion := .no }
+      comprobar (c.simular s == contrastar m .desconocido) c.ubicacion
+      if !pre.isEmpty then
+        comprobar (c.simular {s with condicion := .desconocido} == .insuficiente &&
+          c.simular {s with condicion := .no} == .fueraDeSupuesto) c.ubicacion
+      if !salvedad.isEmpty then
+        comprobar (c.simular {s with excepcion := .si} == .excepcion &&
+          c.simular {s with excepcion := .desconocido} == .insuficiente) c.ubicacion
+  let rangos := (controlesDe Penal.art285.cita).filter (·.esRango)
+  comprobar (rangos.map (·.simular {alcance := .si, cantidad := some (.meses, 37)}) ==
+    [.superior,.dentro]) "Escalas separadas del art. 285"
+  let some prenda := (controlesDe Civil.art891.cita).head? | throw (IO.userError "Sin regla de prenda")
+  comprobar (prenda.simular {alcance := .si, conductaRealizada := .si} == .insuficiente &&
+    prenda.simular {alcance := .si, excepcion := .no, conductaRealizada := .si} == .posibleIncumplimiento)
+    "Comprobar la salvedad textual antes de evaluar la conducta"
+  IO.println s!"{controles.length} controles literales comprobados en {ids.size} artículos."
+
 def main : IO Unit := do
+  verificarDesarrollo
+  verificarLote1
+  verificarControles
+  verificarMotor
+  verificarVigencia
+  verificarAuditoria
   verificarFuentes
   verificarConsultas
   verificarAmpliacion

@@ -722,7 +722,9 @@ private def lote660 : List Referencia := [
   ⟨ReservasTerritoriales.art18.cita, 141, "artículo 15 de la presente ley", .reservasTerritoriales, 15, .base⟩,
   ⟨ReservasTerritoriales.art27.cita, 193, "artículo 15 de la presente ley", .reservasTerritoriales, 15, .base⟩,
   ⟨ReservasTerritoriales.art30.cita, 205, "artículo 10 de la presente ley", .reservasTerritoriales, 10, .base⟩,
-  ⟨ReservasTerritoriales.art32.cita, 215, "Artículo 15 de la presente ley", .reservasTerritoriales, 15, .base⟩]
+  ⟨ReservasTerritoriales.art32.cita, 215, "Artículo 15 de la presente ley", .reservasTerritoriales, 15, .base⟩,
+  ⟨ServicioCivico.art9.cita, 59, "artículo 5 de esta Ley", .servicioCivico, 5, .base⟩,
+  ⟨ServicioCivico.art13.cita, 83, "artículo 19 de esta Ley", .servicioCivico, 19, .base⟩]
 
 def referencias : List Referencia := lote0 ++ lote30 ++ lote60 ++ lote90 ++ lote120 ++ lote150 ++ lote180 ++ lote210 ++ lote240 ++ lote270 ++ lote300 ++ lote330 ++ lote360 ++ lote390 ++ lote420 ++ lote450 ++ lote480 ++ lote510 ++ lote540 ++ lote570 ++ lote600 ++ lote630 ++ lote660
 

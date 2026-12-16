@@ -1,0 +1,63 @@
+import Guatemala.Textos.Comercio
+
+namespace Guatemala
+
+/- Lote 104: Código de Comercio (Decreto 2-70), arts. 295–642: corredores y comisionistas, Registro
+   Mercantil, competencia desleal, contabilidad, títulos de crédito (letra de cambio, cheque,
+   obligaciones, factura cambiaria, acción cambiaria, cancelación). Plazos en días; porcentajes en puntos. -/
+def reglasLote104 : List Regla := [
+  ⟨Comercio.art298, [.hecho "registroDeCorredor"], .niega, "probarLaVerdadDelContratoPorSiSolo"⟩,
+  ⟨Comercio.art305, [.hecho "comisionistaConEncargoEscritoOVerbal"], .afirma, "noRequiereMandatoEnEscrituraPublica"⟩,
+  ⟨Comercio.art316, [.hecho "comisionistaQueRecibeEfectos", .negativo "constanciaDeDiferenciasAlRecibir"], .obliga, "responderDeLosEfectosSegunElAvisoDeRemesa"⟩,
+  ⟨Comercio.art322, [.hecho "comisionistaQueNoCobraLosCreditosDelComitenteEnSuEpoca"], .afirma, "responsableDeLosPerjuicios"⟩,
+  ⟨Comercio.art336, [.hecho "inscripcionDeEmpresaOEstablecimientoMercantil"], .requiere, "nombreDeLaEmpresaYNombreDelPropietario"⟩,
+  ⟨Comercio.art343, [.hecho "publicacionDeInscripcionProvisional", .hecho "sinObjecionDeInteresadoNiDelMinisterioPublico", .minimo "diasHabilesDespuesDeLaPublicacion" 8], .obliga, "registradorOrdenarLaInscripcionDefinitiva"⟩,
+  ⟨Comercio.art360, [.hecho "registroMercantil"], .afirma, "seAplicaSupletoriamenteElCodigoCivilSobreElRegistroDeLaPropiedad"⟩,
+  ⟨Comercio.art363, [.hecho "enganiarOConfundirAlPublicoOAPersonasDeterminadas"], .afirma, "actoDeCompetenciaDesleal"⟩,
+  ⟨Comercio.art365, [.hecho "resolucionQueDeclaraCompetenciaDesleal"], .obliga, "suspenderLosActosYDisponerMedidasParaImpedirSusConsecuencias"⟩,
+  ⟨Comercio.art371, [.hecho "comerciante"], .obliga, "operarSuContabilidadPorSiOPorPersonaDesignada"⟩,
+  ⟨Comercio.art378, [.hecho "comerciante"], .permite, "llevarLibrosORegistrosAuxiliares"⟩,
+  ⟨Comercio.art379, [.hecho "balanceGeneral"], .requiere, "expresarConVeracidadLaSituacionFinancieraYLosResultados"⟩,
+  ⟨Comercio.art383, [.hecho "documentoDeActoDeterminadoConPrescripcionTranscurrida"], .permite, "inutilizarloODestruirlo"⟩,
+  ⟨Comercio.art384, [.hecho "comerciante"], .afirma, "sistemaDeArchivoYCustodiaALibreArbitrio"⟩,
+  ⟨Comercio.art394, [.hecho "incapacidadOFirmaFalsaEnTituloDeCredito"], .niega, "invalidarLasObligacionesDeLosDemasSignatarios"⟩,
+  ⟨Comercio.art396, [.hecho "actoDelTenedorConUltimoDiaInhabil"], .afirma, "elTerminoSeProrrogaAlDiaHabilSiguiente"⟩,
+  ⟨Comercio.art397, [.hecho "signatarioQueNoSabeONoPuedeFirmar"], .permite, "firmarARuegoOtraPersonaConFirmaAutenticada"⟩,
+  ⟨Comercio.art412, [.hecho "boletoFichaContrasenaOBilleteDeLoteria"], .exime, "disposicionesDelLibroDeTitulosDeCredito"⟩,
+  ⟨Comercio.art414, [.hecho "poseedorConformeALaFormaDeCirculacionDelTitulo"], .afirma, "propietarioDelTitulo"⟩,
+  ⟨Comercio.art416, [.hecho "endosatario"], .derecho, "pedirElRegistroDeLaTransmision"⟩,
+  ⟨Comercio.art420, [.hecho "transmisionDeTituloALaOrdenPorMedioDiversoDelEndoso"], .afirma, "subrogaAlAdquirenteSujetoALasExcepcionesDelCedente"⟩,
+  ⟨Comercio.art433, [.hecho "endosoEntreBancos"], .permite, "hacerseConElSelloDelEndosante"⟩,
+  ⟨Comercio.art446, [.hecho "plazoDeOchoDiasOQuinceDias"], .afirma, "seCuentanComoOchoOQuinceDiasEfectivos"⟩,
+  ⟨Comercio.art448, [.hecho "domiciliatarioQuePagaLaLetra"], .afirma, "pagaPorCuentaDelObligadoPrincipal"⟩,
+  ⟨Comercio.art453, [.hecho "letraDeCambioPresentadaParaAceptacion"], .requiere, "presentarseEnElLugarYDireccionDesignados"⟩,
+  ⟨Comercio.art458, [.hecho "letraPagaderaAPlazoVista"], .obliga, "aceptanteIndicarLaFechaDeAceptacion"⟩,
+  ⟨Comercio.art470, [.hecho "protestoInnecesarioEnLaLetra"], .obliga, "tenedorPresentarlaYAvisarDeLaFaltaDeAceptacionODePago"⟩,
+  ⟨Comercio.art473, [.hecho "protesto"], .requiere, "levantarseEnElLugarSenaladoParaElCumplimientoDeLaObligacion"⟩,
+  ⟨Comercio.art475, [.hecho "domicilioDesconocidoDeLaPersonaContraLaQueSeProtesta"], .afirma, "elProtestoSePracticaEnElLugarQueElijaElNotario"⟩,
+  ⟨Comercio.art480, [.hecho "protesto"], .requiere, "razonEnLaLetraYActaDelNotario"⟩,
+  ⟨Comercio.art506, [.hecho "tenedorQueAceptaPagoParcialDeCheque"], .afirma, "libradoEntregaConstanciaQueSustituyeAlCheque"⟩,
+  ⟨Comercio.art511, [.hecho "protestoPorFaltaDePagoDeCheque"], .requiere, "levantarseAntesDeLaExpiracionDelPlazoDePresentacion"⟩,
+  ⟨Comercio.art523, [.hecho "libradoQuePagaEnFormaIrregular"], .afirma, "respondePorElPagoIrregular"⟩,
+  ⟨Comercio.art536, [.hecho "chequeDeViajero"], .permite, "circularPorElLibradorLibradoSusSucursalesAgenciasOCorresponsales"⟩,
+  ⟨Comercio.art538, [.hecho "beneficiarioDeChequeDeViajeroQueLoSolicita"], .derecho, "listaDeSucursalesAgenciasOCorresponsaliasDeCobro"⟩,
+  ⟨Comercio.art551, [.hecho "sociedadCreadoraDeObligaciones", .negativo "consentimientoDeLaAsambleaDeObligacionistas"], .prohibe, "cambiarSuFinalidadDomicilioODenominacion"⟩,
+  ⟨Comercio.art560, [.hecho "juicioColectivoDelRepresentanteComun"], .afirma, "atraeATodosLosJuiciosIndividuales"⟩,
+  ⟨Comercio.art561, [.hecho "grupoDeObligacionistasQueConvoca", .minimo "porcentajeDeObligacionesEnCirculacion" 25], .permite, "convocarAAsambleaGeneralDeObligacionistas"⟩,
+  ⟨Comercio.art563, [.hecho "faltaDeRepresentanteComunDeObligacionistas"], .permite, "obligacionistaOSociedadEmisoraPedirAlJuezSuDesignacion"⟩,
+  ⟨Comercio.art566, [.hecho "asambleaDeObligacionistas"], .afirma, "seRigePorLasNormasDeLasAsambleasDeAccionistas"⟩,
+  ⟨Comercio.art571, [.hecho "obligacionesSorteadas"], .requiere, "inicioDelPagoDentroDelMesSiguienteAlSorteo"⟩,
+  ⟨Comercio.art578, [.hecho "obligacionesPrescritas"], .obliga, "sociedadDeudoraPonerElImporteADisposicionDeLaUniversidadDeSanCarlos"⟩,
+  ⟨Comercio.art587, [.hecho "certificadoDeDepositoYBonoDePrenda"], .afirma, "seRigenPorLaLeyDeAlmacenesGeneralesDeDeposito"⟩,
+  ⟨Comercio.art596, [.hecho "facturaCambiariaEnviadaPorIntermediario"], .obliga, "intermediariosPresentarlaAlCompradorParaSuAceptacion"⟩,
+  ⟨Comercio.art599, [.hecho "compradorDeOperacionEnLaMismaPlaza", .maximo "diasParaDevolverLaFacturaAceptada" 5], .obliga, "devolverLaFacturaCambiariaAceptada"⟩,
+  ⟨Comercio.art600, [.hecho "averiaExtravioONoReciboDeMercaderias"], .permite, "negarseAAceptarLaFactura"⟩,
+  ⟨Comercio.art615, [.hecho "faltaDeAceptacionODePago"], .afirma, "procedeLaAccionCambiaria"⟩,
+  ⟨Comercio.art617, [.hecho "ultimoTenedorDelTitulo"], .derecho, "reclamarElImporteDelTituloYLosInteresesMoratorios"⟩,
+  ⟨Comercio.art618, [.hecho "obligadoEnViaDeRegresoQuePagaElTitulo"], .derecho, "reembolsoDeLoPagadoPorAccionCambiaria"⟩,
+  ⟨Comercio.art619, [.hecho "accionCambiaria"], .afirma, "soloProcedenLasExcepcionesYDefensasEnumeradas"⟩,
+  ⟨Comercio.art633, [.hecho "tituloDeterioradoConDatosDeIdentificacionSubsistentes"], .permite, "cancelacionYReposicion"⟩,
+  ⟨Comercio.art642, [.hecho "resolucionDeCancelacionDeTituloVencido", .minimo "diasDespuesDeLaNotificacion" 30], .afirma, "causaEjecutoria"⟩
+]
+
+end Guatemala

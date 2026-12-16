@@ -1,0 +1,62 @@
+import Guatemala.Textos.Trabajo
+
+namespace Guatemala
+
+/- Lote 70: Código de Trabajo, arts. 33–80 no cubiertos antes: traslado del trabajador, contrato
+   colectivo, pacto colectivo (extensión obligatoria), obligaciones de patronos y trabajadores,
+   suspensión y terminación del contrato (causas justas de despido). Plazos en la unidad de la clave. -/
+def reglasLote70 : List Regla := [
+  ⟨Trabajo.art33, [.hecho "trabajadorContratadoEnLugarDistintoDeSuResidencia", .minimo "kilometrosEntreAmbosSitios" 16, .hecho "viajesDiariosDeIdaYRegreso"], .obliga, "patronoPagarPasajesOGastosRazonables"⟩,
+  ⟨Trabajo.art33, [.hecho "trabajadorContratadoEnLugarDistintoDeSuResidencia", .minimo "kilometrosEntreAmbosSitios" 16, .hecho "trabajadorDebeVivirEnElSitioDeLosTrabajos"], .obliga, "patronoPagarGastosRazonablesDeIdaYRegresoAntesYDespuesDelContrato"⟩,
+  ⟨Trabajo.art35, [.hecho "contratoDeTrabajadoresEmigrantes", .hecho "trabajadoresMenoresDeEdad"], .prohibe, "ministerioDeTrabajoAutorizarElContrato"⟩,
+  ⟨Trabajo.art35, [.hecho "contratoDeTrabajadoresEmigrantes", .hecho "trabajadoresNoGarantizanAlimentosAdependientes"], .prohibe, "ministerioDeTrabajoAutorizarElContrato"⟩,
+  ⟨Trabajo.art38, [.hecho "contratoCelebradoEntreSindicatosDeTrabajadoresYPatronosOSindicatosDePatronos"], .afirma, "contratoColectivoDeTrabajo"⟩,
+  ⟨Trabajo.art41, [.hecho "representantesDelSindicatoParaContratoColectivo"], .requiere, "certificacionDeInscripcionLegalDelDepartamentoAdministrativoDeTrabajo"⟩,
+  ⟨Trabajo.art43, [.hecho "patronoQueSeSeparaDelSindicatoOGrupoPatronalQueCelebroElContratoColectivo"], .afirma, "elContratoSigueRigiendoSuRelacionConLosSindicatos"⟩,
+  ⟨Trabajo.art44, [.hecho "disolucionDelSindicatoDeTrabajadoresODePatronosParteDelContratoColectivo"], .niega, "afectarLosDerechosYObligacionesIndividualesDelContrato"⟩,
+  ⟨Trabajo.art46, [.hecho "sindicatoParteDeUnContratoColectivo"], .permite, "ejercerLosDerechosYAccionesParaExigirSuCumplimiento"⟩,
+  ⟨Trabajo.art49, [.hecho "pactoCelebradoParaReglamentarLasCondicionesDeTrabajo"], .afirma, "pactoColectivoDeCondicionesDeTrabajo"⟩,
+  ⟨Trabajo.art50, [.hecho "pactoColectivoEnVigor"], .afirma, "fuerzaDeLeyParaLasPartesYLosTrabajadoresDeLaEmpresaAunNoSindicalizados"⟩,
+  ⟨Trabajo.art50, [.hecho "contratoIndividualOColectivoFuturoEnLaEmpresaAfectadaPorElPacto"], .prohibe, "celebrarseEnCondicionesMenosFavorablesQueLasDelPacto"⟩,
+  ⟨Trabajo.art51, [.hecho "patronoConTrabajadoresSindicalizados", .minimo "porcentajeDeTrabajadoresSindicalizados" 26, .hecho "solicitudDelSindicato"], .obliga, "patronoNegociarUnPactoColectivo"⟩,
+  ⟨Trabajo.art54, [.hecho "pactoColectivoConExtensionObligatoria"], .requiere, "constarPorEscritoEnTresEjemplares"⟩,
+  ⟨Trabajo.art54, [.hecho "pactoColectivoConExtensionObligatoria", .minimo "porcentajeDeTrabajadoresRepresentadosPorLosPatronosSignatarios" 67], .afirma, "cumpleElRequisitoDeLasDosTercerasPartes"⟩,
+  ⟨Trabajo.art57, [.hecho "conjuntoDeNormasElaboradasPorElPatronoParaRegularElTrabajoEnLaEmpresa"], .afirma, "reglamentoInteriorDeTrabajo"⟩,
+  ⟨Trabajo.art61, [.hecho "patrono", .maximo "mesesDelAnioParaEnviarElInforme" 2], .obliga, "enviarAlMinisterioDeTrabajoElInformeAnualDeSalariosYTrabajadores"⟩,
+  ⟨Trabajo.art63, [.hecho "trabajador"], .obliga, "desempenarElServicioBajoLaDireccionDelPatrono"⟩,
+  ⟨Trabajo.art63, [.hecho "trabajador"], .obliga, "ejecutarElTrabajoConEficienciaCuidadoYEsmero"⟩,
+  ⟨Trabajo.art63, [.hecho "deterioroPorCasoFortuitoFuerzaMayorOMalaCalidad"], .exime, "trabajadorDeResponsabilidadPorElDeterioro"⟩,
+  ⟨Trabajo.art63, [.hecho "siniestroORiesgoInminenteParaPersonasOInteresesDelPatrono"], .obliga, "trabajadorPrestarAuxilioSinRemuneracionAdicional"⟩,
+  ⟨Trabajo.art65, [.hecho "unaOLasDosPartesDejanDeCumplirTemporalmenteLasObligacionesFundamentales"], .afirma, "suspensionDelContratoDeTrabajo"⟩,
+  ⟨Trabajo.art66, [.hecho "licenciaODescansoRemuneradoOIncapacidadTemporalComprobada"], .afirma, "suspensionIndividualParcial"⟩,
+  ⟨Trabajo.art67, [.hecho "suspensionIndividualParcialPorLicenciaODescansoRemunerado"], .obliga, "patronoPagarElSalarioQueCorresponda"⟩,
+  ⟨Trabajo.art67, [.hecho "incapacidadTemporalSinProteccionDelIgss", .minimo "mesesDeTrabajoContinuo" 3, .maximo "mesesDeTrabajoContinuoMaximoSeis" 5], .obliga, "patronoPagarMedioSalarioDuranteUnMes"⟩,
+  ⟨Trabajo.art67, [.hecho "incapacidadTemporalSinProteccionDelIgss", .minimo "mesesDeTrabajoContinuoSeisOMas" 6, .maximo "mesesDeTrabajoContinuoMenosDeNueve" 8], .obliga, "patronoPagarMedioSalarioDuranteDosMeses"⟩,
+  ⟨Trabajo.art67, [.hecho "incapacidadTemporalSinProteccionDelIgss", .minimo "mesesDeTrabajoContinuoNueveOMas" 9], .obliga, "patronoPagarMedioSalarioDuranteTresMeses"⟩,
+  ⟨Trabajo.art68, [.hecho "licenciaODescansoSinGoceDeSalarioAcordado"], .afirma, "suspensionIndividualTotal"⟩,
+  ⟨Trabajo.art68, [.hecho "prisionProvisionalPrisionSimpleOArrestoMenorDelTrabajador"], .afirma, "suspensionIndividualTotal"⟩,
+  ⟨Trabajo.art68, [.hecho "trabajadorEnPrisionProvisionalPrisionSimpleOArrestoMenor", .maximo "diasParaAvisarAlPatronoDeLaCausaQueLoImpideAsistir" 5], .obliga, "trabajadorDarAvisoAlPatrono"⟩,
+  ⟨Trabajo.art69, [.hecho "suspensionIndividualVigente", .negativo "justaCausa"], .prohibe, "patronoDarPorTerminadoElContrato"⟩,
+  ⟨Trabajo.art69, [.hecho "suspensionIndividualVigente", .hecho "justaCausa"], .permite, "patronoDarPorTerminadoElContratoEnCualquierMomento"⟩,
+  ⟨Trabajo.art69, [.hecho "suspensionIndividualVigente", .hecho "avisoPrevioDeLey"], .permite, "trabajadorDarPorTerminadoSuContratoSinJustaCausa"⟩,
+  ⟨Trabajo.art70, [.hecho "huelgaLegalCuyasCausasSonImputablesAlPatrono"], .afirma, "suspensionColectivaParcial"⟩,
+  ⟨Trabajo.art70, [.hecho "faltaDeMateriaPrimaImputableAlPatronoSegunLosTribunales"], .afirma, "suspensionColectivaParcial"⟩,
+  ⟨Trabajo.art71, [.hecho "huelgaLegalCuyasCausasNoSonImputablesAlPatrono"], .afirma, "suspensionColectivaTotal"⟩,
+  ⟨Trabajo.art71, [.hecho "paroLegalmenteDeclarado"], .afirma, "suspensionColectivaTotal"⟩,
+  ⟨Trabajo.art71, [.hecho "fuerzaMayorOCasoFortuitoQueSuspendeElTrabajo"], .afirma, "suspensionColectivaTotal"⟩,
+  ⟨Trabajo.art76, [.hecho "unaOLasDosPartesPonenFinALaRelacionLaboral"], .afirma, "terminacionDelContratoDeTrabajo"⟩,
+  ⟨Trabajo.art77, [.hecho "trabajadorInmoralOQueInjuriaCalumniaOAgredeAlPatronoOSusRepresentantes"], .permite, "patronoDespedirSinResponsabilidad"⟩,
+  ⟨Trabajo.art77, [.hecho "trabajadorQueCometeDelitoOFaltaContraLaPropiedadOCausaDanioMaterialEnLasMaquinas"], .permite, "patronoDespedirSinResponsabilidad"⟩,
+  ⟨Trabajo.art77, [.hecho "trabajadorRevelaSecretosDelArticulo63"], .permite, "patronoDespedirSinResponsabilidad"⟩,
+  ⟨Trabajo.art77, [.hecho "trabajadorSinPermisoNiCausaJustificada", .minimo "diasLaboralesCompletosYConsecutivosDeInasistencia" 2], .permite, "patronoDespedirSinResponsabilidad"⟩,
+  ⟨Trabajo.art77, [.hecho "trabajadorSinPermisoNiCausaJustificadaEnMediosDias", .minimo "mediosDiasLaboralesDeInasistenciaEnUnMes" 6], .permite, "patronoDespedirSinResponsabilidad"⟩,
+  ⟨Trabajo.art77, [.hecho "trabajadorSeNiegaManifiestamenteAMedidasPreventivasOInstruccionesClaras"], .permite, "patronoDespedirSinResponsabilidad"⟩,
+  ⟨Trabajo.art77, [.hecho "trabajadorInfringeProhibicionesDelArticulo64OReglamento", .hecho "apercibimientoPorEscrito"], .permite, "patronoDespedirSinResponsabilidad"⟩,
+  ⟨Trabajo.art77, [.hecho "trabajadorEmbriagoQuePoneEnPeligroPersonasOBienes"], .permite, "patronoDespedirSinApercibimiento"⟩,
+  ⟨Trabajo.art77, [.hecho "trabajadorInducidoEnErrorAlPatronoConCualidadesFalsas"], .permite, "patronoDespedirSinResponsabilidad"⟩,
+  ⟨Trabajo.art77, [.hecho "trabajadorConArrestoMayorOPrisionCorreccionalPorSentenciaEjecutoriada"], .permite, "patronoDespedirSinResponsabilidad"⟩,
+  ⟨Trabajo.art77, [.hecho "despidoFundadoEnHechoSancionadoPorLeyesPenales"], .afirma, "patronoConservaLaAccionPenal"⟩,
+  ⟨Trabajo.art80, [.hecho "despidoIndirectoComunicadoAlPatrono"], .afirma, "terminacionConEfectoDesdeLaComunicacionDelTrabajador"⟩
+]
+
+end Guatemala

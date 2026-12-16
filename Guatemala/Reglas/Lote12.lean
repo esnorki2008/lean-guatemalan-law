@@ -1,0 +1,63 @@
+import Guatemala.Textos.Forestal
+
+namespace Guatemala
+
+/- Lote 12: Ley Forestal (Decreto 101-96). Volúmenes en décimas de metro cúbico de madera en pie
+   (5.1 m³ = 51); superficies en hectáreas; plazos en la unidad de la clave. -/
+def reglasLote12 : List Regla := [
+  ⟨Forestal.art15, [.hecho "juntaDirectivaDelINAB"], .obliga, "sesionarOrdinariamenteCadaQuinceDias"⟩,
+  ⟨Forestal.art21, [.hecho "organismoEjecutivo"], .obliga, "aportarAlINABAlMenosDiezPorCientoDeGastosDeAdministracionDelMAGA"⟩,
+  ⟨Forestal.art27, [.hecho "concesionDeAreaConBosque"], .requiere, "planDeManejoDelArea"⟩,
+  ⟨Forestal.art27, [.hecho "concesionDeAreaConBosque"], .requiere, "concesionarioGuatemaltecoIndividualOJuridico"⟩,
+  ⟨Forestal.art29, [.hecho "concesionEnTierrasDelEstado"], .requiere, "ofertaPublicaConformeLeyDeContrataciones"⟩,
+  ⟨Forestal.art31, [.hecho "tierraDadaEnConcesion"], .prohibe, "titulacionSupletoriaOUsurpacionParaAdquirirla"⟩,
+  ⟨Forestal.art32, [.hecho "concesionForestal"], .requiere, "registroEnLibrosDelINABYEnElRegistroDeLaPropiedad"⟩,
+  ⟨Forestal.art33, [.hecho "concesionDeAreaDesprovistaDeBosque", .hecho "cosechaDeLaPlantacion"],
+    .obliga, "pagarDocePorCientoDelValorDeLaMaderaEnPie"⟩,
+  ⟨Forestal.art34, [.hecho "corteDeArbolesDeEspecieProtegidaOEnViasDeExtincion"], .prohibe, "cortarlos"⟩,
+  ⟨Forestal.art38, [.hecho "fuegoControladoEnAreaBoscosa", .negativo "incluidoEnPlanDeManejoAprobado"], .prohibe, "usarlo"⟩,
+  ⟨Forestal.art43, [.hecho "bosqueDestruidoSinLicencia"], .afirma, "elAreaSoloPuedeDestinarseAUsoForestal"⟩,
+  ⟨Forestal.art44, [.hecho "adjudicacionDeTierrasParaUsoAgricola"], .requiere, "dictamenDelINABDeQueNoEsDeVocacionForestal"⟩,
+  ⟨Forestal.art46, [.hecho "cambioDeCoberturaDeBosque", .minimo "metrosCuadradosDeBosque" 10001], .requiere, "estudioAprobadoPorElINAB"⟩,
+  ⟨Forestal.art47, [.hecho "bosqueEnParteAltaDeCuencaHidrografica"], .prohibe, "eliminarElBosque"⟩,
+  ⟨Forestal.art48, [.hecho "aprovechamientoYManejoDelBosque"], .requiere, "planDeManejoAprobadoPorElINAB"⟩,
+  ⟨Forestal.art49, [.hecho "aprovechamientoForestalDeMaderaOProductosLenosos", .negativo "consumoFamiliar",
+      .negativo "plantacionVoluntariaOSistemaAgroforestal"],
+    .requiere, "licenciaDelINAB"⟩,
+  ⟨Forestal.art49, [.hecho "licenciaDeAprovechamientoForestal", .hecho "incumplimientoDeObligacionesAnteElINAB"],
+    .permite, "cancelarLaLicencia"⟩,
+  ⟨Forestal.art50, [.hecho "solicitudDeAprovechamientoForestal", .negativo "planDeManejoAnexo"], .prohibe, "admitirLaSolicitud"⟩,
+  ⟨Forestal.art52, [.hecho "regenteForestal"], .afirma, "solidariamenteResponsableConElTitularDeLaLicencia"⟩,
+  ⟨Forestal.art54, [.hecho "talaDeArbolesEnPerimetroUrbano", .maximo "decimasDeMetroCubicoPorFincaYAnio" 100],
+    .afirma, "licenciaOtorgadaPorLaMunicipalidad"⟩,
+  ⟨Forestal.art54, [.hecho "talaDeArbolesEnPerimetroUrbano", .minimo "decimasDeMetroCubicoPorFincaYAnio" 101],
+    .afirma, "licenciaOtorgadaPorElINAB"⟩,
+  ⟨Forestal.art56, [.hecho "obligacionDeReforestacionEnLicencia"], .requiere, "garantiaAnteElINAB"⟩,
+  ⟨Forestal.art64, [.hecho "industriaForestalDeTransformacionPrimaria", .hecho "personalDelINABIdentificado"], .obliga, "permitirElAcceso"⟩,
+  ⟨Forestal.art65, [.hecho "exportacionDeMaderaEnTrozaOAserradaMayorDeOnceCentimetrosDeEspesor", .negativo "excepcionDelArt65"],
+    .prohibe, "exportarla"⟩,
+  ⟨Forestal.art66, [.hecho "explotacionDeRecursosNoRenovablesOObraEnAreaConBosque"], .obliga, "reforestarLasAreasUtilizadas"⟩,
+  ⟨Forestal.art69, [.hecho "proyectoHidroelectrico", .minimo "megavatios" 11], .requiere, "estudioDePrefactibilidadAnteElINAB"⟩,
+  ⟨Forestal.art70, [.hecho "obligacionDeReforestacion", .minimo "aniosDeEstablecido" 4, .hecho "densidadAprobadaEnElPlanDeManejo"],
+    .afirma, "obligacionCumplida"⟩,
+  ⟨Forestal.art72, [.hecho "incentivosForestales"], .afirma, "equivalenAlUnoPorCientoDelPresupuestoDeIngresosOrdinarios"⟩,
+  ⟨Forestal.art74, [.hecho "solicitudDeIncentivoForestal"], .requiere, "planDeReforestacionOManejoYCalificacionDeTierras"⟩,
+  ⟨Forestal.art76, [.hecho "solicitudDeIncentivoForestal", .minimo "hectareasEnElMismoMunicipio" 2], .afirma, "areaMinimaCumplida"⟩,
+  ⟨Forestal.art76, [.hecho "solicitudDeIncentivoForestal", .maximo "hectareasEnElMismoMunicipio" 1], .niega, "areaMinimaCumplida"⟩,
+  ⟨Forestal.art79, [.hecho "mantenimientoDeReforestacionConIncentivo", .maximo "aniosDeIncentivo" 5], .afirma, "duracionDelIncentivoConforme"⟩,
+  ⟨Forestal.art81, [.hecho "distribucionAnualDeIncentivos"], .afirma, "ochentaPorCientoAReforestacionYVeintePorCientoABosquesNaturales"⟩,
+  ⟨Forestal.art87, [.hecho "licenciaDeAprovechamientoForestal"], .obliga, "pagarDiezPorCientoDelValorDeLaMaderaEnPie"⟩,
+  ⟨Forestal.art91, [.hecho "responsabilidadCivilFijadaEnSentencia", .maximo "diasDesdeFirmezaDelFallo" 3], .afirma, "pagoEnPlazo"⟩,
+  ⟨Forestal.art91, [.hecho "responsabilidadCivilFijadaEnSentencia", .minimo "diasDesdeFirmezaDelFallo" 4, .negativo "pagoRealizado"],
+    .afirma, "procedeLaEjecucion"⟩,
+  ⟨Forestal.art92, [.hecho "talaSinLicencia", .intervalo "decimasDeMetroCubicoTalado" 51 1000], .afirma, "multaEquivalenteAlValorDeLaMadera"⟩,
+  ⟨Forestal.art92, [.hecho "talaSinLicencia", .minimo "decimasDeMetroCubicoTalado" 1001], .afirma, "prisionDeUnoACincoAniosYMulta"⟩,
+  ⟨Forestal.art93, [.hecho "incendioForestalProvocado"], .afirma, "multaPorAvaluoYPrisionDeDosADiezAnios"⟩,
+  ⟨Forestal.art93, [.hecho "incendioForestalProvocado", .hecho "reincidencia"], .afirma, "prisionDeCuatroADoceAnios"⟩,
+  ⟨Forestal.art98, [.hecho "cambioDeUsoDeLaTierraSinAutorizacion", .hecho "areaConBosqueConIncentivo"], .afirma, "prisionDeDosASeisAniosYMulta"⟩,
+  ⟨Forestal.art100, [.hecho "exportacionDeMaderaEnDimensionesProhibidas", .negativo "plantacionVoluntaria"], .afirma, "prisionDeTresASeisAniosYMulta"⟩,
+  ⟨Forestal.art103, [.hecho "talaSinLicencia", .maximo "decimasDeMetroCubicoTalado" 50], .afirma, "faltaForestal"⟩,
+  ⟨Forestal.art103, [.hecho "negativaAPresentarAutorizacionDeAprovechamientoARequerimiento"], .afirma, "faltaForestal"⟩
+]
+
+end Guatemala

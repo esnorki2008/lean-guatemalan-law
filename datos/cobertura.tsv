@@ -1,90 +1,91 @@
-carpeta	módulo	archivos	encabezados	con_reglas	reglas	remisiones	copia_lexifina	incorporados_lexifina
-ley-electoral-y-de-partidos-politicos	Guatemala.Ley.electoral	10	277	270	319	48	0	0
-ley-de-emision-del-pensamiento	Guatemala.Ley.pensamiento	10	82	82	96	4	0	0
-constitucion-politica	Guatemala.Ley.constitucion	9	308	307	370	11	0	0
-ley-de-amparo-exhibicion-personal-y-de-constitucionalidad	Guatemala.Ley.amparo	7	195	195	230	5	0	0
-ley-de-orden-publico	Guatemala.Ley.orden	1	45	33	51	0	0	0
-codigo-procesal-penal	Guatemala.Ley.procesalPenal	7	576	5	14	6	0	21
-codigo-penal-1889	Guatemala.Ley.penal1889	5	473	1	1	1	0	0
-codigo-penal	Guatemala.Ley.penal	4	552	5	7	15	0	33
-ley-del-regimen-penitenciario	Guatemala.Ley.regimenPenitenciario	1	102	2	2	0	0	0
-ley-de-aceptacion-de-cargos	Guatemala.Ley.aceptacionCargos	1	15	3	5	3	0	0
-ley-en-materia-de-antejuicio	Guatemala.Ley.antejuicio	1	23	2	3	3	0	0
-codigo-civil	Guatemala.Ley.civil	6	2096	1	2	8	0	0
-codigo-de-comercio	Guatemala.Ley.comercio	5	1059	2	2	67	0	45
-codigo-de-migracion	Guatemala.Ley.migracion	1	242	1	1	3	0	0
-codigo-de-trabajo	Guatemala.Ley.trabajo	17	436	3	4	28	0	22
-codigo-municipal	Guatemala.Ley.municipal	1	181	2	2	16	0	0
-codigo-procesal-civil-y-mercantil	Guatemala.Ley.procesalCivilMercantil	7	635	1	1	4	0	0
-codigo-tributario	Guatemala.Ley.tributario	7	169	1	2	38	0	0
-ley-contra-el-femicidio	Guatemala.Ley.femicidio	1	28	3	3	5	0	0
-ley-contra-el-lavado-de-dinero	Guatemala.Ley.lavado	1	50	1	1	5	0	0
-ley-contra-la-corrupcion	Guatemala.Ley.corrupcion	1	47	1	1	34	0	0
-ley-contra-la-delincuencia-organizada	Guatemala.Ley.delincuenciaOrganizada	1	118	1	2	15	0	0
-ley-contra-la-narcoactividad	Guatemala.Ley.narcoactividad	1	80	1	1	5	0	0
-ley-contra-la-violencia-intrafamiliar	Guatemala.Ley.violenciaIntrafamiliar	1	14	1	3	3	0	0
-ley-contra-la-violencia-sexual-explotacion-y-trata	Guatemala.Ley.violenciaSexual	1	70	1	1	19	0	0
-ley-de-acceso-a-la-informacion-publica	Guatemala.Ley.accesoInformacion	1	72	4	5	0	0	0
-ley-de-actualizacion-tributaria	Guatemala.Ley.actualizacionTributaria	8	181	1	1	10	0	0
-ley-de-armas-y-municiones	Guatemala.Ley.armas	1	151	1	1	7	0	0
-ley-de-bancos-y-grupos-financieros	Guatemala.Ley.bancos	1	144	1	1	22	0	0
-ley-de-consejos-de-desarrollo-urbano-y-rural	Guatemala.Ley.consejosDesarrollo	1	36	1	1	3	0	0
-ley-de-contrataciones-del-estado	Guatemala.Ley.contrataciones	1	108	1	1	13	0	0
-ley-de-la-carrera-judicial	Guatemala.Ley.carreraJudicial	1	76	1	2	11	0	0
-ley-de-probidad	Guatemala.Ley.probidad	1	33	1	1	8	0	0
-ley-de-proteccion-integral-de-la-ninez-y-adolescencia	Guatemala.Ley.ninez	4	281	2	4	3	0	0
-ley-de-proteccion-y-mejoramiento-del-medio-ambiente	Guatemala.Ley.medioAmbiente	1	42	1	1	1	0	0
-ley-de-servicio-civil	Guatemala.Ley.servicioCivil	1	94	1	1	5	0	0
-ley-de-transito	Guatemala.Ley.transito	1	49	1	1	0	0	0
-ley-del-impuesto-al-valor-agregado	Guatemala.Ley.iva	1	67	1	1	20	0	0
-ley-del-organismo-judicial	Guatemala.Ley.organismoJudicial	1	208	1	1	3	0	0
-ley-organica-de-la-contraloria-general-de-cuentas	Guatemala.Ley.contraloria	1	59	1	1	28	0	0
-ley-organica-del-organismo-legislativo	Guatemala.Ley.organismoLegislativo	12	180	1	1	13	0	0
-ley-organica-del-presupuesto	Guatemala.Ley.presupuesto	1	102	2	3	10	0	0
-codigo-de-salud	Guatemala.Ley.salud	4	245	1	2	1	0	0
-ley-de-adopciones	Guatemala.Ley.adopciones	1	68	1	1	3	0	0
-ley-de-educacion-nacional	Guatemala.Ley.educacion	1	104	1	1	4	0	0
-ley-de-mineria	Guatemala.Ley.mineria	1	94	1	1	0	0	0
-ley-de-propiedad-industrial	Guatemala.Ley.propiedadIndustrial	8	221	1	1	33	0	0
-ley-del-mercado-de-valores-y-mercancias	Guatemala.Ley.mercadoValores	1	116	1	1	4	0	0
-ley-forestal	Guatemala.Ley.forestal	1	117	1	1	13	0	0
-ley-de-almacenes-generales-de-deposito	Guatemala.Ley.almacenes	1	33	1	2	0	0	0
-ley-de-areas-protegidas	Guatemala.Ley.areasProtegidas	1	89	1	1	3	0	0
-ley-de-entidades-de-microfinanzas-y-de-microfinanzas-sin-fines-de-lucro	Guatemala.Ley.microfinanzas	1	87	1	2	15	0	0
-ley-de-idiomas-nacionales	Guatemala.Ley.idiomas	1	28	1	2	0	0	0
-ley-de-sociedades-financieras-privadas	Guatemala.Ley.sociedadesFinancieras	1	20	1	1	2	0	0
-ley-de-supervision-financiera	Guatemala.Ley.supervisionFinanciera	1	23	1	2	0	0	0
-ley-general-de-descentralizacion	Guatemala.Ley.descentralizacion	1	23	1	1	0	0	0
-ley-monetaria	Guatemala.Ley.monetaria	1	29	1	1	1	0	0
-ley-organica-del-banco-de-guatemala	Guatemala.Ley.bancoGuatemala	1	88	1	1	14	0	0
-ley-de-desarrollo-social	Guatemala.Ley.desarrolloSocial	1	51	1	1	2	0	0
-ley-de-dignificacion-y-promocion-integral-de-la-mujer	Guatemala.Ley.dignificacionMujer	1	30	1	1	0	0	0
-ley-de-vivienda	Guatemala.Ley.vivienda	1	80	1	1	0	0	0
-ley-del-fondo-de-tierras	Guatemala.Ley.fondoTierras	1	58	1	1	7	0	0
-ley-del-registro-de-informacion-catastral	Guatemala.Ley.catastro	1	92	1	1	4	0	0
-ley-del-servicio-municipal	Guatemala.Ley.servicioMunicipal	1	76	1	1	0	0	0
-ley-del-sistema-nacional-de-seguridad-alimentaria-y-nutricional	Guatemala.Ley.seguridadAlimentaria	1	44	1	1	1	0	0
-ley-de-garantias-mobiliarias	Guatemala.Ley.garantiasMobiliarias	1	82	1	1	7	0	0
-ley-de-libre-negociacion-de-divisas	Guatemala.Ley.divisas	1	10	1	1	0	0	0
-ley-para-el-control-de-animales-peligrosos	Guatemala.Ley.animalesPeligrosos	1	50	1	1	4	0	0
-ley-para-el-reconocimiento-de-las-comunicaciones-y-firmas-electronicas	Guatemala.Ley.firmasElectronicas	1	48	1	1	2	0	0
-ley-para-prevenir-y-reprimir-el-financiamiento-del-terrorismo	Guatemala.Ley.financiamientoTerrorismo	1	26	1	1	3	0	0
-ley-de-transito-y-su-reglamento-compilado	Guatemala.Ley.transitoCompilado	7	197	1	1	3	0	0
-reglamento-de-la-ley-de-contrataciones-del-estado-1992	Guatemala.Ley.reglamentoContrataciones1992	1	78	1	1	2	0	0
-reglamento-de-la-ley-organica-del-presupuesto	Guatemala.Ley.reglamentoPresupuesto	1	92	1	2	3	0	0
-reglamento-del-registro-nacional-forestal	Guatemala.Ley.registroForestal	1	32	1	1	0	0	0
-ley-de-canteras	Guatemala.Ley.canteras	1	24	1	3	1	24	0
-ley-de-caza	Guatemala.Ley.caza	1	36	1	1	1	36	0
-ley-de-escuelas-e-institutos-normales-con-especialidades	Guatemala.Ley.escuelasNormales	1	49	1	2	2	49	0
-ley-de-la-autoridad-designada-del-sistema-portuario-nacional	Guatemala.Ley.autoridadPortuaria	1	51	1	1	3	51	0
-ley-de-parcelamientos-urbanos	Guatemala.Ley.parcelamientosUrbanos	1	36	2	2	6	36	0
-ley-de-sanidad-vegetal-y-animal	Guatemala.Ley.sanidadVegetalAnimal	1	52	1	1	2	52	0
-ley-de-tarjetas-de-credito	Guatemala.Ley.tarjetasCredito	1	63	2	5	0	63	0
-ley-de-vacunacion	Guatemala.Ley.vacunacion	1	30	1	1	4	30	0
-ley-del-organismo-ejecutivo	Guatemala.Ley.organismoEjecutivo	1	55	1	1	3	55	0
-ley-general-de-pesca-y-acuicultura	Guatemala.Ley.pescaAcuicultura	1	95	1	1	1	95	0
-ley-organica-de-la-procuraduria-general-de-la-nacion	Guatemala.Ley.procuraduriaGeneral	1	66	1	1	3	66	0
-ley-organica-del-credito-hipotecario-nacional	Guatemala.Ley.creditoHipotecario	1	81	1	1	4	81	0
-ley-organica-del-instituto-guatemalteco-de-turismo	Guatemala.Ley.turismo	1	55	1	1	4	55	0
-ley-para-la-atencion-integral-del-cancer	Guatemala.Ley.atencionCancer	1	44	1	2	0	44	0
-ley-reguladora-de-las-areas-de-reserva-territoriales	Guatemala.Ley.reservasTerritoriales	1	36	1	1	7	36	0
+carpeta	módulo	archivos	encabezados	con_reglas	reglas	remisiones	copia_lexifina	incorporados_lexifina	con_controles	cláusulas	rangos	con_ambos	unión	sin_modelo
+ley-electoral-y-de-partidos-politicos	Guatemala.Ley.electoral	10	277	270	319	48	0	0	0	0	0	0	270	7
+ley-de-emision-del-pensamiento	Guatemala.Ley.pensamiento	10	82	82	96	4	0	0	0	0	0	0	82	0
+constitucion-politica	Guatemala.Ley.constitucion	9	308	307	567	11	0	0	0	0	0	0	307	1
+ley-de-amparo-exhibicion-personal-y-de-constitucionalidad	Guatemala.Ley.amparo	7	195	195	230	5	0	0	0	0	0	0	195	0
+ley-de-orden-publico	Guatemala.Ley.orden	1	45	33	51	0	0	0	0	0	0	0	33	12
+codigo-procesal-penal	Guatemala.Ley.procesalPenal	7	576	525	685	6	0	21	282	381	25	267	540	36
+codigo-penal-1889	Guatemala.Ley.penal1889	5	473	1	1	1	0	0	0	0	0	0	1	472
+codigo-penal	Guatemala.Ley.penal	4	552	479	651	15	0	33	244	92	235	222	501	51
+ley-del-regimen-penitenciario	Guatemala.Ley.regimenPenitenciario	1	102	70	84	0	0	0	28	41	1	22	76	26
+ley-de-aceptacion-de-cargos	Guatemala.Ley.aceptacionCargos	1	15	3	5	3	0	0	5	9	0	1	7	8
+ley-en-materia-de-antejuicio	Guatemala.Ley.antejuicio	1	23	19	30	3	0	0	4	5	3	4	19	4
+codigo-civil	Guatemala.Ley.civil	6	2096	2017	2332	8	0	0	656	697	60	643	2030	66
+codigo-de-comercio	Guatemala.Ley.comercio	5	1059	1027	1215	67	0	45	376	434	49	370	1033	26
+codigo-de-migracion	Guatemala.Ley.migracion	1	242	73	97	3	0	0	77	107	3	23	127	115
+codigo-de-trabajo	Guatemala.Ley.trabajo	17	436	383	598	28	0	22	199	259	63	186	396	40
+codigo-municipal	Guatemala.Ley.municipal	1	181	128	153	16	0	0	49	57	3	40	137	44
+codigo-procesal-civil-y-mercantil	Guatemala.Ley.procesalCivilMercantil	7	635	583	756	4	0	0	237	296	34	233	587	48
+codigo-tributario	Guatemala.Ley.tributario	7	169	131	187	38	0	0	52	74	12	39	144	25
+ley-contra-el-femicidio	Guatemala.Ley.femicidio	1	28	15	20	5	0	0	7	4	4	5	17	11
+ley-contra-el-lavado-de-dinero	Guatemala.Ley.lavado	1	50	17	23	5	0	0	0	0	0	0	17	33
+ley-contra-la-corrupcion	Guatemala.Ley.corrupcion	1	47	30	43	34	0	0	27	6	26	19	38	9
+ley-contra-la-delincuencia-organizada	Guatemala.Ley.delincuenciaOrganizada	1	118	80	97	15	0	0	48	54	8	32	96	22
+ley-contra-la-narcoactividad	Guatemala.Ley.narcoactividad	1	80	46	56	5	0	0	39	33	20	28	57	23
+ley-contra-la-violencia-intrafamiliar	Guatemala.Ley.violenciaIntrafamiliar	1	14	8	15	3	0	0	4	5	1	4	8	6
+ley-contra-la-violencia-sexual-explotacion-y-trata	Guatemala.Ley.violenciaSexual	1	70	44	62	19	0	0	34	20	23	27	51	19
+ley-de-acceso-a-la-informacion-publica	Guatemala.Ley.accesoInformacion	1	72	44	83	0	0	0	26	22	11	23	47	25
+ley-de-actualizacion-tributaria	Guatemala.Ley.actualizacionTributaria	8	181	119	177	10	0	0	62	89	13	45	136	45
+ley-de-armas-y-municiones	Guatemala.Ley.armas	1	151	106	133	7	0	0	0	0	0	0	106	45
+ley-de-bancos-y-grupos-financieros	Guatemala.Ley.bancos	1	144	94	120	22	0	0	62	104	11	52	104	40
+ley-de-consejos-de-desarrollo-urbano-y-rural	Guatemala.Ley.consejosDesarrollo	1	36	12	13	3	0	0	5	5	0	5	12	24
+ley-de-contrataciones-del-estado	Guatemala.Ley.contrataciones	1	108	79	104	13	0	0	48	67	4	38	89	19
+ley-de-la-carrera-judicial	Guatemala.Ley.carreraJudicial	1	76	39	56	11	0	0	36	60	14	20	55	21
+ley-de-probidad	Guatemala.Ley.probidad	1	33	20	30	8	0	0	6	8	3	6	20	13
+ley-de-proteccion-integral-de-la-ninez-y-adolescencia	Guatemala.Ley.ninez	4	281	215	246	3	0	0	112	153	24	96	231	50
+ley-de-proteccion-y-mejoramiento-del-medio-ambiente	Guatemala.Ley.medioAmbiente	1	42	23	31	1	0	0	9	8	1	6	26	16
+ley-de-servicio-civil	Guatemala.Ley.servicioCivil	1	94	76	100	5	0	0	35	43	10	32	79	15
+ley-de-transito	Guatemala.Ley.transito	1	49	38	78	0	0	0	13	12	3	11	40	9
+ley-del-impuesto-al-valor-agregado	Guatemala.Ley.iva	1	67	32	46	20	0	0	23	42	5	15	40	27
+ley-del-organismo-judicial	Guatemala.Ley.organismoJudicial	1	208	163	192	3	0	0	69	80	15	53	179	29
+ley-organica-de-la-contraloria-general-de-cuentas	Guatemala.Ley.contraloria	1	59	34	40	28	0	0	12	11	2	8	38	21
+ley-organica-del-organismo-legislativo	Guatemala.Ley.organismoLegislativo	12	180	121	144	13	0	0	50	73	7	37	134	46
+ley-organica-del-presupuesto	Guatemala.Ley.presupuesto	1	102	61	74	10	0	0	16	24	3	12	65	37
+codigo-de-salud	Guatemala.Ley.salud	4	245	190	203	1	0	0	62	75	4	59	193	52
+ley-de-adopciones	Guatemala.Ley.adopciones	1	68	35	46	3	0	0	27	31	9	20	42	26
+ley-de-educacion-nacional	Guatemala.Ley.educacion	1	104	61	94	4	0	0	11	12	1	10	62	42
+ley-de-mineria	Guatemala.Ley.mineria	1	94	67	96	0	0	0	25	23	12	21	71	23
+ley-de-propiedad-industrial	Guatemala.Ley.propiedadIndustrial	8	221	167	194	33	0	0	81	122	17	66	182	39
+ley-del-mercado-de-valores-y-mercancias	Guatemala.Ley.mercadoValores	1	116	75	88	4	0	0	39	53	17	25	89	27
+ley-forestal	Guatemala.Ley.forestal	1	117	84	107	13	0	0	29	31	11	25	88	29
+ley-de-almacenes-generales-de-deposito	Guatemala.Ley.almacenes	1	33	1	2	0	0	0	19	25	3	1	19	14
+ley-de-areas-protegidas	Guatemala.Ley.areasProtegidas	1	89	59	68	3	0	0	16	16	1	15	60	29
+ley-de-entidades-de-microfinanzas-y-de-microfinanzas-sin-fines-de-lucro	Guatemala.Ley.microfinanzas	1	87	51	65	15	0	0	45	69	7	32	64	23
+ley-de-idiomas-nacionales	Guatemala.Ley.idiomas	1	28	9	12	0	0	0	10	11	1	6	13	15
+ley-de-sociedades-financieras-privadas	Guatemala.Ley.sociedadesFinancieras	1	20	13	17	2	0	0	7	9	4	4	16	4
+ley-de-supervision-financiera	Guatemala.Ley.supervisionFinanciera	1	23	17	23	0	0	0	10	10	3	9	18	5
+ley-general-de-descentralizacion	Guatemala.Ley.descentralizacion	1	23	10	11	0	0	0	7	7	0	5	12	11
+ley-monetaria	Guatemala.Ley.monetaria	1	29	15	20	1	0	0	6	7	0	4	17	12
+ley-organica-del-banco-de-guatemala	Guatemala.Ley.bancoGuatemala	1	88	44	50	14	0	0	33	41	3	21	56	32
+ley-de-desarrollo-social	Guatemala.Ley.desarrolloSocial	1	51	43	45	2	0	0	15	16	1	13	45	6
+ley-de-dignificacion-y-promocion-integral-de-la-mujer	Guatemala.Ley.dignificacionMujer	1	30	8	8	0	0	0	2	2	0	1	9	21
+ley-de-vivienda	Guatemala.Ley.vivienda	1	80	39	44	0	0	0	15	17	0	11	43	37
+ley-del-fondo-de-tierras	Guatemala.Ley.fondoTierras	1	58	29	37	7	0	0	11	16	1	11	29	29
+ley-del-registro-de-informacion-catastral	Guatemala.Ley.catastro	1	92	52	64	4	0	0	33	36	12	23	62	30
+ley-del-servicio-municipal	Guatemala.Ley.servicioMunicipal	1	76	54	69	0	0	0	19	25	3	15	58	18
+ley-del-sistema-nacional-de-seguridad-alimentaria-y-nutricional	Guatemala.Ley.seguridadAlimentaria	1	44	33	35	1	0	0	4	7	1	3	34	10
+ley-de-garantias-mobiliarias	Guatemala.Ley.garantiasMobiliarias	1	82	45	53	7	0	0	35	55	6	18	62	20
+ley-de-libre-negociacion-de-divisas	Guatemala.Ley.divisas	1	10	1	1	0	0	0	2	3	0	0	3	7
+ley-para-el-control-de-animales-peligrosos	Guatemala.Ley.animalesPeligrosos	1	50	27	39	4	0	0	9	6	4	7	29	21
+ley-para-el-reconocimiento-de-las-comunicaciones-y-firmas-electronicas	Guatemala.Ley.firmasElectronicas	1	48	19	25	2	0	0	9	10	1	7	21	27
+ley-para-prevenir-y-reprimir-el-financiamiento-del-terrorismo	Guatemala.Ley.financiamientoTerrorismo	1	26	1	1	3	0	0	0	0	0	0	1	25
+ley-de-transito-y-su-reglamento-compilado	Guatemala.Ley.transitoCompilado	7	197	37	76	3	0	0	93	142	4	16	114	83
+reglamento-de-la-ley-de-contrataciones-del-estado-1992	Guatemala.Ley.reglamentoContrataciones1992	1	78	40	49	2	0	0	0	0	0	0	40	38
+reglamento-de-la-ley-organica-del-presupuesto	Guatemala.Ley.reglamentoPresupuesto	1	92	47	54	3	0	0	27	37	3	16	58	34
+reglamento-del-registro-nacional-forestal	Guatemala.Ley.registroForestal	1	32	1	1	0	0	0	7	7	0	1	7	25
+ley-de-canteras	Guatemala.Ley.canteras	1	24	1	3	1	24	0	6	7	1	1	6	18
+ley-de-caza	Guatemala.Ley.caza	1	36	1	1	1	36	0	14	15	2	1	14	22
+ley-de-escuelas-e-institutos-normales-con-especialidades	Guatemala.Ley.escuelasNormales	1	49	24	34	2	49	0	18	23	1	7	35	14
+ley-de-la-autoridad-designada-del-sistema-portuario-nacional	Guatemala.Ley.autoridadPortuaria	1	51	33	37	3	51	0	19	21	9	15	37	14
+ley-de-parcelamientos-urbanos	Guatemala.Ley.parcelamientosUrbanos	1	36	2	2	6	36	0	16	20	3	1	17	19
+ley-de-sanidad-vegetal-y-animal	Guatemala.Ley.sanidadVegetalAnimal	1	52	34	35	2	52	0	8	10	0	7	35	17
+ley-de-tarjetas-de-credito	Guatemala.Ley.tarjetasCredito	1	63	35	45	0	63	0	33	50	12	23	45	18
+ley-de-vacunacion	Guatemala.Ley.vacunacion	1	30	1	1	4	30	0	11	13	2	0	12	18
+ley-del-organismo-ejecutivo	Guatemala.Ley.organismoEjecutivo	1	55	22	28	3	55	0	11	14	2	5	28	27
+ley-general-de-pesca-y-acuicultura	Guatemala.Ley.pescaAcuicultura	1	95	64	77	1	95	0	25	24	7	21	68	27
+ley-organica-de-la-procuraduria-general-de-la-nacion	Guatemala.Ley.procuraduriaGeneral	1	66	35	37	3	66	0	26	33	1	16	45	21
+ley-organica-del-credito-hipotecario-nacional	Guatemala.Ley.creditoHipotecario	1	81	39	45	4	81	0	19	17	3	6	52	29
+ley-organica-del-instituto-guatemalteco-de-turismo	Guatemala.Ley.turismo	1	55	26	31	4	55	0	11	11	3	5	32	23
+ley-para-la-atencion-integral-del-cancer	Guatemala.Ley.atencionCancer	1	44	24	28	0	44	0	18	26	1	11	31	13
+ley-reguladora-de-las-areas-de-reserva-territoriales	Guatemala.Ley.reservasTerritoriales	1	36	1	1	7	36	0	13	16	3	0	14	22
+ley-del-servicio-civico	Guatemala.Ley.servicioCivico	1	53	29	43	2	0	0	14	11	5	10	33	20

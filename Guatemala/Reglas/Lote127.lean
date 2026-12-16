@@ -1,0 +1,56 @@
+import Guatemala.Textos.Trabajo
+
+namespace Guatemala
+
+/- Lote 127: Código de Trabajo (Decreto 1441), arts. 1–202 seleccionados: principios, contrato,
+   período de prueba, pacto colectivo, jornadas, asuetos y vacaciones. Horas, días y porcentajes en puntos. -/
+def reglasLote127 : List Regla := [
+  ⟨Trabajo.art6, [.hecho "limitacionDelDerechoAlTrabajo", .negativo "resolucionDeAutoridadCompetenteBasadaEnLey"], .prohibe, "limitarElDerechoAlTrabajoDeUnaPersona"⟩,
+  ⟨Trabajo.art7, [.hecho "zonaDeTrabajo"], .prohibe, "ventaDeBebidasEmbriagantesDrogasJuegosDeAzarYProstitucion"⟩,
+  ⟨Trabajo.art8, [.hecho "ejercicioDelComercioEnZonaDeTrabajo"], .afirma, "libreYSinCobroDeSumaAlguna"⟩,
+  ⟨Trabajo.art10, [.hecho "represaliaContraTrabajadoresPorEjercerSusDerechos"], .prohibe, "tomarla"⟩,
+  ⟨Trabajo.art11, [.hecho "actosYActuacionesAnteAutoridadesDeTrabajo"], .exime, "impuestosDePapelSelladoYTimbre"⟩,
+  ⟨Trabajo.art12, [.hecho "estipulacionQueImplicaRenunciaDeDerechosDelTrabajador"], .afirma, "nulaIpsoJureYNoObliga"⟩,
+  ⟨Trabajo.art13, [.hecho "patronoQueEmplea", .maximo "porcentajeDeTrabajadoresGuatemaltecos" 89], .prohibe, "emplearMenosDeNoventaPorCientoDeTrabajadoresGuatemaltecos"⟩,
+  ⟨Trabajo.art13, [.hecho "patronoQuePaga", .maximo "porcentajeDeSalariosAGuatemaltecos" 84], .prohibe, "pagarlesMenosDelOchentaYCincoPorCientoDeLosSalarios"⟩,
+  ⟨Trabajo.art14Bis, [.hecho "discriminacionPorRazaReligionCredoPoliticoOSituacionEconomica"], .prohibe, "ejercerlaEnEstablecimientosParaTrabajadores"⟩,
+  ⟨Trabajo.art16, [.hecho "conflictoEntreLeyesDeTrabajoYLeyesDeOtraIndole"], .afirma, "predominanLasLeyesDeTrabajo"⟩,
+  ⟨Trabajo.art22, [.hecho "contratoIndividualDeTrabajo"], .afirma, "incluyeGarantiasYDerechosDeLaConstitucionYLasLeyesLaborales"⟩,
+  ⟨Trabajo.art23, [.hecho "sustitucionDelPatrono"], .niega, "afectarLosContratosDeTrabajoEnPerjuicioDelTrabajador"⟩,
+  ⟨Trabajo.art25, [.hecho "contratoSinFechaDeTerminacion"], .afirma, "contratoPorTiempoIndefinido"⟩,
+  ⟨Trabajo.art30, [.hecho "faltaDeContratoEscritoOOmisionDeRequisitos"], .afirma, "seImputaAlPatrono"⟩,
+  ⟨Trabajo.art31, [.hecho "menorDeEdad", .minimo "edadEnAnos" 14], .afirma, "tieneCapacidadParaContratarSuTrabajo"⟩,
+  ⟨Trabajo.art53, [.hecho "pactoColectivoDeCondicionesDeTrabajo", .intervalo "duracionEnAnos" 1 3], .afirma, "duracionValidaDelPacto"⟩,
+  ⟨Trabajo.art53, [.hecho "pactoColectivoSinDenunciaEnElPlazo", .minimo "mesesDeAnticipacionDeLaDenuncia" 1], .afirma, "seProrrogaAutomaticamentePorPeriodoIgual"⟩,
+  ⟨Trabajo.art58, [.hecho "patronoConDiezOMasTrabajadoresPermanentes", .minimo "trabajadoresPermanentes" 10], .obliga, "elaborarYPonerEnVigorReglamentoInteriorDeTrabajo"⟩,
+  ⟨Trabajo.art74, [.hecho "suspensionColectivaPorOtrasCausas", .minimo "mesesDeSuspension" 4], .permite, "darPorTerminadosLosContratosPagandoPrestaciones"⟩,
+  ⟨Trabajo.art75, [.hecho "trabajadorQueNoComparece", .minimo "diasTrasElAvisoDeReanudacion" 15], .afirma, "contratoTerminadoSinResponsabilidadParaLasPartes"⟩,
+  ⟨Trabajo.art81, [.hecho "contratoPorTiempoIndeterminado"], .afirma, "primerosDosMesesSonDePrueba"⟩,
+  ⟨Trabajo.art81, [.hecho "periodoDePrueba"], .permite, "cualquierPartePonerTerminoAlContratoSinResponsabilidad"⟩,
+  ⟨Trabajo.art81, [.hecho "simulacionDelPeriodoDePrueba"], .prohibe, "simularlo"⟩,
+  ⟨Trabajo.art88, [.hecho "servicioPrestadoPorUnTrabajadorAUnPatrono", .negativo "excepcionLegal"], .requiere, "remuneracion"⟩,
+  ⟨Trabajo.art95, [.hecho "pagoDelSalario", .negativo "convenioEscritoEnContrario"], .requiere, "pagarloEnElLugarDeTrabajoDuranteLasHorasDeTrabajoOAlConcluir"⟩,
+  ⟨Trabajo.art95, [.hecho "pagoDelSalarioEnLugarDeRecreoOExpendioDeBebidas"], .prohibe, "pagarSalarioEnEsosLugares"⟩,
+  ⟨Trabajo.art116, [.hecho "jornadaOrdinariaDiurna", .maximo "horasDiarias" 8], .afirma, "limiteDeJornadaDiurnaOchoHorasDiarias"⟩,
+  ⟨Trabajo.art116, [.hecho "jornadaOrdinariaDiurna", .maximo "horasSemanales" 48], .afirma, "limiteDeJornadaDiurnaCuarentaYOchoHorasSemanales"⟩,
+  ⟨Trabajo.art116, [.hecho "jornadaOrdinariaNocturna", .maximo "horasDiarias" 6], .afirma, "limiteDeJornadaNocturnaSeisHorasDiarias"⟩,
+  ⟨Trabajo.art116, [.hecho "jornadaOrdinariaNocturna", .maximo "horasSemanales" 36], .afirma, "limiteDeJornadaNocturnaTreintaYSeisHorasSemanales"⟩,
+  ⟨Trabajo.art117, [.hecho "jornadaOrdinariaMixta", .maximo "horasDiarias" 7], .afirma, "limiteDeJornadaMixtaSieteHorasDiarias"⟩,
+  ⟨Trabajo.art117, [.hecho "jornadaOrdinariaMixta", .maximo "horasSemanales" 42], .afirma, "limiteDeJornadaMixtaCuarentaYDosHorasSemanales"⟩,
+  ⟨Trabajo.art119, [.hecho "jornadaOrdinariaContinua"], .derecho, "descansoMinimoDeMediaHoraComputadoComoTiempoEfectivo"⟩,
+  ⟨Trabajo.art121, [.hecho "trabajoFueraDeLaJornadaOrdinaria", .negativo "erroresOFaltaDeActividadImputablesAlTrabajador"], .obliga, "pagarloConUnRecargoDeCincuentaPorCiento"⟩,
+  ⟨Trabajo.art122, [.hecho "jornadasOrdinariaYExtraordinaria", .minimo "horasDiarias" 13, .negativo "casoDeExcepcionOSiniestro"], .prohibe, "excederDeDoceHorasDiarias"⟩,
+  ⟨Trabajo.art122, [.hecho "trabajoExtraordinarioEnLaboresInsalubresOPeligrosas"], .prohibe, "ordenarloOPermitirlo"⟩,
+  ⟨Trabajo.art123, [.hecho "patrono"], .obliga, "consignarSeparadoElPagoDelTrabajoExtraordinario"⟩,
+  ⟨Trabajo.art127, [.hecho "diaDeAsuetoParaTrabajadoresParticulares"], .afirma, "conGoceDeSalario"⟩,
+  ⟨Trabajo.art130, [.hecho "anoDeTrabajoContinuoConElMismoPatrono", .minimo "diasHabilesDeVacaciones" 15], .derecho, "vacacionesRemuneradas"⟩,
+  ⟨Trabajo.art131, [.hecho "trabajador", .minimo "diasTrabajadosEnElAno" 150], .requiere, "paraTenerDerechoAVacaciones"⟩,
+  ⟨Trabajo.art132, [.hecho "anoDeServicioContinuoCumplido", .maximo "diasParaSenalarLaEpocaDeVacaciones" 60], .obliga, "patronoSenalarLaEpocaDeVacaciones"⟩,
+  ⟨Trabajo.art133, [.hecho "vacaciones", .negativo "ceseDelTrabajoSinHaberlasDisfrutado"], .prohibe, "compensarlasEnDinero"⟩,
+  ⟨Trabajo.art133, [.hecho "ceseDelTrabajoAntesDeCumplirUnAnoDeServicios"], .obliga, "patronoCompensarEnDineroLaParteProporcionalDeLasVacaciones"⟩,
+  ⟨Trabajo.art133, [.hecho "periodoDeVacaciones"], .prohibe, "trabajadorPrestarServiciosAOtraPersona"⟩,
+  ⟨Trabajo.art192, [.hecho "trabajadoresDelEstado"], .afirma, "seRigenPorSuEstatutoEspecifico"⟩,
+  ⟨Trabajo.art202, [.hecho "pesoDeSacosParaTransportePorUnaPersona"], .afirma, "seDeterminaEnElReglamentoSegunEdadSexoYCondicionFisica"⟩
+]
+
+end Guatemala

@@ -1,10 +1,10 @@
 # Legislación de Guatemala en Lean 4
 
-El proyecto convierte las [89 entradas de legislación guatemalteca](leyes/INDEX.md) en datos de Lean 4. Permite rastrear citas, contrastar interpretaciones y probar propiedades de las reglas seleccionadas. Incluye leyes, reglamentos, compilaciones y textos históricos.
+El proyecto convierte las [90 entradas de legislación guatemalteca](leyes/INDEX.md) en datos de Lean 4. Permite rastrear citas, contrastar interpretaciones y probar propiedades de las reglas seleccionadas. Incluye leyes, reglamentos, compilaciones y textos históricos.
 
-**Cobertura documental completa para estas copias. Formalización jurídica parcial.** Se reconstruyen los 208 archivos Markdown de texto normativo. Cada uno de los 12,960 encabezados tiene una cita distinta. Hay 1,213 reglas ejecutables vinculadas a 996 artículos, con al menos una regla por entrada. Una regla puede representar solo una condición, un inciso o una lectura posible. Un artículo sin reglas sigue disponible para consulta.
+**Cobertura documental completa para estas copias. Formalización jurídica parcial.** Se reconstruyen los 209 archivos Markdown de texto normativo. Cada uno de los 13,013 encabezados tiene una cita distinta. Hay 9,832 reglas explícitas ejecutables vinculadas a 7,995 artículos (61.44 %), con al menos una regla por entrada. Una regla puede representar solo una condición, un inciso o una lectura posible. Además, hay 5,487 controles candidatos en 3,922 artículos. Su extracción automática requiere revisión. Se simulan por separado y quedan fuera del motor de reglas.
 
-[Cobertura por instrumento](datos/cobertura.tsv) · [Remisiones extraídas](datos/remisiones.tsv) · [Resultados y límites](HALLAZGOS.md) · [Cómo contribuir](CONTRIBUTING.md)
+[Cobertura lógica y ejemplos](COBERTURA.md) · [Controles candidatos](datos/controles.tsv) · [Auditoría y propuesta de reforma](AUDITORIA.md) · [Fichas](datos/hallazgos.tsv) · [Vigencia](datos/vigencia.tsv) · [Motor de consultas](MOTOR.md) · [Transcripción](datos/alertas-texto.tsv) · [Cobertura por instrumento](datos/cobertura.tsv) · [Remisiones extraídas](datos/remisiones.tsv) · [Resultados y límites](HALLAZGOS.md) · [Cómo contribuir](CONTRIBUTING.md)
 
 | Texto | Artículos | Con reglas | Reglas |
 |---|---:|---:|---:|
@@ -13,11 +13,12 @@ El proyecto convierte las [89 entradas de legislación guatemalteca](leyes/INDEX
 | [Ley de Amparo, Exhibición Personal y de Constitucionalidad](Guatemala/Reglas/Amparo.lean) | 195 | 195 | 230 |
 | [Ley de Emisión del Pensamiento](Guatemala/Reglas/Pensamiento.lean) | 82 | 82 | 96 |
 | [Ley de Orden Público](Guatemala/Reglas/Orden.lean) | 45 | 33 | 51 |
-| [69 textos del segundo lote](Guatemala/Reglas/Adicionales.lean) | 11280 | 92 | 123 |
+| [69 textos del segundo lote](Guatemala/Reglas/Adicionales.lean) | 11280 | 435 | 600 |
 | [15 leyes de la última ampliación](Guatemala/Reglas/Ampliacion.lean) | 773 | 17 | 24 |
-| **Total** | **12960** | **996** | **1213** |
+| [Lotes 1–153](Guatemala/Reglas/Lotes.lean) (Tránsito, Penal, Procesal Civil, Comercio, Trabajo, Narcoactividad, Servicio Cívico, Código Civil y otros; cifras aproximadas) | — | ≈6,657 | 8,142 |
+| **Total** | **13013** | **7995** | **9832** |
 
-El desglose agrupa las reglas por su instrumento de origen. [Ampliacion.lean](Guatemala/Reglas/Ampliacion.lean) también incorpora reglas sobre la Constitución y cuatro códigos. La columna de artículos cuenta encabezados presentes en las copias.
+El desglose agrupa las reglas por su instrumento de origen. [Ampliacion.lean](Guatemala/Reglas/Ampliacion.lean) también incorpora reglas sobre la Constitución y cuatro códigos. La columna de artículos cuenta encabezados presentes en las copias. [Codigos.lean](Guatemala/Reglas/Codigos.lean) añade 74 reglas al segundo lote. [Desarrollo.lean](Guatemala/Reglas/Desarrollo.lean) añade otras 403 en 11 instrumentos. La fila del lote 1 repite los 49 artículos de Tránsito, que también figuran en el segundo lote; el total cuenta cada artículo una vez. La regla del art. 82 reformado se carga por separado en el modo fechado y queda fuera del recuento documental.
 
 ## Ejecución
 
@@ -25,6 +26,7 @@ Con Lean 4.36.0, Lake y Python 3.10 o posterior, desde la raíz del proyecto. No
 
 ```powershell
 python scripts/generar.py --check
+python scripts/probar_controles.py
 lake build
 lake env lean --run Ejemplos.lean
 lake env lean --run Verificar.lean
@@ -36,6 +38,8 @@ Si Elan indica que no encuentra su directorio en Windows y está instalado en el
 [Verificar.lean](Verificar.lean) reconstruye los documentos desde Lean y los compara con los Markdown normalizando los finales de línea. Comprueba unicidad de citas, cobertura, marcas, límites numéricos, excepciones y conflictos. [Ejemplos.lean](Ejemplos.lean) imprime las citas con archivo y línea.
 
 ## Consultar en Lean
+
+Para consultas nuevas se recomienda [Motor.preguntar](MOTOR.md). Verifica las entradas, conserva la derivación de hechos y exige elegir el modo documental o el control fechado. Los ejemplos que siguen también muestran la interfaz básica para inspeccionar directamente el texto y las reglas de las copias.
 
 ```lean
 import Guatemala
@@ -93,16 +97,16 @@ El [índice de Canteras](leyes/ley-de-canteras/index.md) identifica 24 encabezad
 
 ## Límites y mantenimiento
 
-[Audit.lean](Audit.lean) muestra los axiomas de 14 teoremas y comprueba que las tablas del repositorio coinciden con el cálculo de Lean. [Auditoria.lean](Guatemala/Auditoria.lean) clasifica menciones literales extraídas con patrones conservadores. Una referencia a un número repetido puede tener varios destinos. Los encabezados ausentes, las remisiones dentro de notas y los rótulos mezclados por el OCR requieren revisión. La herramienta no prueba que la extracción sea exhaustiva.
+[Audit.lean](Audit.lean) muestra los axiomas de 33 teoremas y de la función recursiva de cierre y comprueba que las tablas del repositorio coinciden con el cálculo de Lean. [Auditoria.lean](Guatemala/Auditoria.lean) clasifica menciones literales extraídas con patrones conservadores. Una referencia a un número repetido puede tener varios destinos. Los encabezados ausentes, las remisiones dentro de notas y los rótulos mezclados por el OCR requieren revisión. La herramienta no prueba que la extracción sea exhaustiva.
 
 Las lecturas históricas usan hipótesis explícitas como `historico1889`, `historico67_2001`, `historico58_2005` e `historico1056_92`. El catálogo conserva por separado la [Ley de Tránsito](leyes/ley-de-transito/index.md) y el [compilado con su reglamento](leyes/ley-de-transito-y-su-reglamento-compilado/index.md). La búsqueda por líneas permite consultar texto sin encabezados, incluidos preámbulos. El índice de citas solo identifica los encabezados existentes.
 
-Las reglas evalúan directamente los hechos suministrados. El sistema no encadena automáticamente conclusiones, equipara sinónimos, calcula vigencia ni resuelve jerarquía, especialidad o reformas. Los plazos y los conceptos que aparecen dentro de nombres de objetos requieren desarrollo adicional para poder calcularlos. Lean comprueba el modelo y sus demostraciones. La fidelidad jurídica de cada lectura requiere revisión.
+La interfaz básica `consultar` evalúa los hechos suministrados en una pasada. `Motor.preguntar` encadena hechos revisados y admite alias explícitos. La jerarquía y la especialidad requieren análisis separado. Para el control temporal parcial se usa `Vigencia.consultarEn`, que exige respaldo explícito por versión y fragmento. Los plazos y los conceptos que aparecen dentro de nombres de objetos requieren desarrollo adicional para poder calcularlos. Lean comprueba el modelo y sus demostraciones. La fidelidad jurídica de cada lectura requiere revisión.
 
 La marca `sinVerificar` solo indica que la transcripción carece de una marca reconocida de derogación o supresión. Los nombres en `fuente.pdf` identifican archivos de origen que no se distribuyen en este repositorio. Para tomar decisiones jurídicas hay que contrastar la publicación oficial, las reformas y la jurisprudencia aplicable.
 
 - `python scripts/generar.py --check` compara [Textos](Guatemala/Textos) con las fuentes y verifica los números de artículo y sus repeticiones en los índices individuales.
-- `python scripts/generar.py` regenera únicamente esa capa documental. Los originales de `leyes/` y `leyes_raw/` quedan intactos.
+- `python scripts/generar.py` regenera los textos, las remisiones, los [controles candidatos](Guatemala/Logica/Datos) y la huella del vocabulario. Los originales de `leyes/` y `leyes_raw/` quedan intactos.
 - Las lecturas se editan en [Reglas](Guatemala/Reglas). Después de cambiar una fuente, revisa las reglas correspondientes, compila y repite las pruebas.
 
 ## Referencia del proyecto

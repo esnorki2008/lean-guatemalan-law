@@ -16,6 +16,26 @@ open Guatemala Guatemala.Auditoria
 #print axioms unico_iff
 #print axioms cita_de_candidata
 #print axioms mutaciones
+#print axioms Vigencia.retroaccion
+#print axioms Vigencia.sin_respaldo
+#print axioms Vigencia.fragmento_excluido
+#print axioms reforma_no_anticipada
+#print axioms espera_sin_plazo
+#print axioms choque_conmuta_iff
+#print axioms indicio_agregado
+#print axioms demora_solapada
+#print axioms Proteccion.denuncia_sola
+#print axioms Proteccion.concurrencia
+#print axioms Proteccion.habilitacion_necesaria
+#print axioms Motor.paso_justificado
+#print axioms Motor.persistencia
+#print axioms Motor.cerrar
+#print axioms Motor.fechado_con_respaldo
+#print axioms Logica.intervalo_iff
+#print axioms Logica.rango_abierto
+#print axioms Logica.sin_alcance
+#print axioms Logica.salvedad_pendiente
+#print axioms Logica.facultad_no_obliga
 
 private def etiqueta : Resultado → String
   | .sinEncabezado => "sin encabezado"
@@ -38,25 +58,41 @@ private def informe : IO String := do
   return String.intercalate "\n" filas.toList ++ "\n"
 
 private def resumen : String := Id.run do
-  let mut filas := #["carpeta\tmódulo\tarchivos\tencabezados\tcon_reglas\treglas\tremisiones\tcopia_lexifina\tincorporados_lexifina"]
+  let mut filas := #["carpeta\tmódulo\tarchivos\tencabezados\tcon_reglas\treglas\tremisiones\tcopia_lexifina\tincorporados_lexifina\tcon_controles\tcláusulas\trangos\tcon_ambos\tunión\tsin_modelo"]
   for e in catalogo do
     let rs := reglas.filter (·.origen.cita.ley == e.ley)
-    let n := (rs.map (·.origen.cita)).eraseDups.length
+    let citas := Std.HashSet.ofList (rs.map (·.origen.cita))
+    let n := citas.size
     let m := (referencias.filter (·.origen.ley == e.ley)).length
     let origenes := (e.documentos.flatMap Documento.articulos).map Articulo.procedencia
     let copia := (origenes.filter (· == .copiaLexifina)).length
     let agregados := (origenes.filter (· == .incorporacionLexifina)).length
-    filas := filas.push s!"{e.carpeta}\t{repr e.ley}\t{e.documentos.length}\t{e.encabezados}\t{n}\t{rs.length}\t{m}\t{copia}\t{agregados}"
+    let cs := (e.documentos.flatMap Documento.articulos).flatMap (Logica.controlesDe ·.cita)
+    let ids := Std.HashSet.ofList (cs.map (·.origen.cita))
+    let ambos := (ids.toList.filter citas.contains).length
+    let total := n + ids.size - ambos
+    let rangos := (cs.filter (·.esRango)).length
+    filas := filas.push s!"{e.carpeta}\t{repr e.ley}\t{e.documentos.length}\t{e.encabezados}\t{n}\t{rs.length}\t{m}\t{copia}\t{agregados}\t{ids.size}\t{cs.length-rangos}\t{rangos}\t{ambos}\t{total}\t{e.encabezados-total}"
   return String.intercalate "\n" filas.toList ++ "\n"
 
 def main (args : List String) : IO Unit := do
+  let inventariadas := Reformas.exclusion82 :: reglas
+  if let .error e := Motor.validarReglas inventariadas then throw (IO.userError e)
+  unless Motor.inventario inventariadas == Motor.vocabulario &&
+      (← IO.FS.readFile "datos/vocabulario.tsv").replace "\r\n" "\n" == Motor.vocabulario do
+    throw (IO.userError "Revisar diferencias con datos/vocabulario.tsv")
   let tabla ← informe
+  let cambios ← tablaVigencia
+  let fichas ← tablaHallazgos Vigencia.corte
   let exportar := args == ["--exportar"]
   if exportar then IO.FS.createDirAll "datos"
-  for (ruta, valor) in [("datos/cobertura.tsv", resumen), ("datos/remisiones.tsv", tabla)] do
+  for (ruta, valor) in [("datos/cobertura.tsv", resumen), ("datos/remisiones.tsv", tabla),
+      ("datos/vigencia.tsv", cambios), ("datos/hallazgos.tsv", fichas),
+      ("datos/alertas-texto.tsv", tablaTexto reglas), ("datos/controles.tsv", Logica.tablaControles)] do
     if exportar then IO.FS.writeFile ruta valor
     else if (← IO.FS.readFile ruta).replace "\r\n" "\n" != valor then
       throw <| IO.userError s!"Desactualizado {ruta}. Regenerar con --exportar."
   let estados := referencias.map revisar
+  IO.println s!"{hallazgos.length} fichas y {Vigencia.registro.length} controles de vigencia."
   for t in [Resultado.unico, .sinEncabezado, .variasCoincidencias, .destinoMarcado] do
     IO.println s!"{etiqueta t} = {(estados.filter (· == t)).length}"

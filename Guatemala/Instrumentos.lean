@@ -66,6 +66,7 @@ inductive Ley where
   | fondoTierras
   | catastro
   | servicioMunicipal
+  | servicioCivico
   | seguridadAlimentaria
   | garantiasMobiliarias
   | divisas

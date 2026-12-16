@@ -1,9 +1,11 @@
 """Convierte la estructura documental a Lean 4. No modifica las lecturas jurídicas."""
 import argparse
+import hashlib
 from collections import Counter
 import json
 import re
 from pathlib import Path
+from controles import extraer, modulos_controles
 
 RAIZ = Path(__file__).resolve().parents[1]
 # Nombres públicos estables, independientes del orden del índice.
@@ -72,6 +74,7 @@ LEYES = {
     "ley-del-fondo-de-tierras": "FondoTierras",
     "ley-del-registro-de-informacion-catastral": "Catastro",
     "ley-del-servicio-municipal": "ServicioMunicipal",
+    "ley-del-servicio-civico": "ServicioCivico",
     "ley-del-sistema-nacional-de-seguridad-alimentaria-y-nutricional": "SeguridadAlimentaria",
     "ley-de-garantias-mobiliarias": "GarantiasMobiliarias",
     "ley-de-libre-negociacion-de-divisas": "Divisas",
@@ -160,7 +163,7 @@ def extraer_refs(modulo, ident, texto, linea):
                f".{variante(nombre)}, {int(m[1])}, {sufijo}⟩")
 
 
-def convertir(carpeta, modulo, refs, avisos):
+def convertir(carpeta, modulo, refs, avisos, controles):
     ruta = RAIZ / "leyes" / carpeta
     indice = leer(ruta / "index.md")
     archivos = re.findall(r"^### \[(.+?\.md)\]", indice, re.M)
@@ -215,6 +218,8 @@ def convertir(carpeta, modulo, refs, avisos):
             elif re.fullmatch(r"(?:[^.]+\. )?Suprimido\.?", cuerpo, re.I):
                 marca = "suprimido"
             linea = s.count("\n", 0, m.start()) + 1
+            if marca == "sinVerificar" and ordinal == 1 and not trans:
+                controles.extend(extraer(modulo, ident, s[m.start():fin], linea))
             refs.extend(extraer_refs(modulo, ident, s[m.start():fin], linea))
             jerarquia = cadena(list(niveles.values()))
             cita = f"⟨.{variante(modulo)}, {n}, {sufijo}, {str(trans).lower()}⟩"
@@ -259,19 +264,27 @@ def generar():
         raise ValueError("Los archivos no coinciden con el índice global")
     base = RAIZ / "Guatemala"
     cab = "-- Generado por scripts/generar.py"
+    # Lake detecta un cambio de módulo incluso si el único cambio externo fue el TSV.
+    # El diccionario se aprueba por separado y el generador solo lee sus bytes.
+    huella = hashlib.sha256(leer(RAIZ / "datos/vocabulario.tsv").encode("utf-8")).hexdigest()
+    yield base / "Motor" / "Diccionario.lean", "\n".join([
+        cab, f"-- SHA-256 del vocabulario normalizado: {huella}",
+        "namespace Guatemala.Motor", "",
+        r'def vocabulario := (include_str "../../datos/vocabulario.tsv").replace "\r\n" "\n"',
+        "", "end Guatemala.Motor", ""])
     leyes = [cab, "namespace Guatemala", "", "inductive Ley where"]
     leyes += ["  | " + variante(m) for m in LEYES.values()]
     leyes += ["  deriving Repr, BEq, DecidableEq, Hashable", "", "end Guatemala", ""]
     yield base / "Instrumentos.lean", "\n".join(leyes)
     cat = [cab] + ["import Guatemala.Textos." + m for m in LEYES.values()]
     cat += ["", "namespace Guatemala", "", "def catalogo : List Entrada := ["]
-    entradas, refs = [], []
+    entradas, refs, controles = [], [], []
     for carpeta in carpetas:
         modulo = LEYES[carpeta]
         info = leer(raiz / carpeta / "index.md")
         avisos = [l.removeprefix("> ") for l in info.splitlines()
                   if l.startswith(("> ", "Fuente: copia secundaria"))]
-        contenido = convertir(carpeta, modulo, refs, avisos)
+        contenido = convertir(carpeta, modulo, refs, avisos, controles)
         yield base / "Textos" / (modulo + ".lean"), contenido
         titulo = info.splitlines()[0].removeprefix("# ")
         n = contenido.count(" : Articulo :=")
@@ -288,6 +301,7 @@ def generar():
     salida += ["def referencias : List Referencia := " + (" ++ ".join(grupos) or "[]"),
                "", "end Guatemala", ""]
     yield base / "Referencias.lean", "\n".join(salida)
+    yield from modulos_controles(base, controles, cadena)
 
 
 def main():

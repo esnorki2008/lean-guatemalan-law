@@ -17,6 +17,23 @@ def mostrar (etiqueta : String) (e : Evidencia) : IO Unit := do
 
 def main : IO Unit := do
   IO.println s!"{catalogo.length} entradas, {articulos.length} citas, {reglas.length} reglas."
+  match Motor.preguntar reglas .documental { hechos := ["sociedad anónima"] }
+      .afirma .niega "comerciante" with
+  | .error motivo => throw (IO.userError motivo)
+  | .ok r =>
+    for paso in r.rondas do
+      for regla in paso do
+        IO.println s!"Premisa derivada · {regla.objeto} · {citar regla.origen.cita}"
+    mostrar "Calidad de comerciante según la copia" r.evidencia
+  IO.println s!"Revisión de documentos · {repr (Proteccion.evaluar Proteccion.documental)}"
+  IO.println s!"Contacto cubierto por la orden · {repr (Proteccion.evaluar Proteccion.contacto)}"
+  let caso82 : Caso := { hechos := ["organizacionPolitica"] }
+  for d in [Reformas.decreto34.publicacion,
+            Reformas.decreto34.desde] do
+    let res := Vigencia.consultarEn d reglas caso82 .afirma .niega "aplicacionArt82"
+    IO.println s!"Art. 82 al {d} · {repr res.evidencia.estado} · {repr res.detalle}"
+  for h in Auditoria.hallazgos do
+    IO.println s!"{h.id} · {h.titulo} · {h.prueba.nombre}"
   IO.println s!"{citar ProcesalPenal.art264Bis.cita} · {repr ProcesalPenal.art264Bis.procedencia}"
   IO.println (citar Penal.art274A.cita)
   let jornada : Caso := {

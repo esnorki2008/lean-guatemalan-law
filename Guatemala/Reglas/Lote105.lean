@@ -1,0 +1,61 @@
+import Guatemala.Textos.Comercio
+
+namespace Guatemala
+
+/- Lote 105: Código de Comercio (Decreto 2-70), arts. 643–978: cancelación de títulos, empresa
+   mercantil, obligaciones y contratos mercantiles, crédito, fideicomiso, transporte, edición,
+   hospedaje y seguros. -/
+def reglasLote105 : List Regla := [
+  ⟨Comercio.art643, [.hecho "demandadosQueNieganHaberSuscritoElTitulo"], .afirma, "terminaElProcedimientoDeCancelacionEnSuContra"⟩,
+  ⟨Comercio.art644, [.hecho "obligadosQueSeNieganAPagarTrasLaCancelacion"], .permite, "legitimarseConLaCopiaCertificadaDeLaSentencia"⟩,
+  ⟨Comercio.art650, [.hecho "tenedorDelTituloCancelado", .negativo "oposicionPresentada"], .derecho, "conservarSusDerechosContraQuienObtuvoLaCancelacion"⟩,
+  ⟨Comercio.art659, [.hecho "cesionDeCreditosRelacionadosConLaEmpresaCedida"], .afirma, "tieneEfectosFrenteATercerosDesdeLaInscripcion"⟩,
+  ⟨Comercio.art668, [.hecho "nombreComercialMarcaAvisoOPatente"], .afirma, "seRigePorLasLeyesEspeciales"⟩,
+  ⟨Comercio.art670, [.hecho "personaQueConActosOOmisionesGravesHaceCreerQueOtroEsSuRepresentante"], .afirma, "quedaObligadaPorLosActosDelRepresentanteAparente"⟩,
+  ⟨Comercio.art687, [.hecho "obligadoQueNoEntablaLaDemandaDentroDelTerminoLegal"], .obliga, "pagarCostasDanosYPerjuicios"⟩,
+  ⟨Comercio.art689, [.hecho "nulidadQueAfectaLasObligacionesDeUnaParteEnNegocioPlurilateral", .negativo "imposibleElFinPerseguido"], .niega, "anulacionDelNegocioCompleto"⟩,
+  ⟨Comercio.art690, [.hecho "mercaderiasSinEspecieNiCalidadDeterminadas"], .afirma, "soloPuedeExigirseMercaderiaDeEspecieYCalidadMediana"⟩,
+  ⟨Comercio.art710, [.hecho "plazoParaPrestacionesAisladas"], .afirma, "pactadoEnInteresDeAmbasPartes"⟩,
+  ⟨Comercio.art713, [.hecho "contratoEstimatorio"], .afirma, "unaPartePagaElPrecioODevuelveLasCosasMueblesEntregadas"⟩,
+  ⟨Comercio.art725, [.hecho "otorgamientoDeTituloPorElAcreditadoAlAcreditanteComoReconocimientoDelAdeudo"], .niega, "implicarCesionDelCredito"⟩,
+  ⟨Comercio.art728, [.hecho "creditoSinTerminoParaSuUtilizacion"], .permite, "cualquieraDeLasPartesDarloPorConcluidoMedianteDenuncia"⟩,
+  ⟨Comercio.art735, [.hecho "cuentaCorrienteAbiertaEnLibrosDeDosComerciantes"], .niega, "probarPorSiSolaLaExistenciaDelContrato"⟩,
+  ⟨Comercio.art738, [.hecho "creditoConGarantiaRealOPersonalIncluidoEnCuentaCorriente"], .derecho, "hacerEfectivaLaGarantiaPorElSaldoAFavor"⟩,
+  ⟨Comercio.art754, [.hecho "dadorDeCartaOrdenDeCredito"], .afirma, "obligadoHaciaQuienPagaPorLaCantidadPagadaDentroDeLosLimites"⟩,
+  ⟨Comercio.art761, [.hecho "acreditanteEnCreditoDocumentario"], .afirma, "soloOponeExcepcionesDeLaCartaYPersonalesContraElBeneficiario"⟩,
+  ⟨Comercio.art763, [.hecho "bancoEnCreditoDocumentario"], .obliga, "cuidarQueLosDocumentosDelBeneficiarioSeanLosPactados"⟩,
+  ⟨Comercio.art769, [.hecho "fideicomisarioConCapacidadParaAdquirirDerechosAlEntrarABeneficiarse"], .afirma, "puedeSerFideicomisarioCualquierPersona"⟩,
+  ⟨Comercio.art773, [.hecho "testamentoQueNoDesignaNominalmenteAlFiduciario"], .afirma, "juezNombraAlQuePropongaElFideicomisarioOEnSuDefectoDesigna"⟩,
+  ⟨Comercio.art775, [.hecho "fiduciario"], .permite, "realizarLosActosNecesariosParaElCumplimientoDelFideicomiso"⟩,
+  ⟨Comercio.art776, [.hecho "fideicomisoSobreInmuebles"], .afirma, "surteEfectosContraTercerosDesdeLaPresentacionAlRegistroDeLaPropiedad"⟩,
+  ⟨Comercio.art777, [.hecho "patrimonioFideicometido"], .afirma, "soloRespondePorObligacionesDelFinDelFideicomiso"⟩,
+  ⟨Comercio.art778, [.hecho "fideicomisario"], .derecho, "ejercitarLosDerechosDelActoConstitutivoYExigirElCumplimientoDelFideicomiso"⟩,
+  ⟨Comercio.art780, [.hecho "fiduciarioQueEnajenaOGravaBienesEnAbusoDeSusFacultades"], .afirma, "fideicomitenteOFideicomisarioPuedenExigirleResponsabilidad"⟩,
+  ⟨Comercio.art788, [.hecho "terminacionDelFideicomiso"], .obliga, "fiduciarioEntregarLosBienesAQuienCorresponda"⟩,
+  ⟨Comercio.art801, [.hecho "equipajeConValorDeclaradoPorElPasajero", .negativo "pruebaDeValorRealSuperior"], .afirma, "losDanosSeRegulanPorElValorDeclarado"⟩,
+  ⟨Comercio.art803, [.hecho "retrasoOIncumplimientoPorCulpaDeLaEmpresaPorteadora"], .afirma, "porteadorResponsableDeLosDanosAlPasajero"⟩,
+  ⟨Comercio.art805, [.hecho "cargadorRemitenteOConsignante"], .afirma, "encargaAlPorteadorLaConduccionDeMercaderias"⟩,
+  ⟨Comercio.art819, [.hecho "remitenteQueDeclaraMercaderiaDeMenorFleteQueElReal"], .afirma, "porteadorSoloRespondeDelValorDeLosEfectosDeclarados"⟩,
+  ⟨Comercio.art821, [.hecho "remitenteQueCargaCarroOCompartimientoCompleto"], .derecho, "sellarloPorSiMismoOPorLaEmpresa"⟩,
+  ⟨Comercio.art833, [.hecho "editorConVariasEdicionesPactadas", .negativo "avisoAlAutorConAnticipacion"], .prohibe, "hacerNuevaEdicionONuevoTiraje"⟩,
+  ⟨Comercio.art842, [.hecho "derechoDePublicarSeparadamenteObrasDelMismoAutor"], .niega, "facultarAlEditorParaPublicacionDeConjunto"⟩,
+  ⟨Comercio.art848, [.hecho "edicionPreparadaParaVentaDestruidaPorCasoFortuito"], .obliga, "editorSustituirLosEjemplaresOHacerOtraEdicion"⟩,
+  ⟨Comercio.art856, [.hecho "incumplimientoDelEmpresarioODirectorDelEstablecimiento"], .permite, "otraParteRescindirElContratoYDemandarDanosYPerjuicios"⟩,
+  ⟨Comercio.art858, [.hecho "autorConObraEntregadaYAceptada", .negativo "acuerdoDelEmpresario"], .prohibe, "hacerModificacionSubstancial"⟩,
+  ⟨Comercio.art871, [.hecho "contratoDeHospedajeSinPlazoConvenido"], .permite, "huespedDenunciarloAntesDeLasQuinceHorasDelDiaDeSalida"⟩,
+  ⟨Comercio.art873, [.hecho "huespedQueSeNiegaADesocuparLaHabitacionTerminadoElContrato"], .permite, "hoteleroSolicitarLaDesocupacionInmediata"⟩,
+  ⟨Comercio.art884, [.hecho "solicitanteQueContrataSeguroEnNombreAjenoSinPoder"], .afirma, "elSeguroObligaAlAseguradorYElAseguradoPuedeRatificar"⟩,
+  ⟨Comercio.art888, [.hecho "faltaDePolizaDeSeguro"], .afirma, "elContratoSeProbaraPorConfesionDelAseguradorOCualquierOtroMedio"⟩,
+  ⟨Comercio.art902, [.hecho "aseguradorConPrimasYPrestamosAdeudadosPorElAsegurado"], .permite, "compensarlosConLaPrestacionDebidaAlBeneficiario"⟩,
+  ⟨Comercio.art909, [.hecho "siniestroAntesDeLaNotificacionDelAsegurador", .negativo "malaFeNiCulpaGraveDelAsegurado"], .afirma, "sumaAseguradaSeReduceSegunLaProporcionDeLasPrimas"⟩,
+  ⟨Comercio.art915, [.hecho "omisionDelAvisoDelSiniestroConIntencionDeImpedirComprobarSusCircunstancias"], .afirma, "aseguradorDesligadoDeSusObligaciones"⟩,
+  ⟨Comercio.art927, [.hecho "titularDePolizaALaOrden"], .requiere, "habersePagadoPreviamenteLasPrimasAdeudadas"⟩,
+  ⟨Comercio.art941, [.hecho "aseguradoQueOmiteIntencionalmenteAvisarDeOtrosSeguros"], .afirma, "aseguradorQuedaLibreDeSusObligaciones"⟩,
+  ⟨Comercio.art943, [.hecho "siniestroParcial"], .afirma, "aseguradorQuedaObligadoSoloPorElExcesoDeLaSumaAseguradaSobreLaIndemnizacion"⟩,
+  ⟨Comercio.art949, [.hecho "seguroContraIncendioDeMercaderias"], .afirma, "valorIndemnizableEsElPrecioDeMercadoDelDiaDelSiniestro"⟩,
+  ⟨Comercio.art957, [.hecho "seguroSobreMediosDeTransporte", .negativo "estipulacionContraria"], .afirma, "comprendeLasPartesIntegrantesYLosAccesorios"⟩,
+  ⟨Comercio.art963, [.hecho "cambioDeMedioDeTransporteOErrorEnSuDesignacion"], .niega, "invalidarElContratoDeSeguro"⟩,
+  ⟨Comercio.art971, [.hecho "valorDelMedioDeTransporte"], .afirma, "elValorDeMercadoAlContratarseElSeguro"⟩
+]
+
+end Guatemala

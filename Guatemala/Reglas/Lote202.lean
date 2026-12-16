@@ -1,0 +1,62 @@
+import Guatemala.Textos.Civil
+
+namespace Guatemala
+
+/- Lote 202: Código Civil (Decreto Ley 106), artículos de personas, ausencia, matrimonio,
+   unión de hecho, parentesco, filiación, patria potestad, tutela y patrimonio familiar que no
+   tenían reglas. -/
+def reglasLote202 : List Regla := [
+  ⟨Civil.art11, [.hecho "actoDeUnaPersonaFallecida", .negativo "interdiccionPedidaAntesDeLaMuerte", .negativo "incapacidadProbadaEnElMismoActo"], .prohibe, "impugnarElActoPorIncapacidad"⟩,
+  ⟨Civil.art21, [.hecho "finDeLaFundacionNoRealizableOBienesInsuficientes", .hecho "probadoAnteJuezDePrimeraInstancia", .negativo "disposicionDelFundador"], .afirma, "patrimonioIncorporadoAOtraInstitucionConFinesAnalogos"⟩,
+  ⟨Civil.art34, [.hecho "personaConOcupacionesHabitualesEnVariosLugares"], .afirma, "domiciliadaEnCualquieraDeEllos"⟩,
+  ⟨Civil.art34, [.hecho "actoConRelacionEspecialConUnLugarDeterminado"], .afirma, "esaLocalidadEsElDomicilio"⟩,
+  ⟨Civil.art37, [.hecho "menorDeEdadOIncapacitado"], .afirma, "domicilioLegalEsElDeQuienEjerceLaPatriaPotestadOLaTutela"⟩,
+  ⟨Civil.art37, [.hecho "funcionarioOEmpleadoConComisionAccidental"], .prohibe, "adquirirDomicilioEnElLugarDeLaComision"⟩,
+  ⟨Civil.art45, [.hecho "ausenteConApoderadoSinFacultadesParaDefensaEnJuicio"], .afirma, "defensorJudicialPreferentementeElApoderado"⟩,
+  ⟨Civil.art45, [.hecho "ausenteSinApoderado"], .obliga, "juezNombrarPersonaDeNotoriaHonradezArraigoYCompetencia"⟩,
+  ⟨Civil.art58, [.hecho "administradorDesignadoEnPosesionDeLosBienesDelAusente"], .afirma, "cesaLaRepresentacionDelGuardador"⟩,
+  ⟨Civil.art58, [.hecho "cesaLaRepresentacionDelGuardador"], .obliga, "guardadorRendirCuentasAlAdministrador"⟩,
+  ⟨Civil.art67, [.hecho "fechaExactaDelFallecimientoDelAusenteEstablecida"], .afirma, "sucesionAbiertaEnEsaFechaParaDeclararHerederos"⟩,
+  ⟨Civil.art99, [.hecho "contrayentesPresentes"], .requiere, "consentimientoExpresoDeCadaConyugeYDeclaracionDeUnionPorElFuncionario"⟩,
+  ⟨Civil.art99, [.hecho "actaDeMatrimonio"], .requiere, "firmaDeLosConyugesYTestigosOImpresionDigital"⟩,
+  ⟨Civil.art107, [.hecho "militarEnCampanaOPlazaSitiada", .negativo "impedimentoNotorio"], .permite, "contraerMatrimonioAnteElJefeDelCuerpoODeLaPlaza"⟩,
+  ⟨Civil.art107, [.hecho "matrimonioMilitarEnCampana", .maximo "diasDespuesDeTerminadaLaCampana" 15], .obliga, "enviarElActaOriginalAlRegistroCivil"⟩,
+  ⟨Civil.art130, [.hecho "conyugesExtranjerosDeLaMismaNacionalidad", .negativo "capitulaciones"], .afirma, "regimenDeBienesPorLaLeyPersonalComun"⟩,
+  ⟨Civil.art130, [.hecho "conyugesExtranjerosDeDistintaNacionalidad", .negativo "capitulaciones"], .afirma, "regimenDeBienesPorLaLeyDelPrimerDomicilioConyugal"⟩,
+  ⟨Civil.art130, [.hecho "cambioDeNacionalidadDeLosEsposos"], .afirma, "noInfluyeEnElRegimenDeBienes"⟩,
+  ⟨Civil.art164, [.hecho "garantiaInsuficienteDeLasObligacionesDeLosConyuges"], .obliga, "juezOrdenarSuAmpliacion"⟩,
+  ⟨Civil.art181, [.hecho "variasMujeresSolterasDemandanUnionDeHechoConElMismoHombre", .hecho "unaProbaLosExtremosDelArticulo173"], .afirma, "declaracionUnicaAFavorDeQuienLoProbo"⟩,
+  ⟨Civil.art181, [.hecho "variasMujeresSolterasDemandanUnionDeHechoConElMismoHombre", .hecho "igualdadDeCircunstancias"], .afirma, "declaracionAFavorDeLaUnionMasAntigua"⟩,
+  ⟨Civil.art188, [.hecho "solicitanteDeMatrimonioConUnionDeHechoPrevia", .negativo "bienesComunesLiquidados"], .prohibe, "funcionarioAutorizarElMatrimonio"⟩,
+  ⟨Civil.art189, [.hecho "personasUnidasDeHechoQueDeseanCasarse", .hecho "certificacionDelRegistroCivilDeLaUnion"], .permite, "celebrarElMatrimonioSoloConLaCertificacion"⟩,
+  ⟨Civil.art189, [.hecho "matrimonioSubsecuenteDeLosPadres"], .afirma, "hijosHabidosAntesYDuranteLaUnionSonDeMatrimonio"⟩,
+  ⟨Civil.art196, [.hecho "lineaRectaAscendenteODescendente"], .afirma, "tantosGradosComoGeneracionesSinContarAlAscendienteComun"⟩,
+  ⟨Civil.art197, [.hecho "lineaColateral"], .afirma, "gradosPorGeneracionesHastaElAscendienteComunYBajandoAlOtroPariente"⟩,
+  ⟨Civil.art203, [.hecho "hijoConcebidoONacidoDuranteElMatrimonio", .negativo "embarazoYNacimientoOcultadosAlMarido"], .prohibe, "maridoImpugnarLaPaternidadAlegandoAdulterio"⟩,
+  ⟨Civil.art203, [.hecho "maridoEnInterdiccion"], .permite, "representanteLegalEjercerLaImpugnacion"⟩,
+  ⟨Civil.art219, [.hecho "mujerQueCuidaNinoComoHijoYProveeSuSubsistencia"], .derecho, "noSerSeparadaDelNinoPorElReconocimientoDeUnHombre"⟩,
+  ⟨Civil.art221, [.hecho "cartasEscritosODocumentosQueReconocenLaPaternidad"], .permite, "declaracionJudicialDeLaPaternidad"⟩,
+  ⟨Civil.art221, [.hecho "pretensorEnPosesionNotoriaDeEstadoDeHijo"], .permite, "declaracionJudicialDeLaPaternidad"⟩,
+  ⟨Civil.art221, [.hecho "presuntoPadreVivioMaridablementeConLaMadreEnLaConcepcion"], .permite, "declaracionJudicialDeLaPaternidad"⟩,
+  ⟨Civil.art225, [.hecho "accesoCarnalDelictuosoOMinoridadAlTiempoDeLaConcepcion"], .derecho, "madreIndemnizacionDelDanoMoral"⟩,
+  ⟨Civil.art226, [.hecho "madreConVidaNotoriamenteDesarregladaEnLaConcepcion"], .prohibe, "accionDeIndemnizacionYDeclaratoriaDePaternidadPorViolacionOVidaMaridable"⟩,
+  ⟨Civil.art226, [.hecho "imposibilidadManifiestaDeAccesoCarnalDelDemandado"], .prohibe, "accionDeIndemnizacionYDeclaratoriaDePaternidadPorViolacionOVidaMaridable"⟩,
+  ⟨Civil.art245, [.hecho "adopcion"], .afirma, "aplicaLaPatriaPotestadSuspensionPerdidaYRehabilitacionEnLoQueFuereAplicable"⟩,
+  ⟨Civil.art249, [.hecho "revocacionDeAdopcionOPerdidaDePatriaPotestadDelAdoptante"], .obliga, "juezTomarProvidenciasParaQueElMenorVuelvaConSusPadresOQuedeBajoTutela"⟩,
+  ⟨Civil.art257, [.hecho "padresMenoresDeEdad"], .afirma, "administraLosBienesDeLosHijosQuienTengaLaPatriaPotestadOTutelaSobreElPadre"⟩,
+  ⟨Civil.art262, [.hecho "conductaDeLosPadresPerjudicialAlHijo", .hecho "demandaDeSuspensionOPerdidaDePatriaPotestad"], .obliga, "juezAdoptarProvidenciasUrgentesEnInteresDelMenor"⟩,
+  ⟨Civil.art266, [.hecho "licenciaJudicialParaEnajenarOGravarInmuebles"], .obliga, "juezAsegurarQueElProductoSeEmpleeEnElObjetoAutorizado"⟩,
+  ⟨Civil.art271, [.hecho "donacionHerenciaOLegadoACondicionDeQueLosPadresNoAdministren"], .afirma, "seRespetaLaVoluntadDelDonanteOTestador"⟩,
+  ⟨Civil.art298, [.hecho "padresOAbuelos"], .permite, "nombrarTutorYProtutorParaTodosOVariosHijos"⟩,
+  ⟨Civil.art305, [.hecho "protutor"], .obliga, "intervenirEnInventarioAvaluoYGarantiaDelTutor"⟩,
+  ⟨Civil.art305, [.hecho "protutor"], .obliga, "defenderLosDerechosDelMenorCuandoSeOponganALosDelTutor"⟩,
+  ⟨Civil.art315, [.hecho "tutorOProtutorConIncapacidadSobrevenida"], .afirma, "separadoDelCargoPorDeclaracionJudicial"⟩,
+  ⟨Civil.art322, [.hecho "causaSobrevenidaQueHaceObligatoriaLaCaucion"], .obliga, "tutorProtutorOMinisterioPublicoHacerloSaberAlJuez"⟩,
+  ⟨Civil.art333, [.hecho "ventaExtrajudicialDeValoresTitulosAccionesBonosFrutosOGanadosDelPupilo"], .prohibe, "venderPorMenorValorDelCotizadoEnPlazaElDiaDeLaVenta"⟩,
+  ⟨Civil.art347, [.hecho "cuentasDeLaTutela"], .requiere, "documentosJustificativosSalvoGastosSinCostumbreDeRecibo"⟩,
+  ⟨Civil.art350, [.hecho "saldoDeCuentasDeLaTutela"], .afirma, "produceInteresLegal"⟩,
+  ⟨Civil.art359, [.hecho "inmuebleDePatrimonioFamiliarInscritoSoloAlCabezaDeFamilia"], .afirma, "constituidoParaElSostenimientoDelConyugeHijosMenoresIncapacesYAlimentistas"⟩,
+  ⟨Civil.art367, [.hecho "valorDelPatrimonioFamiliarSuperaElMaximo"], .permite, "disminuirElValorDelPatrimonioFamiliar"⟩
+]
+
+end Guatemala

@@ -1,0 +1,67 @@
+import Guatemala.Textos.Constitucion
+
+namespace Guatemala
+
+/- Lote 214: Constitución Política de la República, Título II, Capítulo I (Derechos
+   individuales), arts. 10 a 41. Solo se modelan mandatos, prohibiciones, derechos y plazos
+   expresos del texto; sin reformas posteriores a 1993. -/
+def reglasLote214 : List Regla := [
+  ⟨Constitucion.art10, [.hecho "personaAprehendidaPorLaAutoridad"], .prohibe, "conducirlaALugaresNoDestinadosLegalmenteADetencion"⟩,
+  ⟨Constitucion.art10, [.hecho "centroDeDetencionProvisional"], .requiere, "serDistintoDeLosCentrosDeCumplimientoDeCondena"⟩,
+  ⟨Constitucion.art11, [.hecho "faltaOInfraccionAReglamentos", .hecho "identidadEstablecidaPorDocumentoTestimonioOAutoridad"], .prohibe, "mantenerDetenidaALaPersona"⟩,
+  ⟨Constitucion.art11, [.hecho "faltaOInfraccionAReglamentos", .hecho "identidadEstablecidaPorDocumentoTestimonioOAutoridad", .maximo "horasHabilesParaComparecerAnteElJuez" 48], .obliga, "darParteAlJuezYPrevenirAlInfractorParaComparecer"⟩,
+  ⟨Constitucion.art11, [.hecho "personaQueNoPuedeIdentificarse", .maximo "horasParaPonerlaADisposicionJudicial" 1], .obliga, "ponerlaADisposicionDeLaAutoridadJudicialMasCercana"⟩,
+  ⟨Constitucion.art12, [.hecho "condenaOPrivacionDeDerechos", .negativo "citadoOidoYVencidoEnProcesoLegal"], .prohibe, "condenarOPrivarDeDerechos"⟩,
+  ⟨Constitucion.art12, [.hecho "juzgamientoPorTribunalEspecialOSecreto"], .prohibe, "juzgarALaPersona"⟩,
+  ⟨Constitucion.art13, [.hecho "autoDePrision", .negativo "informacionDeHaberseCometidoUnDelito"], .prohibe, "dictarAutoDePrision"⟩,
+  ⟨Constitucion.art13, [.hecho "autoDePrision", .negativo "motivosRacionalesSuficientesDeParticipacion"], .prohibe, "dictarAutoDePrision"⟩,
+  ⟨Constitucion.art13, [.hecho "personaNoIndagadaPorTribunalCompetente"], .prohibe, "autoridadPolicialPresentarlaAMediosDeComunicacion"⟩,
+  ⟨Constitucion.art14, [.hecho "personaSinSentenciaEjecutoriada"], .afirma, "presumeInocente"⟩,
+  ⟨Constitucion.art14, [.hecho "detenidoOfendidoMinisterioPublicoOAbogadoDesignado"], .derecho, "conocerPersonalmenteTodasLasActuacionesPenalesSinReserva"⟩,
+  ⟨Constitucion.art15, [.hecho "leyPosterior", .negativo "materiaPenalFavorableAlReo"], .prohibe, "efectoRetroactivo"⟩,
+  ⟨Constitucion.art15, [.hecho "leyPenalPosteriorFavorableAlReo"], .permite, "efectoRetroactivo"⟩,
+  ⟨Constitucion.art16, [.hecho "procesoPenal"], .prohibe, "obligarADeclararContraSiMismoElConyugeOParientesDentroDeLosGradosDeLey"⟩,
+  ⟨Constitucion.art17, [.hecho "accionUOmisionNoCalificadaComoDelitoOFaltaPorLeyAnterior"], .afirma, "noPunible"⟩,
+  ⟨Constitucion.art17, [.hecho "deudaCivil"], .prohibe, "prision"⟩,
+  ⟨Constitucion.art18, [.hecho "penaDeMuerteConFundamentoEnPresunciones"], .prohibe, "imponerLaPenaDeMuerte"⟩,
+  ⟨Constitucion.art18, [.hecho "reoMujer"], .prohibe, "imponerLaPenaDeMuerte"⟩,
+  ⟨Constitucion.art18, [.hecho "reoMayorDeSesentaAnos"], .prohibe, "imponerLaPenaDeMuerte"⟩,
+  ⟨Constitucion.art18, [.hecho "delitoPoliticoOComunConexoConPoliticos"], .prohibe, "imponerLaPenaDeMuerte"⟩,
+  ⟨Constitucion.art18, [.hecho "extradicionConcedidaBajoLaCondicionDeNoPenaDeMuerte"], .prohibe, "imponerLaPenaDeMuerte"⟩,
+  ⟨Constitucion.art18, [.hecho "sentenciaDePenaDeMuerte"], .afirma, "admisiblesTodosLosRecursosIncluidaLaCasacion"⟩,
+  ⟨Constitucion.art19, [.hecho "reclusoEnElSistemaPenitenciario"], .prohibe, "tratosCruelesTorturasOExperimentosCientificos"⟩,
+  ⟨Constitucion.art19, [.hecho "reclusoQueSolicitaComunicarse"], .derecho, "comunicarseConFamiliaresAbogadoAsistenteReligiosoOMedico"⟩,
+  ⟨Constitucion.art20, [.hecho "menorDeEdadQueTransgredeLaLey"], .afirma, "inimputable"⟩,
+  ⟨Constitucion.art20, [.hecho "menorDeEdadQueViolaLaLeyPenal"], .prohibe, "recluirloEnCentrosPenalesODeDetencionDeAdultos"⟩,
+  ⟨Constitucion.art22, [.hecho "antecedentesPenalesOPoliciales", .negativo "limitacionPorLeyOSentenciaFirme"], .prohibe, "restringirElEjercicioDeDerechos"⟩,
+  ⟨Constitucion.art23, [.hecho "ingresoAMoradaAjena", .negativo "permisoDeQuienLaHabita", .negativo "ordenEscritaDeJuezCompetente"], .prohibe, "penetrarEnLaVivienda"⟩,
+  ⟨Constitucion.art23, [.hecho "ordenEscritaDeJuezParaIngresarAVivienda", .intervalo "horaDelDia" 6 18], .permite, "ingresarALaVivienda"⟩,
+  ⟨Constitucion.art23, [.hecho "diligenciaEnMoradaAjena"], .requiere, "presenciaDelInteresadoODeSuMandatario"⟩,
+  ⟨Constitucion.art24, [.hecho "correspondenciaDocumentosOLibrosDeUnaPersona", .negativo "resolucionFirmeDeJuezCompetente"], .prohibe, "revisarOIncautar"⟩,
+  ⟨Constitucion.art24, [.hecho "revelarMontoDeImpuestosUtilidadesOPerdidasDeContabilidadesRevisadas"], .afirma, "punible"⟩,
+  ⟨Constitucion.art25, [.hecho "registroDePersonasOVehiculos", .negativo "causaJustificada"], .prohibe, "efectuarElRegistro"⟩,
+  ⟨Constitucion.art25, [.hecho "registroDePersonaPorFuerzasDeSeguridad"], .requiere, "agentesUniformadosYDelMismoSexoDelRequisado"⟩,
+  ⟨Constitucion.art26, [.hecho "guatemalteco"], .prohibe, "expatriarloOProhibirleLaEntradaAlTerritorio"⟩,
+  ⟨Constitucion.art26, [.hecho "guatemaltecoQueEntraOSaleDelPais"], .exime, "requisitoDeVisa"⟩,
+  ⟨Constitucion.art27, [.hecho "delitoPoliticoDeGuatemalteco"], .prohibe, "intentarSuExtradicion"⟩,
+  ⟨Constitucion.art27, [.hecho "refugiadoPolitico"], .prohibe, "expulsarloHaciaElPaisQueLoPersigue"⟩,
+  ⟨Constitucion.art28, [.hecho "peticionDeUnHabitanteAUnaAutoridad", .maximo "diasParaResolverYNotificarEnMateriaAdministrativa" 30], .obliga, "autoridadTramitarYResolverLaPeticion"⟩,
+  ⟨Constitucion.art28, [.hecho "impugnacionDeResolucionAdministrativaPorReparoOAjusteTributario"], .prohibe, "exigirPagoPrevioDelImpuestoOGarantia"⟩,
+  ⟨Constitucion.art29, [.hecho "extranjeroConDenegacionDeJusticia"], .permite, "acudirALaViaDiplomatica"⟩,
+  ⟨Constitucion.art30, [.hecho "interesadoEnActoAdministrativo", .negativo "asuntoMilitarODiplomaticoDeSeguridadNacionalOdatoSuministradoEnConfianza"], .derecho, "obtenerInformesCopiasYExhibicionDeExpedientes"⟩,
+  ⟨Constitucion.art32, [.hecho "citacionAnteAutoridad", .negativo "objetoExpresoDeLaDiligencia"], .exime, "obligacionDeComparecer"⟩,
+  ⟨Constitucion.art33, [.hecho "reunionPacificaYSinArmas", .hecho "notificacionPreviaALaAutoridadCompetente"], .derecho, "reunionYManifestacionPublica"⟩,
+  ⟨Constitucion.art34, [.hecho "personaIndividual", .negativo "colegiacionProfesional"], .exime, "obligacionDeAsociarse"⟩,
+  ⟨Constitucion.art35, [.hecho "emisionDelPensamientoPorCualquierMedio"], .prohibe, "censuraOLicenciaPrevia"⟩,
+  ⟨Constitucion.art35, [.hecho "publicacionConDenunciasCriticasOImputacionesContraFuncionariosPorActosDelCargo"], .afirma, "noConstituyeDelitoNiFalta"⟩,
+  ⟨Constitucion.art35, [.hecho "personaOfendidaPorUnaPublicacion"], .derecho, "publicacionDeSusDefensasAclaracionesYRectificaciones"⟩,
+  ⟨Constitucion.art36, [.hecho "practicaDeReligionOCreencia", .negativo "contrarioAlOrdenPublicoOALaDignidadDeLaJerarquiaYFieles"], .derecho, "ejercerlaEnPublicoYEnPrivado"⟩,
+  ⟨Constitucion.art38, [.hecho "armaDeUsoPersonalNoProhibidaEnElLugarDeHabitacion"], .derecho, "tenencia"⟩,
+  ⟨Constitucion.art40, [.hecho "expropiacionPorUtilidadColectivaBeneficioSocialOInteresPublico", .hecho "procedimientoLegal"], .permite, "expropiarLaPropiedadPrivada"⟩,
+  ⟨Constitucion.art40, [.hecho "expropiacionEnTiempoNormal"], .requiere, "indemnizacionPreviaEnMonedaEfectivaDeCursoLegal"⟩,
+  ⟨Constitucion.art40, [.hecho "expropiacionEnGuerraCalamidadPublicaOGravePerturbacionDeLaPaz"], .permite, "expropiarSinPreviaIndemnizacion"⟩,
+  ⟨Constitucion.art41, [.hecho "actividadODelitoPolitico"], .prohibe, "limitarElDerechoDePropiedad"⟩,
+  ⟨Constitucion.art41, [.hecho "confiscacionDeBienesOMultaConfiscatoria"], .prohibe, "imponerla"⟩
+]
+
+end Guatemala

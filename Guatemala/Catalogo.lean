@@ -63,6 +63,7 @@ import Guatemala.Textos.Vivienda
 import Guatemala.Textos.FondoTierras
 import Guatemala.Textos.Catastro
 import Guatemala.Textos.ServicioMunicipal
+import Guatemala.Textos.ServicioCivico
 import Guatemala.Textos.SeguridadAlimentaria
 import Guatemala.Textos.GarantiasMobiliarias
 import Guatemala.Textos.Divisas
@@ -269,6 +270,8 @@ def catalogo : List Entrada := [
   ⟨.atencionCancer, "ley-para-la-atencion-integral-del-cancer", "Ley para la Atención Integral del Cáncer (Decreto 7-2024)",
     ["Fuente: copia secundaria `lexifina/guatemala-law` (decretos/2024/7-2024-ley-para-la-atencion-integral-del-cancer), un archivo por artículo concatenados; Texto: copia secundaria, la edición del Diario de Centro América que publica el Congreso (<https://www.congreso.gob.gt/assets/uploads/info_legislativo/decretos/bef42-07-2024.pdf>), leída de la copia d Sin reformas posteriores garantizadas; verificar vigencia."], 44, AtencionCancer.documentos⟩,
   ⟨.reservasTerritoriales, "ley-reguladora-de-las-areas-de-reserva-territoriales", "Ley Reguladora de las Áreas de Reserva Territoriales del Estado (Decreto 126-97)",
-    ["Fuente: copia secundaria `lexifina/guatemala-law` (decretos/1997/126-97-ley-reguladora-de-las-areas-de-reserva-territoriales), un archivo por artículo concatenados; Texto: copia secundaria de FAOLEX, <https://faolex.fao.org/en/documents/LEX-FAOC061842/decreto-n-126-97-ley-reguladora-de-las-areas-de-reserva-terr-gtm-1997>. Sin reformas posteriores garantizadas; verificar vigencia."], 36, ReservasTerritoriales.documentos⟩]
+    ["Fuente: copia secundaria `lexifina/guatemala-law` (decretos/1997/126-97-ley-reguladora-de-las-areas-de-reserva-territoriales), un archivo por artículo concatenados; Texto: copia secundaria de FAOLEX, <https://faolex.fao.org/en/documents/LEX-FAOC061842/decreto-n-126-97-ley-reguladora-de-las-areas-de-reserva-terr-gtm-1997>. Sin reformas posteriores garantizadas; verificar vigencia."], 36, ReservasTerritoriales.documentos⟩,
+  ⟨.servicioCivico, "ley-del-servicio-civico", "Ley del Servicio Cívico (Decreto 20-2003)",
+    [], 53, ServicioCivico.documentos⟩]
 
 end Guatemala

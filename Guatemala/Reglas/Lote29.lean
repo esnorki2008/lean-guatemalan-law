@@ -1,0 +1,63 @@
+import Guatemala.Textos.ProcesalPenal
+
+namespace Guatemala
+
+/- Lote 29: Código Procesal Penal (Decreto 51-92): plazos, coerción personal, procedimiento preparatorio e intermedio.
+   Plazos en la unidad de la clave. -/
+def reglasLote29 : List Regla := [
+  ⟨ProcesalPenal.art151, [.hecho "plazoProcesal"], .afirma, "improrrogableYCaducaLaFacultadAlVencer"⟩,
+  ⟨ProcesalPenal.art151, [.hecho "plazoDeFuncionariosPublicos", .hecho "inobservancia"], .afirma, "malaConductaYSancionDisciplinaria"⟩,
+  ⟨ProcesalPenal.art160, [.hecho "resolucionDeTribunal", .negativo "plazoMenorDispuesto"], .requiere, "notificarAMasTardarAlDiaSiguiente"⟩,
+  ⟨ProcesalPenal.art176, [.hecho "audienciaSinPlazoFijado"], .afirma, "otorgadaPorTresDias"⟩,
+  ⟨ProcesalPenal.art178, [.hecho "autoOSentenciaPosteriorAlDebateOral"], .requiere, "deliberarseVotarseYDictarseInmediatamente"⟩,
+  ⟨ProcesalPenal.art178, [.hecho "inobservanciaDelPlazoParaResolver"], .afirma, "noInvalidaLaResolucionPeroHaceResponsablesALosJueces"⟩,
+  ⟨ProcesalPenal.art180, [.hecho "rectificacionDeErrorMaterial", .maximo "diasDesdeLaResolucion" 3], .permite, "rectificarDeOficio"⟩,
+  ⟨ProcesalPenal.art180, [.hecho "rectificacionDeErrorMaterial", .minimo "diasDesdeLaResolucion" 4], .niega, "rectificarDeOficio"⟩,
+  ⟨ProcesalPenal.art257, [.hecho "flagranteDelito"], .obliga, "policiaAprehender"⟩,
+  ⟨ProcesalPenal.art257, [.hecho "flagranteDelito"], .permite, "cualquierPersonaAprehender"⟩,
+  ⟨ProcesalPenal.art259, [.hecho "informacionSobreHechoPunible", .hecho "motivosRacionalesSuficientes", .hecho "sindicadoOido"], .permite, "prisionPreventiva"⟩,
+  ⟨ProcesalPenal.art259, [.hecho "informacionSobreHechoPunible", .hecho "motivosRacionalesSuficientes", .negativo "sindicadoOido"], .niega, "prisionPreventiva"⟩,
+  ⟨ProcesalPenal.art261, [.hecho "delitoMenosGrave", .negativo "presuncionRazonableDeFuga", .negativo "obstaculizacionDeLaVerdad"], .niega, "prisionPreventiva"⟩,
+  ⟨ProcesalPenal.art261, [.hecho "delitoSinPenaPrivativaDeLibertad"], .prohibe, "prisionPreventiva"⟩,
+  ⟨ProcesalPenal.art266, [.hecho "imputadoOcultoOEnRebeldia"], .permite, "ordenarSuDetencionSinDeclaracionPrevia"⟩,
+  ⟨ProcesalPenal.art267, [.hecho "imputadoAprehendido"], .obliga, "informarloDelHechoYDeLaAutoridadQueOrdenaLaDetencion"⟩,
+  ⟨ProcesalPenal.art268, [.hecho "duracionDeLaPrivacionDeLibertad", .hecho "igualaOSuperaLaCondenaEsperada"], .afirma, "finalizaLaPrivacionDeLibertad"⟩,
+  ⟨ProcesalPenal.art270, [.hecho "rebeldiaOSustraccionALaPena", .minimo "diasDePlazoParaComparecer" 5], .afirma, "plazoConformeParaEjecutarCaucion"⟩,
+  ⟨ProcesalPenal.art276, [.hecho "autoDeMedidaDeCoercion"], .afirma, "revocableOReformableAunDeOficio"⟩,
+  ⟨ProcesalPenal.art277, [.hecho "imputadoOSuDefensor", .hecho "variaronLasCircunstanciasPrimitivas"], .derecho, "examenDeLaMedidaDeCoercionEnCualquierMomento"⟩,
+  ⟨ProcesalPenal.art277, [.hecho "imputadoOSuDefensor", .negativo "variaronLasCircunstanciasPrimitivas"], .niega, "examenDeLaMedidaDeCoercion"⟩,
+  ⟨ProcesalPenal.art281, [.hecho "actoCumplidoConInobservanciaDeFormasYCondiciones"], .prohibe, "valorarloParaFundarUnaDecisionJudicial"⟩,
+  ⟨ProcesalPenal.art285, [.hecho "ejercicioDeLaAccionPenal", .negativo "casoPrevistoPorLaLey"], .prohibe, "suspenderloInterrumpirloOHacerloCesar"⟩,
+  ⟨ProcesalPenal.art294, [.hecho "partesOponenALaPersecucion", .hecho "incompetencia"], .permite, "excepcion"⟩,
+  ⟨ProcesalPenal.art294, [.hecho "partesOponenALaPersecucion", .hecho "faltaDeAccion"], .permite, "excepcion"⟩,
+  ⟨ProcesalPenal.art296, [.hecho "cuestionDeIncompetencia"], .afirma, "seResuelveAntesQueCualquierOtra"⟩,
+  ⟨ProcesalPenal.art297, [.hecho "conocimientoDeLaComisionDeUnDelitoDeAccionPublica"], .permite, "denunciaPorEscritoOOralmente"⟩,
+  ⟨ProcesalPenal.art298, [.hecho "funcionarioOEmpleadoPublicoQueConoceDelito"], .obliga, "denunciarlo"⟩,
+  ⟨ProcesalPenal.art302, [.hecho "querella"], .requiere, "escritoAnteElJuezQueControlaLaInvestigacion"⟩,
+  ⟨ProcesalPenal.art307, [.hecho "actuacionesYCosasSecuestradas", .maximo "diasParaRemitirAlMinisterioPublico" 3], .afirma, "remisionEnPlazo"⟩,
+  ⟨ProcesalPenal.art307, [.hecho "actuacionesYCosasSecuestradas", .minimo "diasParaRemitirAlMinisterioPublico" 4], .niega, "remisionEnPlazo"⟩,
+  ⟨ProcesalPenal.art314, [.hecho "actosDeLaInvestigacion"], .afirma, "reservadosParaLosExtranos"⟩,
+  ⟨ProcesalPenal.art323, [.hecho "autoDeProcesamiento", .minimo "mesesDesdeElAuto" 6], .permite, "pedirFijacionDePlazoParaConcluirLaInvestigacion"⟩,
+  ⟨ProcesalPenal.art323, [.hecho "autoDeProcesamiento", .maximo "mesesDesdeElAuto" 5], .niega, "pedirFijacionDePlazoParaConcluirLaInvestigacion"⟩,
+  ⟨ProcesalPenal.art324, [.hecho "investigacionConFundamentoSerio"], .obliga, "ministerioPublicoRequerirAperturaDeJuicioPorEscrito"⟩,
+  ⟨ProcesalPenal.art324Bis, [.hecho "autoDePrisionPreventiva", .minimo "mesesDesdeElAuto" 3, .negativo "solicitudDeConclusionDelPreparatorio"],
+    .obliga, "juezConcederAlMinisterioPublicoMaximoTresDias"⟩,
+  ⟨ProcesalPenal.art326, [.hecho "juezRechazaSobreseimientoOClausura"], .obliga, "ordenarQueSePlanteeLaAcusacion"⟩,
+  ⟨ProcesalPenal.art327, [.hecho "imputadoNoIndividualizadoOEnRebeldia"], .permite, "archivoDeLasActuaciones"⟩,
+  ⟨ProcesalPenal.art334, [.hecho "acusacion", .negativo "oportunidadDeDeclararAlImputado"], .prohibe, "acusar"⟩,
+  ⟨ProcesalPenal.art335, [.hecho "requerimientoDelMinisterioPublico", .maximo "diasComunesDeConsulta" 6], .afirma, "plazoDeConsultaConforme"⟩,
+  ⟨ProcesalPenal.art336, [.hecho "acusadoYDefensor", .maximo "diasDesdeLaNotificacion" 6], .derecho, "senalarVicios"⟩,
+  ⟨ProcesalPenal.art336, [.hecho "acusadoYDefensor", .maximo "diasDesdeLaNotificacion" 6], .derecho, "plantearExcepciones"⟩,
+  ⟨ProcesalPenal.art337, [.hecho "querellante", .maximo "diasDesdeLaNotificacion" 6], .derecho, "adherirALaAcusacion"⟩,
+  ⟨ProcesalPenal.art338, [.hecho "parteCivil", .maximo "diasDesdeLaNotificacion" 6], .derecho, "renovarSolicitudesDeConstitucion"⟩,
+  ⟨ProcesalPenal.art339, [.hecho "acusadoOPartes", .maximo "diasDesdeLaNotificacion" 6], .derecho, "oponerseALaConstitucionDelQuerellante"⟩,
+  ⟨ProcesalPenal.art340, [.hecho "vencidoElPlazoDeSeisDias"], .obliga, "tribunalPracticarMediosDeInvestigacionOfrecidos"⟩,
+  ⟨ProcesalPenal.art342, [.hecho "juezAdmiteAcusacion"], .afirma, "autoDeAperturaDelJuicio"⟩,
+  ⟨ProcesalPenal.art343, [.hecho "ministerioPublicoSolicitoSobreseimiento", .hecho "querellanteObjeto", .hecho "querellanteInteresadoEnProseguir"],
+    .permite, "encargarLaAcusacionAlQuerellante"⟩,
+  ⟨ProcesalPenal.art344, [.hecho "autoDeAperturaDelJuicio", .maximo "diasParaComparecerAJuicio" 10], .afirma, "citacionAJuicioConforme"⟩,
+  ⟨ProcesalPenal.art346, [.hecho "tribunalDeSentenciaRecibeLosAutos", .maximo "diasDeAudienciaParaRecusaciones" 6], .afirma, "audienciaConforme"⟩,
+  ⟨ProcesalPenal.art346, [.hecho "excepcionSinNuevosHechos"], .afirma, "rechazadaDePlano"⟩
+]
+
+end Guatemala

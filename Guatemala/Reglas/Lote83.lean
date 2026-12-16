@@ -1,0 +1,67 @@
+import Guatemala.Textos.Probidad
+import Guatemala.Textos.Antejuicio
+
+namespace Guatemala
+
+/- Lote 83: Ley de Probidad y Responsabilidades de Funcionarios y Empleados Públicos (Decreto 89-2002) y
+   Ley en Materia de Antejuicio (Decreto 85-2002). Plazos en días; montos en quetzales. -/
+def reglasLote83 : List Regla := [
+  ⟨Probidad.art2, [.hecho "leyDeProbidad"], .afirma, "deOrdenPublicoYDeObservanciaGeneral"⟩,
+  ⟨Probidad.art7, [.hecho "funcionarioPublico"], .obliga, "desempenarFuncionesConEstrictoApegoALaConstitucionYLasLeyes"⟩,
+  ⟨Probidad.art7, [.hecho "infraccionOmisionODecisionEnElEjercicioDelCargo"], .afirma, "responsabilidadAdministrativaCivilYPenal"⟩,
+  ⟨Probidad.art9, [.hecho "accionUOmisionConIntencionONegligenciaEnDanoDelPatrimonioPublico"], .afirma, "responsabilidadCivilIndependienteDeLaPenal"⟩,
+  ⟨Probidad.art10, [.hecho "decisionAccionUOmisionDeFuncionarioQueConstituyeDelitoOFalta"], .afirma, "responsabilidadPenal"⟩,
+  ⟨Probidad.art11, [.hecho "sujetoObligadoPorLeyAEjecutarONoEjecutarUnActo"], .afirma, "responsabilidadPrincipal"⟩,
+  ⟨Probidad.art11, [.hecho "terceroObligadoPorIncumplimientoDelResponsablePrincipal"], .afirma, "responsabilidadSubsidiaria"⟩,
+  ⟨Probidad.art12, [.hecho "personaQueCumpleOrdenContrariaALaLeyDeFuncionarioSuperior"], .afirma, "noQuedaRelevadaDeResponsabilidad"⟩,
+  ⟨Probidad.art12, [.hecho "funcionarioQueEmiteOrdenDePagoOEmpleoIlegal"], .afirma, "responsableAdministrativamenteSinPerjuicioDeLaCivilYPenal"⟩,
+  ⟨Probidad.art13, [.hecho "miembroDeJuntaDirectivaOCuerpoColegiadoQueVotaOperacionesOPagosIlegales"], .afirma, "responsabilidadAdministrativaSolidaria"⟩,
+  ⟨Probidad.art15, [.hecho "personaConDosCargosOEmpleosPublicosRemunerados", .negativo "centroDocenteOInstitucionAsistencialConHorariosCompatibles"], .prohibe, "desempenarMasDeUnCargoOEmpleoPublicoRemunerado"⟩,
+  ⟨Probidad.art16, [.hecho "personaQueHabiendoAdministradoBienesDelEstadoNoTieneConstanciaDeSolvencia"], .prohibe, "optarACargoOEmpleoPublico"⟩,
+  ⟨Probidad.art20, [.hecho "declaracionJuradaPatrimonial"], .afirma, "sePresentaAnteLaContraloriaGeneralDeCuentasAlTomarPosesionYAlCesar"⟩,
+  ⟨Probidad.art21, [.hecho "declaracionJuradaPatrimonial"], .afirma, "datosConfidencialesVerificablesSoloEnProcesoJudicial"⟩,
+  ⟨Probidad.art22, [.hecho "obligadoADeclaracionPatrimonial", .maximo "diasDesdeLaTomaDePosesion" 30], .obliga, "presentarDeclaracionJuradaPatrimonial"⟩,
+  ⟨Probidad.art22, [.hecho "obligadoADeclaracionPatrimonial", .maximo "diasDesdeElCeseEnElCargo" 30], .obliga, "presentarDeclaracionJuradaPatrimonialAlCesar"⟩,
+  ⟨Probidad.art22, [.hecho "casoExcepcionalDebidamenteJustificado"], .permite, "contraloriaAmpliarElPlazoPorUnPeriodoIgual"⟩,
+  ⟨Probidad.art23, [.hecho "declaracionJuradaPatrimonial"], .requiere, "formulariosDeLaContraloriaConIdentificacionIngresosBienesYDeudas"⟩,
+  ⟨Probidad.art24, [.hecho "funcionarioQueCesaEnElCargo"], .obliga, "contraloriaComprobarLaDeclaracion"⟩,
+  ⟨Probidad.art24, [.hecho "inexactitudEnLaDeclaracion", .maximo "diasDeAudienciaAlDeclarante" 15], .obliga, "contraloriaCorrerAudienciaAlDeclarante"⟩,
+  ⟨Probidad.art25, [.hecho "oficinasPublicasBancosYPersonasMencionadasComoDeudoresOAcreedores"], .obliga, "suministrarLaInformacionRequeridaPorLaContraloria"⟩,
+  ⟨Probidad.art26, [.hecho "adquisicionDeBienesInmueblesEnElAnio"], .obliga, "ampliarLaDeclaracionEnEneroDelAnioSiguiente"⟩,
+  ⟨Probidad.art26, [.hecho "adquisicionDeBienesOAcreenciasODeudas", .minimo "montoEnQuetzales" 50001], .obliga, "ampliarLaDeclaracionEnEneroDelAnioSiguiente"⟩,
+  ⟨Probidad.art27, [.hecho "obligadoQueNoPresentaLaDeclaracionEnElPlazoLegal"], .afirma, "responsabilidadAdministrativaSancionadaConLaLeyDeLaContraloria"⟩,
+  ⟨Probidad.art28, [.hecho "cargoOEmpleoPublicoTemporalHastaUnMes"], .exime, "presentarDeclaracionJuradaPatrimonial"⟩,
+  ⟨Probidad.art28, [.hecho "funcionarioTrasladadoAOtroPuesto", .negativo "obligadoPorRazonDelPuestoAnterior"], .exime, "presentarDeclaracionJuradaPatrimonial"⟩,
+  ⟨Probidad.art29, [.hecho "declaracionPorCeseEnElCargo"], .obliga, "contraloriaEfectuarEstudioComparativoDelActivoYPasivo"⟩,
+  ⟨Probidad.art30, [.hecho "cesaEnElCargo", .negativo "transcurridoElPlazoDePrescripcion"], .prohibe, "extenderElFiniquito"⟩,
+  ⟨Probidad.art30, [.hecho "solicitudDeFiniquito", .maximo "diasParaExtenderElFiniquito" 15], .obliga, "extenderElFiniquitoSinCosto"⟩,
+  ⟨Antejuicio.art2, [.hecho "leyDeAntejuicio"], .afirma, "deOrdenPublico"⟩,
+  ⟨Antejuicio.art3, [.hecho "dignatarioOFuncionarioConAntejuicio", .negativo "declaratoriaDeHaLugarAFormacionDeCausa"], .prohibe, "detenerloOSometerloAProcedimientoPenal"⟩,
+  ⟨Antejuicio.art3, [.hecho "derechoDeAntejuicio"], .afirma, "inherenteAlCargoInalienableImprescriptibleEIrrenunciable"⟩,
+  ⟨Antejuicio.art3, [.hecho "dignatarioOFuncionarioQueCesaEnElCargo"], .afirma, "terminaElDerechoDeAntejuicio"⟩,
+  ⟨Antejuicio.art4, [.hecho "denunciaOQuerellaAnteJuezDePazOJuezDePrimeraInstanciaPenal"], .afirma, "seOriginaElAntejuicio"⟩,
+  ⟨Antejuicio.art5, [.hecho "funcionarioConAntejuicioDetenidoEnDelitoFlagrante"], .obliga, "autoridadPonerloInmediatamenteADisposicionDeLaAutoridadCompetente"⟩,
+  ⟨Antejuicio.art6, [.hecho "presidenteVicepresidenteMagistradoDeLaCorteSupremaODiputadoDetenidoEnFlagrancia"], .obliga, "policiaPonerloADisposicionDeLaJuntaDirectivaOComisionPermanenteDelCongreso"⟩,
+  ⟨Antejuicio.art6, [.hecho "ministroDeEstadoOMagistradoDelTribunalSupremoElectoralDetenidoEnFlagrancia"], .obliga, "policiaPonerloADisposicionDeLaCorteSupremaDeJusticia"⟩,
+  ⟨Antejuicio.art7, [.hecho "dignatarioOFuncionarioPublico", .hecho "autoDePrisionPreventivaDictadoPorJuezCompetente"], .afirma, "cesaEnElEjercicioDelCargo"⟩,
+  ⟨Antejuicio.art8, [.hecho "funcionarioCesadoEnElCargo"], .afirma, "seSuspendeElPagoDelSalario"⟩,
+  ⟨Antejuicio.art8, [.hecho "sentenciaAbsolutoriaFirme"], .obliga, "estadoPagarSalariosYPrestacionesDejadosDePercibir"⟩,
+  ⟨Antejuicio.art9, [.hecho "iniciacionDeUnAntejuicio", .negativo "causalLegalDeImpedimentoExcusaORecusacion"], .niega, "recusarOExcusarAMagistradosYJueces"⟩,
+  ⟨Antejuicio.art10, [.hecho "comisionPesquisidoraOJuezPesquisidor"], .permite, "escucharAlFuncionarioYPracticarDiligenciasPertinentes"⟩,
+  ⟨Antejuicio.art11, [.hecho "comisionPesquisidoraOJuezPesquisidor"], .prohibe, "tipificarUnHechoComoDelito"⟩,
+  ⟨Antejuicio.art12, [.hecho "antejuicio"], .afirma, "competenciaDelCongresoLaCorteSupremaYLasSalasDeApelaciones"⟩,
+  ⟨Antejuicio.art13, [.hecho "presidenteVicepresidenteOMagistradoDeAltoTribunal"], .afirma, "antejuicioCorrespondeAlCongreso"⟩,
+  ⟨Antejuicio.art14, [.hecho "diputadoAlCongresoOAlParlamentoCentroamericano"], .afirma, "antejuicioCorrespondeALaCorteSupremaDeJusticia"⟩,
+  ⟨Antejuicio.art15, [.hecho "alcaldeMunicipalOAgenteFiscalDelMinisterioPublico"], .afirma, "antejuicioCorrespondeALasSalasDeLaCorteDeApelaciones"⟩,
+  ⟨Antejuicio.art16, [.hecho "juezConDenunciaContraFuncionarioConAntejuicio", .maximo "diasHabilesParaElevarElExpediente" 3], .obliga, "inhibirseYElevarElExpedienteALaCorteSupremaDeJusticia"⟩,
+  ⟨Antejuicio.art16, [.hecho "corteSupremaConExpedienteRecibido", .maximo "diasHabilesParaTrasladarloAlOrganoCompetente" 3], .obliga, "trasladarloAlOrganoQueDebaConocerlo"⟩,
+  ⟨Antejuicio.art16, [.hecho "notaDeRemisionDelExpediente"], .prohibe, "emitirJuiciosDeValorOTipificarElDelito"⟩,
+  ⟨Antejuicio.art17, [.hecho "antejuicioEnElCongreso", .maximo "diasParaLaProximaSesionOrdinaria" 8], .obliga, "plenoIniciarElTramiteEnProximaSesion"⟩,
+  ⟨Antejuicio.art17, [.hecho "plenoDelCongresoConAntejuicio"], .obliga, "integrarComisionPesquisidoraDeCincoMiembrosPorSorteo"⟩,
+  ⟨Antejuicio.art18, [.hecho "antejuicioConCongresoEnReceso"], .afirma, "comisionPermanenteIntegraPesquisidoraConTresMiembrosPorSorteo"⟩,
+  ⟨Antejuicio.art18, [.hecho "antejuicioContraPresidenteDeLaRepublicaODelOrganismoJudicial", .hecho "congresoEnReceso"], .obliga, "comisionPermanenteConvocarInmediatamenteAExtraordinarias"⟩,
+  ⟨Antejuicio.art19, [.hecho "antejuicioAnteLaCorteSupremaDeJusticia"], .obliga, "nombrarJuezPesquisidor"⟩,
+  ⟨Antejuicio.art20, [.hecho "antejuicioAnteSalaDeApelaciones"], .afirma, "nombraJuezPesquisidorEntreSusMagistradosOJuezDePrimeraInstanciaPenal"⟩
+]
+
+end Guatemala

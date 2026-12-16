@@ -1,0 +1,60 @@
+import Guatemala.Textos.RegimenPenitenciario
+
+namespace Guatemala
+
+/- Lote 16: Ley del Régimen Penitenciario (Decreto 33-2006, texto original de 2006).
+   Porcentajes en puntos; plazos en la unidad de la clave. No incorpora el Decreto 3-2025. -/
+def reglasLote16 : List Regla := [
+  ⟨RegimenPenitenciario.art8, [.hecho "penaEnEjecucion"], .requiere, "controlDelJuezDeEjecucion"⟩,
+  ⟨RegimenPenitenciario.art9, [.hecho "personaReclusa"], .derecho, "comunicarseEnSuPropioIdioma"⟩,
+  ⟨RegimenPenitenciario.art10, [.hecho "personaReclusa"], .prohibe, "infligirTorturasFisicasPsiquicasOMorales"⟩,
+  ⟨RegimenPenitenciario.art14, [.hecho "personaReclusa"], .derecho, "atencionMedicaRegularOportunaYGratuita"⟩,
+  ⟨RegimenPenitenciario.art15, [.hecho "personaReclusa", .hecho "enfermedadEstigmatizante"], .derecho, "reservaDelExpedienteMedico"⟩,
+  ⟨RegimenPenitenciario.art16, [.hecho "personaReclusa"], .derecho, "regimenAlimenticioSuficienteEHigienico"⟩,
+  ⟨RegimenPenitenciario.art17, [.hecho "personaReclusa"], .derecho, "trabajoUtilYRemunerativo"⟩,
+  ⟨RegimenPenitenciario.art20, [.hecho "personaReclusa"], .derecho, "comunicarseConFamiliaresYOtrasPersonas"⟩,
+  ⟨RegimenPenitenciario.art20, [.hecho "personaReclusaExtranjera"], .derecho, "comunicarseConRepresentantesDiplomaticosOConsulares"⟩,
+  ⟨RegimenPenitenciario.art21, [.hecho "personaReclusa"], .derecho, "visitaIntimaYVisitaGeneral"⟩,
+  ⟨RegimenPenitenciario.art22, [.hecho "personaReclusa"], .derecho, "comunicarseConAbogadoDefensor"⟩,
+  ⟨RegimenPenitenciario.art25, [.hecho "personaReclusa"], .derecho, "educacionYCapacitacionDeTodosLosNiveles"⟩,
+  ⟨RegimenPenitenciario.art27, [.hecho "personaEnCumplimientoDeCondena", .hecho "requisitosDeLaModalidadDelRegimen"],
+    .derecho, "permisoDeSalidaDelCentro"⟩,
+  ⟨RegimenPenitenciario.art29, [.hecho "personaEnDetencionPreventiva"], .afirma, "seLeConsideraInocente"⟩,
+  ⟨RegimenPenitenciario.art33, [.hecho "personaReclusa", .hecho "armaBebidaAlcoholicaDrogaOMedicamentoProhibido"],
+    .prohibe, "mantenerloEnElEstablecimiento"⟩,
+  ⟨RegimenPenitenciario.art36, [.hecho "aspiranteADirectorDelSistemaPenitenciario", .hecho "guatemalteco",
+      .minimo "aniosDeEdad" 31, .hecho "licenciaturaYColegiadoActivo"],
+    .afirma, "cumpleRequisitosParaDirector"⟩,
+  ⟨RegimenPenitenciario.art48, [.hecho "centroDeInternamientoDeMenores"], .afirma, "seRigePorLegislacionEspecial"⟩,
+  ⟨RegimenPenitenciario.art52, [.hecho "centroDeDetencionParaMujeres"], .requiere, "sectorParaReclusasEmbarazadas"⟩,
+  ⟨RegimenPenitenciario.art59, [.hecho "personaConCondenaFirme"], .requiere, "faseDeDiagnosticoPorEquipoMultidisciplinario"⟩,
+  ⟨RegimenPenitenciario.art64, [.hecho "faseDeTratamiento", .hecho "dictamenFavorableDeRehabilitacionSocial",
+      .minimo "porcentajeDeLaCondenaCumplido" 50],
+    .afirma, "faseDeTratamientoConcluida"⟩,
+  ⟨RegimenPenitenciario.art64, [.hecho "faseDeTratamiento", .negativo "dictamenFavorableDeRehabilitacionSocial"],
+    .afirma, "elTratamientoContinua"⟩,
+  ⟨RegimenPenitenciario.art68, [.hecho "personaEnFaseDePrelibertad"], .permite, "salidasDeFinDeSemanaODiurnas"⟩,
+  ⟨RegimenPenitenciario.art69, [.hecho "faseDeLibertadControlada", .hecho "dictamenFavorableDeRehabilitacion",
+      .hecho "aprobacionDeLaDireccionGeneral", .hecho "trabajoOEstudioFueraDelCentro", .minimo "porcentajeDeLaPenaCumplido" 50],
+    .afirma, "libertadControladaProcedente"⟩,
+  ⟨RegimenPenitenciario.art69, [.hecho "enfermedadEnEtapaTerminalDiagnosticada"], .permite, "libertadControlada"⟩,
+  ⟨RegimenPenitenciario.art70, [.hecho "penaPrivativaDeLibertadEnSentenciaFirme"], .permite, "redimirPorEducacionYTrabajoUtil"⟩,
+  ⟨RegimenPenitenciario.art71, [.hecho "redencionDePenas"], .afirma, "unDiaPorCadaDosDiasDeEducacionOTrabajo"⟩,
+  ⟨RegimenPenitenciario.art72, [.hecho "certificadoDeAlfabetizacionOCicloPrimario"], .afirma, "rebajaSuplementariaDeNoventaDiasPorUnaVez"⟩,
+  ⟨RegimenPenitenciario.art74, [.hecho "personaReclusa", .hecho "delincuenteDeAltaPeligrosidadSocial"], .niega, "redencionDePenas"⟩,
+  ⟨RegimenPenitenciario.art74, [.hecho "personaReclusa", .negativo "buenaConducta"], .niega, "redencionDePenas"⟩,
+  ⟨RegimenPenitenciario.art74, [.hecho "personaReclusa", .hecho "intentoDeFugaOEvasion"], .niega, "redencionDePenas"⟩,
+  ⟨RegimenPenitenciario.art82, [.hecho "faltaLeve", .hecho "primeraOcasion"], .afirma, "amonestacionEscrita"⟩,
+  ⟨RegimenPenitenciario.art82, [.hecho "faltaLeve", .hecho "segundaOcasion"], .afirma, "restriccionDeVisitaFamiliarAUnaVezPorSemana"⟩,
+  ⟨RegimenPenitenciario.art82, [.hecho "faltaLeve", .hecho "terceraOcasion"], .afirma, "seConsideraFaltaGrave"⟩,
+  ⟨RegimenPenitenciario.art83, [.hecho "faltaGrave", .maximo "mesesDeRestriccionDePermisosDeSalida" 2], .permite, "restringirPermisosDeSalida"⟩,
+  ⟨RegimenPenitenciario.art83, [.hecho "faltaGrave", .hecho "reincidencia"], .afirma, "sancionPorElDobleDelTiempo"⟩,
+  ⟨RegimenPenitenciario.art85, [.hecho "sancionDisciplinaria"], .requiere, "faltaDebidamenteProbada"⟩,
+  ⟨RegimenPenitenciario.art91, [.hecho "denunciaRecibidaPorElDirector", .maximo "diasParaSenalarAudiencia" 3], .afirma, "audienciaEnPlazo"⟩,
+  ⟨RegimenPenitenciario.art91, [.hecho "audienciaCelebrada", .maximo "horasParaResolver" 48], .afirma, "resolucionEnPlazo"⟩,
+  ⟨RegimenPenitenciario.art91, [.hecho "personaReclusa", .negativo "hechoComprobado"], .prohibe, "sancionarla"⟩,
+  ⟨RegimenPenitenciario.art92, [.hecho "resolucionPenitenciaria"], .afirma, "procedeRecursoDeRevocatoria"⟩,
+  ⟨RegimenPenitenciario.art92, [.hecho "resolucionOriginariaDelMinistroDeGobernacion"], .afirma, "procedeRecursoDeReposicion"⟩
+]
+
+end Guatemala

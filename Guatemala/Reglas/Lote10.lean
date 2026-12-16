@@ -1,0 +1,63 @@
+import Guatemala.Textos.Tributario
+
+namespace Guatemala
+
+/- Lote 10: Código Tributario (Decreto 6-91), artículos distintos de los ya tratados en `Desarrollo.lean`.
+   Plazos en días hábiles, meses o años según la clave. Las cifras proceden de la transcripción con reformas parciales. -/
+def reglasLote10 : List Regla := [
+  ⟨Tributario.art3, [.hecho "decretoOReformaOSupresionDeTributo"], .requiere, "ley"⟩,
+  ⟨Tributario.art5, [.hecho "leyTributariaOscuraOInsuficiente"], .prohibe, "instituirSujetosPasivosPorAnalogia"⟩,
+  ⟨Tributario.art15, [.hecho "convenioTributarioEntreParticulares"], .niega, "oponibleAlFisco"⟩,
+  ⟨Tributario.art20, [.hecho "obligadosPorUnMismoHechoGenerador"], .afirma, "responsabilidadSolidaria"⟩,
+  ⟨Tributario.art29, [.hecho "retencionOPercepcionEfectuada"], .afirma, "unicoResponsableElAgenteDeRetencion"⟩,
+  ⟨Tributario.art35, [.hecho "obligacionTributaria"], .afirma, "seExtingueConPagoCompensacionConfusionCondonacionOPrescripcion"⟩,
+  ⟨Tributario.art43, [.hecho "creditosLiquidosYExigiblesReciprocos"], .permite, "compensacion"⟩,
+  ⟨Tributario.art46, [.hecho "condonacionDeTributosCausados"], .requiere, "ley"⟩,
+  ⟨Tributario.art46, [.hecho "condonacionDeMultasORecargos"], .afirma, "correspondeAlPresidenteDeLaRepublica"⟩,
+  ⟨Tributario.art48, [.hecho "contribuyenteNoRegistrado", .intervalo "aniosDesdeElVencimiento" 0 8], .afirma, "prescripcionAunNoConsumada"⟩,
+  ⟨Tributario.art48, [.hecho "contribuyenteNoRegistrado", .minimo "aniosDesdeElVencimiento" 9, .negativo "interrupcionDeLaPrescripcion"],
+    .afirma, "obligacionPrescrita"⟩,
+  ⟨Tributario.art49, [.hecho "plazoDePrescripcion"], .afirma, "seCuentaDesdeElVencimientoDeLaObligacionDePago"⟩,
+  ⟨Tributario.art51, [.hecho "deudorAceptaDeberSinAlegarPrescripcion"], .afirma, "prescripcionRenunciada"⟩,
+  ⟨Tributario.art51, [.hecho "pagoTotalOParcialDeDeudaPrescrita"], .niega, "devolucionDelPago"⟩,
+  ⟨Tributario.art52, [.hecho "prescripcionDeObligacionPrincipal"], .afirma, "seExtinguenLasObligacionesAccesorias"⟩,
+  ⟨Tributario.art57, [.hecho "causasDeIncobrabilidadDesaparecen", .negativo "prescripcionConsumada"], .permite, "reiniciarElCobro"⟩,
+  ⟨Tributario.art58, [.hecho "tributoNoPagadoEnPlazoLegal"], .obliga, "pagarInteresesResarcitorios"⟩,
+  ⟨Tributario.art74, [.hecho "sancionadoPorResolucionNotificada", .hecho "nuevaInfraccion", .maximo "aniosDesdeLaSancion" 4],
+    .afirma, "reincidencia"⟩,
+  ⟨Tributario.art74, [.hecho "reincidenteConInfraccionSoloConMulta"], .afirma, "multaIncrementadaEnCincuentaPorCiento"⟩,
+  ⟨Tributario.art75, [.hecho "infraccionTributaria", .hecho "muerteDelInfractor"], .afirma, "responsabilidadExtinguida"⟩,
+  ⟨Tributario.art76, [.hecho "infraccionOSancionTributaria", .maximo "aniosDesdeLaInfraccionOFirmezaDeLaSancion" 5],
+    .afirma, "responsabilidadVigente"⟩,
+  ⟨Tributario.art76, [.hecho "infraccionOSancionTributaria", .minimo "aniosDesdeLaInfraccionOFirmezaDeLaSancion" 6],
+    .afirma, "responsabilidadPrescrita"⟩,
+  ⟨Tributario.art87, [.hecho "recargoPorTributoNoPagado"], .afirma, "seAplicaDesdeElDiaSiguienteAlVencimientoHastaElDiaAnteriorAlPago"⟩,
+  ⟨Tributario.art92, [.hecho "pagoDespuesDelPlazoLegal", .negativo "reparoAjusteODeterminacionDeOficio"], .afirma, "incurreEnMora"⟩,
+  ⟨Tributario.art92, [.hecho "reparoAjusteODeterminacionDeOficio"], .niega, "sancionPorMora"⟩,
+  ⟨Tributario.art93, [.hecho "requerimientoDeInformacionTributaria", .minimo "diasDesdeLaNotificacion" 4, .negativo "informacionPresentada"],
+    .afirma, "resistenciaALaAccionFiscalizadora"⟩,
+  ⟨Tributario.art97, [.hecho "exoneracionDeRecargosYMultas"], .afirma, "correspondeAlPresidenteDeLaRepublica"⟩,
+  ⟨Tributario.art102, [.hecho "interesPersonalYDirectoEnSituacionConcreta"], .derecho, "consultaALaAdministracionTributaria"⟩,
+  ⟨Tributario.art104, [.hecho "obligacionTributariaDeterminada"], .obliga, "cumplirlaSinRequerimiento"⟩,
+  ⟨Tributario.art107, [.hecho "contribuyenteOmiteDeclaracionOInformacion"], .permite, "determinacionDeOficio"⟩,
+  ⟨Tributario.art111, [.hecho "errorDeCalculoNoDeConcepto", .hecho "diferenciaAFavorDeLaAdministracion"], .afirma, "requierePagoConAudiencia"⟩,
+  ⟨Tributario.art115, [.hecho "personaIndividual", .hecho "domicilioDesignadoPorEscrito"], .afirma, "domicilioFiscalElDesignado"⟩,
+  ⟨Tributario.art118, [.hecho "contribuyenteDomiciliadoEnElExtranjero"], .obliga, "fijarDomicilioFiscalEnGuatemala"⟩,
+  ⟨Tributario.art119, [.hecho "cambioDeDomicilioFiscal"], .obliga, "avisarPorEscritoALaAdministracionTributaria"⟩,
+  ⟨Tributario.art125, [.hecho "documentoEmitidoPorSistemaInformatico"], .afirma, "actoLegitimo"⟩,
+  ⟨Tributario.art130, [.hecho "resolucionQueDeterminaTributosOImponeSanciones"], .obliga, "notificarPersonalmente"⟩,
+  ⟨Tributario.art132, [.hecho "notificacionPersonal", .maximo "diasHabilesDesdeLaResolucion" 10], .afirma, "notificacionEnPlazo"⟩,
+  ⟨Tributario.art141, [.hecho "notificacionHechaEnFormaDistintaALaPrescrita"], .afirma, "notificacionNula"⟩,
+  ⟨Tributario.art143, [.hecho "cuestionDeHecho", .maximo "diasHabilesDePrueba" 30], .afirma, "periodoDePruebaConforme"⟩,
+  ⟨Tributario.art143, [.hecho "periodoDePrueba"], .prohibe, "prorrogarlo"⟩,
+  ⟨Tributario.art147, [.hecho "contribuyenteNoEvacuaLaAudiencia"], .obliga, "dictarResolucionQueDetermineElTributo"⟩,
+  ⟨Tributario.art149, [.hecho "procedimientoConcluido", .maximo "diasHabilesParaResolver" 30], .afirma, "resolucionEnPlazo"⟩,
+  ⟨Tributario.art152, [.hecho "inicioDeProcedimientoTributario"], .requiere, "funcionarioAutorizadoQueAcreditaSuCalidad"⟩,
+  ⟨Tributario.art153, [.hecho "pagoEnExcesoOIndebido"], .derecho, "reclamarLaRestitucionAnteLaAdministracionTributaria"⟩,
+  ⟨Tributario.art161, [.hecho "resolucionDeRevocatoriaOReposicion", .maximo "diasHabilesDesdeLaUltimaNotificacion" 30],
+    .permite, "recursoContenciosoAdministrativo"⟩,
+  ⟨Tributario.art161, [.hecho "resolucionDeRevocatoriaOReposicion", .minimo "diasHabilesDesdeLaUltimaNotificacion" 31],
+    .niega, "recursoContenciosoAdministrativo"⟩
+]
+
+end Guatemala
