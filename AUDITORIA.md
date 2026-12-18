@@ -1,5 +1,7 @@
 # Auditoría jurídica reproducible
 
+[Audit results in English](FINDINGS.md#eight-audit-cases)
+
 Una ficha documenta una pregunta, sus supuestos, una demostración y una propuesta para deliberación. El nombre de la categoría describe el riesgo que se investiga. Ninguna categoría atribuye delitos, dolo o responsabilidad a personas.
 
 | Ficha y modelo | Qué comprueba Lean |

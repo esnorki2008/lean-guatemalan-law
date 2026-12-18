@@ -1,5 +1,7 @@
 # Cómo interpretar los resultados
 
+[Findings in English](FINDINGS.md)
+
 ## Remisiones entre artículos
 
 [La tabla completa](datos/remisiones.tsv) registra 677 menciones singulares con un destino identificable por los patrones del [generador](scripts/generar.py). Lean verifica que el literal está en la línea del artículo de origen y clasifica sus posibles destinos.

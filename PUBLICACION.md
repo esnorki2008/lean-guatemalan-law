@@ -1,5 +1,7 @@
 # Legislación de Guatemala en Lean 4
 
+[English overview](README.md)
+
 ## Qué se puede consultar
 
 El proyecto permite partir de un artículo, localizar la transcripción utilizada y comprobar qué sucede al cambiar un hecho o una interpretación. La colección reúne **90 instrumentos** en **209 archivos de texto normativo**. Incluye leyes, reglamentos, compilaciones y versiones históricas. El [índice general](leyes/INDEX.md) identifica cada copia.
@@ -42,7 +44,7 @@ El [informe de revisión](REVISION.md) explica los criterios y el [registro de d
 | Explorar ocho preguntas de auditoría | [Fichas con supuestos, fuentes y propuestas](datos/hallazgos.tsv) |
 | Distinguir edición y vigencia | [Nueve controles temporales](datos/vigencia.tsv) y [alertas de derogación](datos/alertas-derogacion.tsv) |
 | Formular consultas | [Guía del motor](MOTOR.md) y [vocabulario](datos/vocabulario.tsv) |
-| Reproducir las verificaciones | [Instrucciones de ejecución](README.md#ejecución) y [guía de contribución](CONTRIBUTING.md) |
+| Reproducir las verificaciones | [Instrucciones de ejecución](README.es.md#ejecución) y [guía de contribución](CONTRIBUTING.md) |
 
 Las tablas TSV usan UTF-8 y tabuladores. Para cruzar las tablas de artículos, formalizaciones y revisión, usa la columna `origen`, que combina archivo y línea. El número del artículo por sí solo puede repetirse.
 

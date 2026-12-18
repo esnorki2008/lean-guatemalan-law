@@ -1,116 +1,104 @@
-# Legislación de Guatemala en Lean 4
+# Guatemalan Law in Lean 4
 
-[Resumen de la publicación](PUBLICACION.md) · [Caso práctico de compras municipales](AUDITORIA.md#cuatro-facturas-de-morales-izabal) · [Revisión individual](REVISION_INDIVIDUAL.md) · [Artículos sin regla en el motor](COBERTURA_PENDIENTE.md)
+**English** · [Español](README.es.md) · [Findings](FINDINGS.md) · [Results in JSON](summary.json) · [Spanish source texts](leyes/INDEX.md) · [Reproduce the results](#quickstart)
 
-El proyecto convierte las [90 entradas de legislación guatemalteca](leyes/INDEX.md) en datos de Lean 4. Permite rastrear citas, contrastar interpretaciones y probar propiedades de las reglas seleccionadas. Incluye leyes, reglamentos, compilaciones y textos históricos.
+This project turns **90 Guatemalan legal instruments** into searchable Lean 4 data. It connects **14,268 executable rules** to **10,814 of 13,013 article headings**. Each rule points back to a specific passage in a Spanish source file. You can change a fact, compare interpretations, and inspect the provisions behind each result.
 
-**Cobertura documental completa para estas copias. Formalización jurídica parcial.** Se reconstruyen los 209 archivos Markdown de texto normativo. Cada uno de los 13,013 encabezados tiene una cita distinta. Hay 14,268 reglas explícitas ejecutables vinculadas a 10,814 artículos (83.10 %), con al menos una regla por entrada. Una regla puede representar solo una condición, un inciso o una lectura posible. Además, hay 5,487 controles candidatos en 3,922 artículos. Su extracción automática requiere revisión. Se simulan por separado y quedan fuera del motor de reglas.
+The collection includes statutes, regulations, compilations, and historical editions. **83.10% coverage** means that at least one rule addresses part of a heading. A rule can cover a single condition or exception.
 
-[Cobertura lógica y ejemplos](COBERTURA.md) · [Controles candidatos](datos/controles.tsv) · [Auditoría y propuesta de reforma](AUDITORIA.md) · [Fichas](datos/hallazgos.tsv) · [Vigencia](datos/vigencia.tsv) · [Motor de consultas](MOTOR.md) · [Transcripción](datos/alertas-texto.tsv) · [Cobertura por instrumento](datos/cobertura.tsv) · [Detalle por artículo](datos/articulos.tsv) · [Remisiones extraídas](datos/remisiones.tsv) · [Resultados y límites](HALLAZGOS.md) · [Cómo contribuir](CONTRIBUTING.md)
+## Three headline results
 
-| Grupo de instrumentos | Encabezados | Con reglas | Reglas |
-|---|---:|---:|---:|
-| Constitución, Electoral, Amparo, Emisión del Pensamiento y Orden Público | 907 | 887 | 1,263 |
-| Código Penal de 1889 (histórico) | 473 | 1 | 1 |
-| Otros 84 instrumentos | 11,633 | 9,926 | 13,004 |
-| **Total** | **13,013** | **10,814** | **14,268** |
+1. **Four invoices, one procurement question.** Four invoices from Morales, Izabal, totaled **Q190,920.31**. Each fell below the Q90,000 threshold cited in the audit for fiscal year 2012. The filter flags the group when the invoices serve one purchasing need. If that link is unknown, the alert disappears. [Reproduce the calculation and inspect the evidence](FINDINGS.md#cor-01-four-invoices-in-morales).
+2. **Two scales for converting a fine into days of imprisonment.** Both scales accept daily rates of **Q5–Q25** in whole quetzales. Only one scale accepts any given rate in **Q1–Q4 or Q26–Q100**. Lean proves both ranges for every nonnegative integer rate. [Penal Code Art. 55 and Code of Criminal Procedure Art. 499](FINDINGS.md#con-01-converting-fines-into-days-of-imprisonment).
+3. **23 cross-references need a second look.** Of **677 extracted mentions**, 654 resolve to one unmarked heading, 13 have no matching heading and 10 have multiple candidates. A missed heading, an editorial note, or a numbering restart can trigger a warning. [See examples and the full breakdown](FINDINGS.md#cross-reference-audit).
 
-Los grupos se cuentan por instrumento de origen. El total incluye las reglas base, los [253 lotes](Guatemala/Reglas/Lotes.lean) y la [selección revisada](Guatemala/Reglas/Revision.lean). La regla de la versión reformada del [art. 82 de la Ley contra la Delincuencia Organizada](leyes/ley-contra-la-delincuencia-organizada/ley-completa.md) se prueba por separado en el modo fechado.
+## At a glance
 
-La [revisión de 2,593 hipótesis](REVISION.md) incorporó 1,192 reglas de alcance parcial para 525 artículos al motor documental. Quedan **2,199 encabezados** con [fichas de formalización](datos/formalizaciones.tsv). Hay 2,068 hipótesis con 2,079 ramas simulables y 131 bloqueos documentados. La [revisión individual de 1,463 propuestas](REVISION_INDIVIDUAL.md) recomienda conservar 305 solo en simulación, reformular 797, verificar remisiones o ediciones en 241 y cotejar texto o cita en 120. El [método y sus límites](REVISION.md) distinguen esta revisión de la verificación en Lean. Las 598 históricas y las siete reservas de texto permanecen separadas. El [desglose de pendientes](COBERTURA_PENDIENTE.md) enlaza a los artículos. Las [alertas de derogación](datos/alertas-derogacion.tsv) identifican además 81 artículos fuera del corte con reglas documentales previas.
+| Measure | Result | Evidence |
+|---|---:|---|
+| Corpus | 90 instruments · 209 source files · 13,013 distinct headings | [Coverage by instrument](datos/cobertura.tsv) |
+| Executable rules | 14,268 rules across 10,814 headings | [Article index](datos/articulos.tsv) |
+| Outside the default engine | 2,068 hypotheses with 2,079 branches · 131 blocked records | [Simulation records](datos/formalizaciones.tsv) |
+| Automatically extracted checks | 5,487 candidates across 3,922 headings | [Candidate checks](datos/controles.tsv) |
+| Extracted references | 529 within one instrument · 148 across instruments | [Reference table](datos/remisiones.tsv) |
+| Source review | 304 headings flagged for transcription review | [Text alerts](datos/alertas-texto.tsv) |
+| Legal analysis | 8 audit cases · 9 records of changes affecting specific passages | [Cases](datos/hallazgos.tsv) · [Version history](datos/vigencia.tsv) |
+| Proof audit | Axiom dependencies reported for 37 theorems and 1 recursive function | [Audit.lean](Audit.lean) |
 
-Para probar una hipótesis, usa `Formalizacion.buscar` con la cita y `Ficha.simular` con el caso. La [guía de cobertura](COBERTURA.md) explica la aceptación por artículo, el tratamiento de copias históricas y los límites de la extracción. Lean verifica el comportamiento del modelo. La fidelidad de la interpretación y la vigencia requieren revisión independiente.
+Candidate checks can overlap with executable rules. The reference counts cover the patterns recognized by the extractor. The [verification program](Verificar.lean) checks the source wording and location of each extracted mention. The [summary generator](scripts/summary.py) reads the Spanish tables and produces [summary.json](summary.json) with English field names.
 
-## Ejecución
+## Selected findings
 
-Con Lean 4.36.0, Lake y Python 3.10 o posterior, desde la raíz del proyecto. No hay dependencias de Mathlib ni paquetes externos de Python.
+| Question | Result under the stated assumptions | Lean source |
+|---|---|---|
+| How many votes decide an *antejuicio* in a 160-member Congress? | 106–54 leaves the matter pending. 107–53 reaches two thirds of the full membership. [Art. 17(k), (m)](FINDINGS.md#vac-01-a-vote-that-leaves-the-case-pending) | [Umbrales](Guatemala/Umbrales.lean) |
+| When do two weekly daytime work limits disagree? | At exactly 45–48 whole hours, the 48-hour test passes and the 44-hour test fails. [Constitution Art. 102(g) and Labor Code Art. 116](FINDINGS.md#weekly-daytime-work) | [Umbrales](Guatemala/Umbrales.lean) |
+| Can two stays double-count a delay? | Two stays covering days `[1, 5)` and `[3, 9)` account for 8 distinct days. [Amparo Act Arts. 33 and 46](FINDINGS.md#dil-01-overlapping-stays) | [DilacionesProcesales](Guatemala/Auditoria/DilacionesProcesales.lean) |
+| Can a dated query use a later amendment? | The model excludes the Art. 82 amendment before December 7, 2024. [Organized Crime Act Art. 82](FINDINGS.md#cst-02-the-effective-date-of-an-amendment) | [Constitucionalidad](Guatemala/Auditoria/Constitucionalidad.lean) |
+| What if the source still contains language struck down by a court? | The date filter admits only the specific environmental study requirement that was checked. [Mining Act Art. 20](FINDINGS.md#cst-01-partial-invalidation-in-the-mining-act) | [Vigencia](Guatemala/Reformas/Vigencia.lean) |
 
-```powershell
+[All eight audit cases, additional proofs, and review decisions](FINDINGS.md) · [Original Spanish reports](PUBLICACION.md)
+
+## What Lean checks
+
+| Layer | Machine check | What still needs review |
+|---|---|---|
+| Source texts | Reconstruct all 209 Markdown texts, allowing for line endings. | Compare the transcriptions with the official publications. Some copies use OCR or secondary sources. |
+| Article identity | Distinguish suffixes, repeated numbers, and transitional provisions. Check candidate targets against those keys. | Identify the intended provision where a citation lacks context. |
+| Rules and proofs | Test conditions, exceptions, and boundary cases. Prove properties of the encoded definitions. | Check whether the premises capture the intended legal meaning and all relevant exceptions. |
+| Versions | Require explicit support for the passage and date in the strict query mode. | Verify amendments, case law, and effective dates beyond the nine recorded changes. |
+| Case decisions | Show supporting and opposing evidence for the facts supplied. | Establish the facts, weigh competing authorities, and decide the case. |
+
+The default engine evaluates the editions in this repository. The [date-sensitive mode](Guatemala/Reformas/Vigencia.lean) currently admits just two narrowly defined readings. An unsupported query can remain unresolved. For legal decisions, consult the official texts and qualified Guatemalan counsel.
+
+## Quickstart
+
+Use [Lean 4.36.0](lean-toolchain) with Lake and Python 3.10 or later. The commands below use core Lean and the Python standard library. Run them from the repository root.
+
+```sh
 python scripts/generar.py --check
 python scripts/probar_controles.py
 python scripts/probar_cobertura.py
+python scripts/summary.py --check
 lake build
 lake env lean --run Ejemplos.lean
 lake env lean --run Verificar.lean
 lake env lean --run Audit.lean
 ```
 
-Si Elan indica que no encuentra su directorio en Windows y está instalado en el perfil de usuario, configura `$env:ELAN_HOME = "$HOME\.elan"` para esa sesión.
+On Windows, if Elan cannot locate its installation in your user profile, run `$env:ELAN_HOME = "$HOME\.elan"` in PowerShell. The command output, rule identifiers, and statutory texts remain in Spanish.
 
-[Verificar.lean](Verificar.lean) reconstruye los documentos desde Lean y los compara con los Markdown normalizando los finales de línea. Comprueba unicidad de citas, cobertura, marcas, límites numéricos, excepciones y conflictos. [La prueba de cobertura](scripts/probar_cobertura.py) coteja cada ubicación con el Markdown y reconstruye los totales por instrumento de forma independiente. [Ejemplos.lean](Ejemplos.lean) imprime las citas con archivo y línea.
+### Reproduce the invoice example
 
-## Consultar en Lean
-
-Para consultas nuevas se recomienda [Motor.preguntar](MOTOR.md). Verifica las entradas, conserva la derivación de hechos y exige elegir el modo documental o el control fechado. Los ejemplos que siguen también muestran la interfaz básica para inspeccionar directamente el texto y las reglas de las copias.
+After building the project, save this snippet as `Example.lean` and run `lake env lean Example.lean`. Amounts use integer centavos, with 100 centavos per quetzal.
 
 ```lean
 import Guatemala
 open Guatemala
 
-#eval Electoral.art15Bis.texto
-#eval Constitucion.trans1.fuente.archivo
-#eval Penal.art55.texto
-#eval Penal.art274A.cita
-#eval ProcesalPenal.art264Bis.procedencia
-#eval (entrada .canteras).map Entrada.avisos
-#eval (entrada .penal1889).map Entrada.avisos
-#eval (buscarNumero .comercio 1).map Articulo.cita
-#eval buscarEnFuentes .transitoCompilado "Artículo 23.- Vía pública"
-#eval Antejuicio.votar 160 106 54
-#eval buscarTexto "exhibición personal"
-#eval (reglasDe Electoral.art201.cita).map (fun r => (r.condiciones, r.modo, r.objeto))
-
-def escenario := casoPartido .soloOtrasEntidades true (some false)
-#eval (suspensionPartido escenario).estado
-#eval tensiones reglas escenario
+#eval Morales.importes.sum         -- 19092031
+#eval Morales.alerta (some true)   -- true, one shared need
+#eval Morales.alerta (some false)  -- false, independent needs
+#eval Morales.alerta none          -- false, the link is unknown
 ```
 
-La [Ley Electoral, artículo 15 bis](leyes/ley-electoral-y-de-partidos-politicos/01-libro-uno-titulo-unico.md#L113), se identifica por separado del artículo 15. También se distinguen [Constitución, artículo 1](leyes/constitucion-politica/01-titulo-i-la-persona-humana-fines-y-deberes-del-estado.md#L9) y [Constitución, artículo 1 del título VIII](leyes/constitucion-politica/08-titulo-viii-disposiciones-transitorias-y-finales.md#L9). Cada artículo identifica su archivo Markdown, la línea, la jerarquía y la fuente de la transcripción.
+The last two inputs produce the same Boolean. In the third scenario the auditor still needs the purchase requests and supporting records. The [example module](Guatemala/CasosDocumentados/Morales.lean) also checks the one-cent difference between Q90,000.00 and Q90,000.01.
 
-## Cómo interpretar un resultado
+## Explore the repository
 
-[Modelo.lean](Guatemala/Modelo.lean) representa cada regla con un artículo, una lista de condiciones simultáneas, una modalidad y un objeto. Varias filas pueden apoyar la misma conclusión. Las modalidades distinguen afirmaciones, negaciones, obligaciones, prohibiciones, permisos, derechos, requisitos y exenciones.
-
-Un `Caso` se refiere a un solo sujeto, acto, momento y contexto. Los nombres de hechos y objetos son cadenas exactas que se pueden consultar con `reglasDe`. Un hecho omitido queda desconocido. Para afirmar su ausencia se usa `negativos`. Las cantidades son naturales en la unidad indicada por la clave. Los intervalos incluyen ambos extremos. Las hipótesis de interpretación se indican en `lecturas`.
-
-`consultar reglas caso modoA modoB objeto` devuelve las dos listas de fuentes. El estado depende de cuáles aportan evidencia.
-
-| Estado | Evidencia |
+| Path | Contents |
 |---|---|
-| `indeterminado` | Ninguna de las dos |
-| `favorable` | Solo el primer modo |
-| `adverso` | Solo el segundo modo |
-| `conflicto` | Ambos modos |
+| [Guatemala/Textos](Guatemala/Textos) · [leyes](leyes/INDEX.md) | One Lean text module per instrument and the corresponding Spanish transcriptions |
+| [Guatemala/Reglas](Guatemala/Reglas) · [Guatemala/Motor](Guatemala/Motor) | Rules, vocabulary, and evidence tracing. The [query guide](MOTOR.md) covers both modes. |
+| [Guatemala/Formalizacion](Guatemala/Formalizacion) · [Guatemala/Logica](Guatemala/Logica) | Opt-in hypotheses, documented blocks, and extracted candidate checks |
+| [Guatemala/Auditoria](Guatemala/Auditoria) · [Guatemala/CasosDocumentados](Guatemala/CasosDocumentados) | Proofs linked to audit questions, historical data, and synthetic examples |
+| [Guatemala/Reformas](Guatemala/Reformas) · [Guatemala/Jurisprudencia](Guatemala/Jurisprudencia) | Changes to specific passages and their supporting sources |
+| [datos](datos) · [scripts](scripts) | UTF-8 tab-separated exports, generators, and checks. Join article, review, and simulation tables on `origen` (file and line). |
 
-`tensiones` busca pares de modalidades enfrentadas sobre el mismo objeto. Por ejemplo, el derecho general a realizar una acción puede coexistir con una prohibición especial. El resultado señala qué revisar. Las pruebas `evidencia_local` y `sin_apoyo` exigen una regla aplicable para cada conclusión, incluso si otra consulta produce un conflicto.
+### Sources and corrections
 
-## Lecturas que se pueden comparar
+The [Spanish overview](README.es.md) describes provenance, including 15 copies and 121 individual additions from [lexifina/guatemala-law](https://github.com/lexifina/guatemala-law). The original PDF and TXT files are kept separately. To report a discrepancy, include the instrument, article, edition, file, line, and a public source. See the [contribution guide in Spanish](CONTRIBUTING.md).
 
-- **Funcionamiento de partidos.** [Ley de Orden Público, artículo 40](leyes/ley-de-orden-publico/ley-completa.md#L273) y [Constitución, artículo 139](leyes/constitucion-politica/02-titulo-ii-derechos-humanos.md#L929). En `casoPartido` se elige si la condición de cooperación también alcanza a los partidos y si suspender su funcionamiento cuenta como afectarlo. Al variar esos supuestos puede cambiar el resultado.
-- **Mayoría electoral.** [Ley Electoral, artículo 201](leyes/ley-electoral-y-de-partidos-politicos/09-libro-cuatro-titulo-unico-desarrollo-del-proceso-electoral.md#L83). [Mayoria.lean](Guatemala/Mayoria.lean) compara el primer entero superior a la mitad y la mitad exacta más uno. Demuestra que coinciden para totales pares y que divergen con 51 votos de 101 y, en general, con (k+1) votos de (2k+1). Son dos hipótesis matemáticas.
-- **Censura previa.** [Constitución, artículo 35](leyes/constitucion-politica/02-titulo-ii-derechos-humanos.md#L205), [Ley de Emisión del Pensamiento, artículo 1](leyes/ley-de-emision-del-pensamiento/01-capitulo-i-disposiciones-generales.md#L7) y [Ley de Orden Público, artículo 35](leyes/ley-de-orden-publico/ley-completa.md#L253). La prueba compara las fuentes bajo una hipótesis de emergencia y reincidencia tras amonestación. Queda abierta la aplicabilidad de cada disposición.
-- **Plazo de amparo.** [Ley de Amparo, artículo 20](leyes/ley-de-amparo-exhibicion-personal-y-de-constitucionalidad/02-titulo-dos-amparo.md#L135). Las reglas suponen que las dos excepciones alcanzan tanto al plazo general como al electoral. Exigen información expresa sobre ellas y dejan pendiente determinar desde cuándo se cuenta el plazo.
+---
 
-## Procedencia de la ampliación
-
-La fuente secundaria [lexifina/guatemala-law](https://github.com/lexifina/guatemala-law) aportó 15 copias con 773 encabezados y 121 incorporaciones puntuales en Comercio (45), Trabajo (22), Penal (33) y Procesal Penal (21). El campo calculado `Articulo.procedencia` distingue ambas situaciones de los textos del documento base. En los archivos mixtos, la nota de incorporación identifica el origen del artículo. En las copias completas o parciales el campo heredado `fuente.pdf` guarda el nombre del archivo de origen, que también puede ser `.txt`.
-
-El [índice de Canteras](leyes/ley-de-canteras/index.md) identifica 24 encabezados del 11 al 34. Los pasajes que los preceden se conservan y pueden buscarse con `buscarEnFuentes`. En Comercio y Trabajo se mantiene el orden del cuerpo cuando difiere del índice. El generador verifica por archivo cada número y su multiplicidad y anota la diferencia de orden en `Entrada.avisos`.
-
-## Límites y mantenimiento
-
-[Audit.lean](Audit.lean) muestra los axiomas de 37 teoremas y de la función recursiva de cierre y comprueba que las tablas del repositorio coinciden con el cálculo de Lean. [Auditoria.lean](Guatemala/Auditoria.lean) clasifica menciones literales extraídas con patrones conservadores. Una referencia a un número repetido puede tener varios destinos. Los encabezados ausentes, las remisiones dentro de notas y los rótulos mezclados por el OCR requieren revisión. La herramienta no prueba que la extracción sea exhaustiva.
-
-Las lecturas históricas usan hipótesis explícitas como `historico1889`, `historico67_2001`, `historico58_2005` e `historico1056_92`. El catálogo conserva por separado la [Ley de Tránsito](leyes/ley-de-transito/index.md) y el [compilado con su reglamento](leyes/ley-de-transito-y-su-reglamento-compilado/index.md). La búsqueda por líneas permite consultar texto sin encabezados, incluidos preámbulos. El índice de citas solo identifica los encabezados existentes.
-
-La interfaz básica `consultar` evalúa los hechos suministrados en una pasada. `Motor.preguntar` encadena hechos revisados y admite alias explícitos. La jerarquía y la especialidad requieren análisis separado. Para el control temporal parcial se usa `Vigencia.consultarEn`, que exige respaldo explícito por versión y fragmento. Los plazos y los conceptos que aparecen dentro de nombres de objetos requieren desarrollo adicional para poder calcularlos. Lean comprueba el modelo y sus demostraciones. La fidelidad jurídica de cada lectura requiere revisión.
-
-La marca `sinVerificar` solo indica que la transcripción carece de una marca reconocida de derogación o supresión. Los nombres en `fuente.pdf` identifican archivos de origen que no se distribuyen en este repositorio. Para tomar decisiones jurídicas hay que contrastar la publicación oficial, las reformas y la jurisprudencia aplicable.
-
-- `python scripts/generar.py --check` compara [Textos](Guatemala/Textos) con las fuentes y verifica los números de artículo y sus repeticiones en los índices individuales.
-- `python scripts/generar.py` regenera los textos, las remisiones, los [controles candidatos](Guatemala/Logica/Datos) y la huella del vocabulario. Los originales de `leyes/` y `leyes_raw/` quedan intactos.
-- Las reglas se editan en [Reglas](Guatemala/Reglas), salvo [Revision.lean](Guatemala/Reglas/Revision.lean), generado desde las decisiones de la [revisión](REVISION.md). Después de cambiar una fuente, revisa las reglas correspondientes, compila y repite las pruebas.
-
-## Referencia del proyecto
-
-La organización de la auditoría, las pruebas por mutación y la distinción entre datos y teoremas se inspiran en [MxLaw de CoyStan](https://github.com/CoyStan/lean-mexican-law/tree/e4c380a9d1d797a19d1e1a36b320fc23e55c80bd/MxLaw). El modelo guatemalteco usa su propia estructura de citas y conserva lecturas incompatibles con su procedencia.
+Inspired by [Mexican Law in Lean 4](https://github.com/CoyStan/lean-mexican-law) by CoyStan.

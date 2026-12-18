@@ -1,0 +1,62 @@
+{
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "instruments": 90,
+  "source_files": 209,
+  "article_headings": 13013,
+  "headings_with_at_least_one_rule": 10814,
+  "heading_coverage_percent": 83.1,
+  "executable_rules": 14268,
+  "outside_default_engine": {
+    "hypotheses": 2068,
+    "blocked": 131,
+    "simulation_branches": 2079
+  },
+  "candidate_checks": 5487,
+  "headings_with_candidate_checks": 3922,
+  "review": {
+    "proposals": 2593,
+    "rules_added": 1192,
+    "decisions": {
+      "partially_incorporated": 525,
+      "historical_only": 598,
+      "held_for_source_concerns": 7,
+      "simulation_only": 305,
+      "rewrite": 797,
+      "check_reference_or_edition": 241,
+      "check_text_or_citation": 120
+    }
+  },
+  "cross_references": {
+    "mentions": 677,
+    "outcomes": {
+      "one_unmarked_heading": 654,
+      "no_heading": 13,
+      "multiple_headings": 10,
+      "one_marked_heading": 0
+    },
+    "within_instrument": {
+      "one_unmarked_heading": 514,
+      "no_heading": 12,
+      "multiple_headings": 3,
+      "one_marked_heading": 0
+    },
+    "across_instruments": {
+      "one_unmarked_heading": 140,
+      "no_heading": 1,
+      "multiple_headings": 7,
+      "one_marked_heading": 0
+    }
+  },
+  "headings_with_transcription_alerts": 304,
+  "version_records": 9,
+  "audit_cases": {
+    "CON-01": "Guatemala.Multa.discrepancia",
+    "VAC-01": "Guatemala.Auditoria.espera_sin_plazo",
+    "IMP-01": "Guatemala.Auditoria.choque_conmuta_iff",
+    "COR-01": "Guatemala.Auditoria.indicio_agregado",
+    "DIL-01": "Guatemala.Auditoria.demora_solapada",
+    "CPT-01": "Guatemala.Proteccion.concurrencia",
+    "CST-01": "Guatemala.Vigencia.fragmento_excluido",
+    "CST-02": "Guatemala.Auditoria.reforma_no_anticipada"
+  }
+}
