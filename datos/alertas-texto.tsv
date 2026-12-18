@@ -25,9 +25,9 @@ leyes/codigo-penal-1889/04-libro-iii-faltas-y-su-castigo.md#L27	441	0	interrogac
 leyes/codigo-penal-1889/04-libro-iii-faltas-y-su-castigo.md#L91	455	0	interrogación interna
 leyes/codigo-penal-1889/04-libro-iii-faltas-y-su-castigo.md#L165	472	0	guion bajo en palabra o referencia
 leyes/ley-de-aceptacion-de-cargos/ley-completa.md#L31	6	1	guion bajo en palabra o referencia
-leyes/ley-de-aceptacion-de-cargos/ley-completa.md#L35	7	0	interrogación interna
-leyes/ley-de-aceptacion-de-cargos/ley-completa.md#L51	11	0	guion bajo en palabra o referencia
-leyes/ley-de-aceptacion-de-cargos/ley-completa.md#L57	12	0	guion bajo en palabra o referencia
+leyes/ley-de-aceptacion-de-cargos/ley-completa.md#L35	7	1	interrogación interna
+leyes/ley-de-aceptacion-de-cargos/ley-completa.md#L51	11	1	guion bajo en palabra o referencia
+leyes/ley-de-aceptacion-de-cargos/ley-completa.md#L57	12	1	guion bajo en palabra o referencia
 leyes/codigo-de-migracion/ley-completa.md#L63	15	1	guion bajo en palabra o referencia
 leyes/codigo-de-migracion/ley-completa.md#L103	26	1	guion bajo en palabra o referencia
 leyes/codigo-de-migracion/ley-completa.md#L263	66	3	guion bajo en palabra o referencia
@@ -35,8 +35,8 @@ leyes/codigo-de-migracion/ley-completa.md#L283	71	0	guion bajo en palabra o refe
 leyes/codigo-de-migracion/ley-completa.md#L371	93	1	guion bajo en palabra o referencia
 leyes/codigo-de-migracion/ley-completa.md#L665	166	0	guion bajo en palabra o referencia
 leyes/codigo-de-migracion/ley-completa.md#L761	189	1	guion bajo en palabra o referencia
-leyes/codigo-de-migracion/ley-completa.md#L791	196	0	guion bajo en palabra o referencia
-leyes/codigo-de-migracion/ley-completa.md#L901	223	0	guion bajo en palabra o referencia
+leyes/codigo-de-migracion/ley-completa.md#L791	196	1	guion bajo en palabra o referencia
+leyes/codigo-de-migracion/ley-completa.md#L901	223	2	guion bajo en palabra o referencia
 leyes/codigo-de-trabajo/00-preambulo.md#L7	1	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/00-preambulo.md#L11	2	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/00-preambulo.md#L23	5	2	ligadura que dificulta búsqueda
@@ -46,7 +46,7 @@ leyes/codigo-de-trabajo/00-preambulo.md#L65	14	1	ligadura que dificulta búsqued
 leyes/codigo-de-trabajo/00-preambulo.md#L81	16	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/01-titulo-segundo-contratos-y-pactos-de-trabajo.md#L11	18	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/01-titulo-segundo-contratos-y-pactos-de-trabajo.md#L29	19	2	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/01-titulo-segundo-contratos-y-pactos-de-trabajo.md#L33	20	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/01-titulo-segundo-contratos-y-pactos-de-trabajo.md#L33	20	4	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/01-titulo-segundo-contratos-y-pactos-de-trabajo.md#L43	25	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/01-titulo-segundo-contratos-y-pactos-de-trabajo.md#L47	26	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/01-titulo-segundo-contratos-y-pactos-de-trabajo.md#L51	27	8	ligadura que dificulta búsqueda
@@ -116,7 +116,7 @@ leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.m
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L19	140	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L23	141	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L29	142	1	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L37	144	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L37	144	5	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L41	145	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L63	150	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L67	151	1	ligadura que dificulta búsqueda | posible llamada de nota unida
@@ -128,17 +128,17 @@ leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.m
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L123	162	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L127	166	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L145	163	1	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L153	165	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L153	165	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L161	170	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L165	171	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L169	172	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L173	173	2	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L177	174	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L177	174	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L191	177	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L203	184	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L211	178	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L219	180	1	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L223	181	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L223	181	5	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L229	186	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md#L241	189	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/04-titulo-quinto.md#L13	197	1	ligadura que dificulta búsqueda
@@ -146,7 +146,7 @@ leyes/codigo-de-trabajo/04-titulo-quinto.md#L29	198	1	ligadura que dificulta bú
 leyes/codigo-de-trabajo/04-titulo-quinto.md#L33	199	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/04-titulo-quinto.md#L37	200	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/04-titulo-quinto.md#L54	203	1	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/04-titulo-quinto.md#L58	204	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/04-titulo-quinto.md#L58	204	3	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/04-titulo-quinto.md#L62	205	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/05-titulo-sexto-sindicatos.md#L11	206	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/05-titulo-sexto-sindicatos.md#L15	207	1	ligadura que dificulta búsqueda
@@ -156,7 +156,7 @@ leyes/codigo-de-trabajo/05-titulo-sexto-sindicatos.md#L49	214	1	ligadura que dif
 leyes/codigo-de-trabajo/05-titulo-sexto-sindicatos.md#L53	215	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/05-titulo-sexto-sindicatos.md#L65	218	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/05-titulo-sexto-sindicatos.md#L69	219	1	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/05-titulo-sexto-sindicatos.md#L73	220	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/05-titulo-sexto-sindicatos.md#L73	220	5	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/05-titulo-sexto-sindicatos.md#L79	221	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/05-titulo-sexto-sindicatos.md#L83	222	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/05-titulo-sexto-sindicatos.md#L89	223	1	ligadura que dificulta búsqueda
@@ -179,18 +179,18 @@ leyes/codigo-de-trabajo/07-titulo-octavo-prescripciones-sanciones-y-responsabili
 leyes/codigo-de-trabajo/07-titulo-octavo-prescripciones-sanciones-y-responsabilida.md#L53	262	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/07-titulo-octavo-prescripciones-sanciones-y-responsabilida.md#L67	271	4	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/07-titulo-octavo-prescripciones-sanciones-y-responsabilida.md#L94	272	4	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/07-titulo-octavo-prescripciones-sanciones-y-responsabilida.md#L102	273	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/07-titulo-octavo-prescripciones-sanciones-y-responsabilida.md#L102	273	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/08-titulo-noveno-organizacion-administrativa-de-trabajo.md#L11	274	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/08-titulo-noveno-organizacion-administrativa-de-trabajo.md#L15	275	1	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/08-titulo-noveno-organizacion-administrativa-de-trabajo.md#L23	277	0	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/08-titulo-noveno-organizacion-administrativa-de-trabajo.md#L33	279	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/08-titulo-noveno-organizacion-administrativa-de-trabajo.md#L23	277	1	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/08-titulo-noveno-organizacion-administrativa-de-trabajo.md#L33	279	4	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/08-titulo-noveno-organizacion-administrativa-de-trabajo.md#L37	280	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/08-titulo-noveno-organizacion-administrativa-de-trabajo.md#L41	281	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L11	283	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L21	285	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L39	289	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L47	291	1	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L51	292	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L51	292	7	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L59	293	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L63	294	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L67	295	1	ligadura que dificulta búsqueda
@@ -201,8 +201,8 @@ leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-traba
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L111	305	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L121	307	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L125	308	1	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L131	309	0	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L135	310	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L131	309	3	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L135	310	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L139	311	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L143	312	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md#L151	314	3	ligadura que dificulta búsqueda
@@ -233,17 +233,17 @@ leyes/codigo-de-trabajo/10-titulo-undecimo-procedimiento-ordinario.md#L218	362	1
 leyes/codigo-de-trabajo/10-titulo-undecimo-procedimiento-ordinario.md#L222	363	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/10-titulo-undecimo-procedimiento-ordinario.md#L226	364	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/10-titulo-undecimo-procedimiento-ordinario.md#L232	365	2	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/10-titulo-undecimo-procedimiento-ordinario.md#L236	366	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/10-titulo-undecimo-procedimiento-ordinario.md#L236	366	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/10-titulo-undecimo-procedimiento-ordinario.md#L242	367	2	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/10-titulo-undecimo-procedimiento-ordinario.md#L254	370	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/10-titulo-undecimo-procedimiento-ordinario.md#L254	370	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/10-titulo-undecimo-procedimiento-ordinario.md#L262	372	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L17	375	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L27	377	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L39	379	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L43	380	1	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L47	381	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L47	381	3	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L51	382	2	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L55	383	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L55	383	4	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L59	388	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L71	390	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L83	384	1	ligadura que dificulta búsqueda
@@ -254,20 +254,20 @@ leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-lo
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L113	396	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L119	397	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L123	398	1	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L139	402	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L139	402	4	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L143	403	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L147	404	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L155	406	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L159	407	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L169	409	2	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L173	410	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L173	410	4	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L177	411	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L185	413	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md#L200	424	1	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/12-titulo-decimo-quinto.md#L15	426	2	ligadura que dificulta búsqueda
 leyes/codigo-de-trabajo/13-titulo-decimo-cuarto.md#L27	419	1	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/13-titulo-decimo-cuarto.md#L39	422	0	ligadura que dificulta búsqueda
-leyes/codigo-de-trabajo/15-titulo-decimo-septimo.md#L11	431	0	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/13-titulo-decimo-cuarto.md#L39	422	2	ligadura que dificulta búsqueda
+leyes/codigo-de-trabajo/15-titulo-decimo-septimo.md#L11	431	7	ligadura que dificulta búsqueda
 leyes/codigo-municipal/ley-completa.md#L827	174	0	interrogación interna
 leyes/codigo-procesal-civil-y-mercantil/02-libro-segundo-procesos-de-conocimiento.md#L199	134	1	interrogación interna
 leyes/ley-de-bancos-y-grupos-financieros/ley-completa.md#L275	46	0	posible sufijo en el cuerpo
@@ -275,8 +275,8 @@ leyes/ley-de-contrataciones-del-estado/ley-completa.md#L253	19	1	posible sufijo 
 leyes/ley-de-contrataciones-del-estado/ley-completa.md#L379	39	1	posible sufijo en el cuerpo
 leyes/ley-de-contrataciones-del-estado/ley-completa.md#L899	103	0	posible sufijo en el cuerpo
 leyes/ley-organica-del-organismo-legislativo/02-titulo-ii-organizacion-del-congreso-de-la-republica.md#L127	27	0	posible sufijo en el cuerpo
-leyes/ley-organica-del-organismo-legislativo/02-titulo-ii-organizacion-del-congreso-de-la-republica.md#L161	33	0	posible sufijo en el cuerpo
-leyes/ley-organica-del-organismo-legislativo/02-titulo-ii-organizacion-del-congreso-de-la-republica.md#L189	38	0	posible sufijo en el cuerpo
+leyes/ley-organica-del-organismo-legislativo/02-titulo-ii-organizacion-del-congreso-de-la-republica.md#L161	33	1	posible sufijo en el cuerpo
+leyes/ley-organica-del-organismo-legislativo/02-titulo-ii-organizacion-del-congreso-de-la-republica.md#L189	38	2	posible sufijo en el cuerpo
 leyes/ley-organica-del-organismo-legislativo/04-titulo-iv-de-la-actividad-parlamentaria.md#L13	68	0	posible sufijo en el cuerpo
 leyes/ley-organica-del-organismo-legislativo/04-titulo-iv-de-la-actividad-parlamentaria.md#L33	72	0	posible sufijo en el cuerpo
 leyes/ley-organica-del-organismo-legislativo/04-titulo-iv-de-la-actividad-parlamentaria.md#L45	74	0	posible sufijo en el cuerpo
@@ -290,16 +290,16 @@ leyes/ley-para-el-reconocimiento-de-las-comunicaciones-y-firmas-electronicas/ley
 leyes/ley-para-el-reconocimiento-de-las-comunicaciones-y-firmas-electronicas/ley-completa.md#L119	32	0	interrogación interna
 leyes/ley-para-el-reconocimiento-de-las-comunicaciones-y-firmas-electronicas/ley-completa.md#L133	36	1	guion bajo en palabra o referencia
 leyes/ley-para-el-reconocimiento-de-las-comunicaciones-y-firmas-electronicas/ley-completa.md#L139	37	0	guion bajo en palabra o referencia
-leyes/ley-de-transito-y-su-reglamento-compilado/01-titulo-i.md#L33	5	0	posible sufijo en el cuerpo
+leyes/ley-de-transito-y-su-reglamento-compilado/01-titulo-i.md#L33	5	2	posible sufijo en el cuerpo
 leyes/ley-de-transito-y-su-reglamento-compilado/04-titulo-iv.md#L61	48	0	posible sufijo en el cuerpo
-leyes/reglamento-del-registro-nacional-forestal/ley-completa.md#L21	3	0	interrogación interna
-leyes/reglamento-del-registro-nacional-forestal/ley-completa.md#L57	11	0	interrogación interna
-leyes/reglamento-del-registro-nacional-forestal/ley-completa.md#L67	13	0	interrogación interna
-leyes/reglamento-del-registro-nacional-forestal/ley-completa.md#L77	14	0	interrogación interna
-leyes/reglamento-del-registro-nacional-forestal/ley-completa.md#L91	16	0	interrogación interna
-leyes/reglamento-del-registro-nacional-forestal/ley-completa.md#L125	23	0	interrogación interna
+leyes/reglamento-del-registro-nacional-forestal/ley-completa.md#L21	3	1	interrogación interna
+leyes/reglamento-del-registro-nacional-forestal/ley-completa.md#L57	11	1	interrogación interna
+leyes/reglamento-del-registro-nacional-forestal/ley-completa.md#L67	13	1	interrogación interna
+leyes/reglamento-del-registro-nacional-forestal/ley-completa.md#L77	14	1	interrogación interna
+leyes/reglamento-del-registro-nacional-forestal/ley-completa.md#L91	16	1	interrogación interna
+leyes/reglamento-del-registro-nacional-forestal/ley-completa.md#L125	23	1	interrogación interna
 leyes/ley-del-organismo-ejecutivo/ley-completa.md#L335	29	0	interrogación interna
 leyes/ley-del-organismo-ejecutivo/ley-completa.md#L459	34	0	interrogación interna
-leyes/ley-del-organismo-ejecutivo/ley-completa.md#L729	53	0	interrogación interna
+leyes/ley-del-organismo-ejecutivo/ley-completa.md#L729	53	1	interrogación interna
 leyes/ley-organica-del-credito-hipotecario-nacional/ley-completa.md#L113	27	1	guion bajo en palabra o referencia
-leyes/ley-organica-del-credito-hipotecario-nacional/ley-completa.md#L331	80	0	guion bajo en palabra o referencia
+leyes/ley-organica-del-credito-hipotecario-nacional/ley-completa.md#L331	80	2	guion bajo en palabra o referencia

@@ -235,6 +235,22 @@ import Guatemala.Reglas.Lote234
 import Guatemala.Reglas.Lote235
 import Guatemala.Reglas.Lote236
 import Guatemala.Reglas.Lote237
+import Guatemala.Reglas.Lote238
+import Guatemala.Reglas.Lote239
+import Guatemala.Reglas.Lote240
+import Guatemala.Reglas.Lote241
+import Guatemala.Reglas.Lote242
+import Guatemala.Reglas.Lote243
+import Guatemala.Reglas.Lote244
+import Guatemala.Reglas.Lote245
+import Guatemala.Reglas.Lote246
+import Guatemala.Reglas.Lote247
+import Guatemala.Reglas.Lote248
+import Guatemala.Reglas.Lote249
+import Guatemala.Reglas.Lote250
+import Guatemala.Reglas.Lote251
+import Guatemala.Reglas.Lote252
+import Guatemala.Reglas.Lote253
 
 namespace Guatemala
 
@@ -476,7 +492,23 @@ def lotes : List (String × List Regla) := [
   ("Lote 234: Municipal restante", reglasLote234),
   ("Lote 235: Armas restante", reglasLote235),
   ("Lote 236: Organismo Judicial restante", reglasLote236),
-  ("Lote 237: Banco de Guatemala restante", reglasLote237)
+  ("Lote 237: Banco de Guatemala restante", reglasLote237),
+  ("Lote 238: Umbrales de entrada en vigor", reglasLote238),
+  ("Lote 239: Antejuicio y régimen financiero", reglasLote239),
+  ("Lote 240: Protección familiar y desarrollo", reglasLote240),
+  ("Lote 241: Escalas y supuestos penales", reglasLote241),
+  ("Lote 242: Reformas y artículos afectados", reglasLote242),
+  ("Lote 243: Derogaciones y transición", reglasLote243),
+  ("Lote 244: Reglamento de Tránsito I", reglasLote244),
+  ("Lote 245: Reglamento de Tránsito II", reglasLote245),
+  ("Lote 246: Reglamento de Tránsito III", reglasLote246),
+  ("Lote 247: Almacenes Generales de Depósito", reglasLote247),
+  ("Lote 248: Canteras", reglasLote248),
+  ("Lote 249: Vacunación", reglasLote249),
+  ("Lote 250: Parcelamientos urbanos", reglasLote250),
+  ("Lote 251: Registro Nacional Forestal", reglasLote251),
+  ("Lote 252: Áreas de reserva", reglasLote252),
+  ("Lote 253: Caza", reglasLote253)
 ]
 
 end Guatemala

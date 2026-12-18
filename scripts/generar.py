@@ -6,6 +6,7 @@ import json
 import re
 from pathlib import Path
 from controles import extraer, modulos_controles
+from formalizar import modulos_formalizacion
 
 RAIZ = Path(__file__).resolve().parents[1]
 # Nombres públicos estables, independientes del orden del índice.
@@ -163,7 +164,7 @@ def extraer_refs(modulo, ident, texto, linea):
                f".{variante(nombre)}, {int(m[1])}, {sufijo}⟩")
 
 
-def convertir(carpeta, modulo, refs, avisos, controles):
+def convertir(carpeta, modulo, refs, avisos, controles, textos):
     ruta = RAIZ / "leyes" / carpeta
     indice = leer(ruta / "index.md")
     archivos = re.findall(r"^### \[(.+?\.md)\]", indice, re.M)
@@ -218,6 +219,7 @@ def convertir(carpeta, modulo, refs, avisos, controles):
             elif re.fullmatch(r"(?:[^.]+\. )?Suprimido\.?", cuerpo, re.I):
                 marca = "suprimido"
             linea = s.count("\n", 0, m.start()) + 1
+            textos[f"{rel}#L{linea}"] = (f"{modulo}.{ident}", s[m.start():fin])
             if marca == "sinVerificar" and ordinal == 1 and not trans:
                 controles.extend(extraer(modulo, ident, s[m.start():fin], linea))
             refs.extend(extraer_refs(modulo, ident, s[m.start():fin], linea))
@@ -279,12 +281,13 @@ def generar():
     cat = [cab] + ["import Guatemala.Textos." + m for m in LEYES.values()]
     cat += ["", "namespace Guatemala", "", "def catalogo : List Entrada := ["]
     entradas, refs, controles = [], [], []
+    textos = {}
     for carpeta in carpetas:
         modulo = LEYES[carpeta]
         info = leer(raiz / carpeta / "index.md")
-        avisos = [l.removeprefix("> ") for l in info.splitlines()
-                  if l.startswith(("> ", "Fuente: copia secundaria"))]
-        contenido = convertir(carpeta, modulo, refs, avisos, controles)
+        avisos = [linea.removeprefix("> ") for linea in info.splitlines()
+                  if linea.startswith(("> ", "Fuente: copia secundaria"))]
+        contenido = convertir(carpeta, modulo, refs, avisos, controles, textos)
         yield base / "Textos" / (modulo + ".lean"), contenido
         titulo = info.splitlines()[0].removeprefix("# ")
         n = contenido.count(" : Articulo :=")
@@ -302,6 +305,7 @@ def generar():
                "", "end Guatemala", ""]
     yield base / "Referencias.lean", "\n".join(salida)
     yield from modulos_controles(base, controles, cadena)
+    yield from modulos_formalizacion(base, textos, cadena)
 
 
 def main():
@@ -316,7 +320,7 @@ def main():
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_text(contenido, encoding="utf-8", newline="\n")
     n = sum(t.count(" : Articulo :=") for t in modulos.values())
-    print(f"{len(LEYES)} entradas, {n} encabezados, {len(modulos)} módulos")
+    print(f"{len(LEYES)} entradas, {n} encabezados, {sum(p.suffix == '.lean' for p in modulos)} módulos")
 
 
 if __name__ == "__main__":

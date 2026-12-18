@@ -2,6 +2,10 @@ import Guatemala
 
 open Guatemala Guatemala.Auditoria
 
+#print axioms Formalizacion.bloqueo_absoluto
+#print axioms Formalizacion.sin_aceptar
+#print axioms Formalizacion.historico_aislado
+#print axioms Formalizacion.conclusion_con_regla
 #print axioms evidencia_local
 #print axioms sin_apoyo
 #print axioms Electoral.coinciden_con_total_par
@@ -45,6 +49,32 @@ private def etiqueta : Resultado → String
 
 private def lugar (a : Articulo) : String := s!"{a.fuente.archivo}#L{a.linea}"
 
+/-- Una fila por cita, sin fusionar sufijos, repeticiones o transitorios.
+    Las alertas textuales sirven para priorizar el cotejo, sin decidir vigencia. -/
+private def detalleArticulos : String := Id.run do
+  let mut cantidades : Std.HashMap Cita Nat := {}
+  for r in reglas do
+    let k := r.origen.cita
+    cantidades := cantidades.insert k (cantidades.getD k 0 + 1)
+  let mut filas := #["origen\tencabezado\treglas\tcontroles\testado\talertas"]
+  for a in articulos do
+    let n := cantidades.getD a.cita 0
+    let m := (Logica.controlesDe a.cita).length
+    let estado := if n > 0 then "con regla"
+      else if a.marca == .suprimido then "suprimido"
+      else if a.marca == .derogado then "derogado"
+      else if a.cita.ley == .penal1889 then "histórico 1889"
+      else if m > 0 then "solo candidato"
+      else "sin regla ni candidato"
+    let rotulo := ((a.texto.splitOn "\n").headD "").drop 7
+    let t := a.texto.toLower
+    let marcas := ["derogad", "inconstitucional", "se suprime", "suspendido provisionalmente"].filter
+      (fun s => t.contains s)
+    let avisos := String.intercalate " | " (marcas ++ indiciosTexto a)
+    let avisos := if avisos.isEmpty then "—" else avisos
+    filas := filas.push s!"{lugar a}\t{rotulo.toString.replace "\t" " "}\t{n}\t{m}\t{estado}\t{avisos}"
+  return String.intercalate "\n" filas.toList ++ "\n"
+
 private def informe : IO String := do
   let mut filas := #["origen\tliteral\tdestino\tresultado\tcoincidencias"]
   for r in referencias do
@@ -58,7 +88,7 @@ private def informe : IO String := do
   return String.intercalate "\n" filas.toList ++ "\n"
 
 private def resumen : String := Id.run do
-  let mut filas := #["carpeta\tmódulo\tarchivos\tencabezados\tcon_reglas\treglas\tremisiones\tcopia_lexifina\tincorporados_lexifina\tcon_controles\tcláusulas\trangos\tcon_ambos\tunión\tsin_modelo"]
+  let mut filas := #["carpeta\tmódulo\tarchivos\tencabezados\tcon_reglas\treglas\tremisiones\tcopia_lexifina\tincorporados_lexifina\tcon_controles\tcláusulas\trangos\tcon_ambos\tunión\tsin_regla_ni_control\thipotesis\tbloqueos\tsin_ficha_ni_regla"]
   for e in catalogo do
     let rs := reglas.filter (·.origen.cita.ley == e.ley)
     let citas := Std.HashSet.ofList (rs.map (·.origen.cita))
@@ -71,8 +101,10 @@ private def resumen : String := Id.run do
     let ids := Std.HashSet.ofList (cs.map (·.origen.cita))
     let ambos := (ids.toList.filter citas.contains).length
     let total := n + ids.size - ambos
+    let fs := (e.documentos.flatMap Documento.articulos).filterMap (Formalizacion.buscar ·.cita)
+    let bloqueos := (fs.filter (·.bloqueada)).length
     let rangos := (cs.filter (·.esRango)).length
-    filas := filas.push s!"{e.carpeta}\t{repr e.ley}\t{e.documentos.length}\t{e.encabezados}\t{n}\t{rs.length}\t{m}\t{copia}\t{agregados}\t{ids.size}\t{cs.length-rangos}\t{rangos}\t{ambos}\t{total}\t{e.encabezados-total}"
+    filas := filas.push s!"{e.carpeta}\t{repr e.ley}\t{e.documentos.length}\t{e.encabezados}\t{n}\t{rs.length}\t{m}\t{copia}\t{agregados}\t{ids.size}\t{cs.length-rangos}\t{rangos}\t{ambos}\t{total}\t{e.encabezados-total}\t{fs.length-bloqueos}\t{bloqueos}\t{e.encabezados-n-fs.length}"
   return String.intercalate "\n" filas.toList ++ "\n"
 
 def main (args : List String) : IO Unit := do
@@ -86,12 +118,14 @@ def main (args : List String) : IO Unit := do
   let fichas ← tablaHallazgos Vigencia.corte
   let exportar := args == ["--exportar"]
   if exportar then IO.FS.createDirAll "datos"
-  for (ruta, valor) in [("datos/cobertura.tsv", resumen), ("datos/remisiones.tsv", tabla),
+  for (ruta, valor) in [("datos/cobertura.tsv", resumen), ("datos/articulos.tsv", detalleArticulos),
+      ("datos/formalizaciones.tsv", Formalizacion.tabla), ("datos/remisiones.tsv", tabla),
       ("datos/vigencia.tsv", cambios), ("datos/hallazgos.tsv", fichas),
       ("datos/alertas-texto.tsv", tablaTexto reglas), ("datos/controles.tsv", Logica.tablaControles)] do
     if exportar then IO.FS.writeFile ruta valor
     else if (← IO.FS.readFile ruta).replace "\r\n" "\n" != valor then
       throw <| IO.userError s!"Desactualizado {ruta}. Regenerar con --exportar."
+  IO.println s!"{Formalizacion.fichas.length} fichas complementarias, {Formalizacion.reglasHipoteticas.length} reglas hipotéticas."
   let estados := referencias.map revisar
   IO.println s!"{hallazgos.length} fichas y {Vigencia.registro.length} controles de vigencia."
   for t in [Resultado.unico, .sinEncabezado, .variasCoincidencias, .destinoMarcado] do

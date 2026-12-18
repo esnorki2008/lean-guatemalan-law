@@ -1,0 +1,62 @@
+import Guatemala.Textos.TransitoCompilado
+
+namespace Guatemala
+
+/- Lote 245. Reglamento de Tránsito, copia compilada. Peatones, transporte, señales y velocidad.
+   Se conservan los identificadores documentales del catálogo. -/
+def reglasLote245 : List Regla := [
+  ⟨TransitoCompilado.art58, [.hecho "peatonQueCruzaEnAreaConPasoSenalizado"], .obliga, "usarPasoPeatonalSenalizado"⟩,
+  ⟨TransitoCompilado.art59, [.hecho "peatonEnViaSinEspacioPeatonal", .hecho "circulacionPrudenteSinEntorpecer", .negativo "autopistaOViaRapida"], .permite, "caminarPorArcenEnSentidoContrarioAlTransito"⟩,
+  ⟨TransitoCompilado.art60, [.hecho "peatonConObjetoVoluminoso", .hecho "adoptaPrecauciones", .negativo "autopistaOViaRapida"], .permite, "caminarPorArcenDerecho"⟩,
+  ⟨TransitoCompilado.art61, [.hecho "peatonEnPasoDeCebraSenalizado"], .derecho, "prioridadDePaso"⟩,
+  ⟨TransitoCompilado.art62, [.hecho "ciclistaQueUsaraEspacioPeatonal"], .obliga, "desmontarParaUsarAcera"⟩,
+  ⟨TransitoCompilado.art63, [.hecho "escolarEnZonaYHorarioEscolares"], .derecho, "prioridadDePaso"⟩,
+  ⟨TransitoCompilado.art64, [.hecho "peatonEnAutopistaOViaRapida", .negativo "excepcionDeServicioIndispensable"], .prohibe, "transitarPorCalzadaOArcen"⟩,
+  ⟨TransitoCompilado.art65, [.hecho "ciclista"], .obliga, "obedecerIndicacionesDeAgentesDeTransito"⟩,
+  ⟨TransitoCompilado.art66, [.hecho "conductorAutomotorAnteCiclista", .negativo "prioridadDelPeaton"], .obliga, "cederPasoACiclista"⟩,
+  ⟨TransitoCompilado.art67, [.hecho "ciclistaEnViaSinFranjaNiCarrilCiclista"], .obliga, "circularAlBordeDerechoConTransitoMixto"⟩,
+  ⟨TransitoCompilado.art68, [.hecho "conductorTransporteColectivo"], .prohibe, "paradasYArranquesBruscos"⟩,
+  ⟨TransitoCompilado.art69, [.hecho "conductorTransporteColectivo"], .prohibe, "transportarMasPersonasQueLasAutorizadasEnDocumentos"⟩,
+  ⟨TransitoCompilado.art70, [.hecho "transporteColectivoDePersonas"], .obliga, "exhibirIdentificacionVigenteDelConductorYTelefonoDeReclamos"⟩,
+  ⟨TransitoCompilado.art71, [.hecho "transportePublico", .hecho "hayCarrilHabilitadoParaTransportePublico"], .obliga, "circularPorCarrilExclusivoOPrioritarioHabilitado"⟩,
+  ⟨TransitoCompilado.art72, [.hecho "ascensoODescensoEnTransportePublicoOEscolar"], .requiere, "paradaEstablecidaParaElEfecto"⟩,
+  ⟨TransitoCompilado.art73, [.hecho "unidadQueLlegaPrimero", .hecho "paradaCongestionadaDeTransportePublico"], .derecho, "prioridadParaParar"⟩,
+  ⟨TransitoCompilado.art74, [.hecho "taxi", .hecho "precaucionesDebidas", .hecho "cumpleNormasYSenales", .maximo "segundosDeAscensoODescenso" 119], .permite, "pararParaTomarODejarPasajero"⟩,
+  ⟨TransitoCompilado.art75, [.hecho "conductorTransporteDeCarga"], .prohibe, "paradasYArranquesBruscos"⟩,
+  ⟨TransitoCompilado.art76, [.hecho "transporteDeCarga", .hecho "hayCarrilHabilitadoParaCarga"], .obliga, "circularPorCarrilExclusivoOPrioritarioHabilitado"⟩,
+  ⟨TransitoCompilado.art77, [.hecho "autoridadDeTransito", .hecho "coordinacionConDireccionGeneralTransporteExtraurbano", .hecho "condicionesReglamentariasDeRestriccion"], .permite, "restringirHorariosYRutasDeCargaYDescarga"⟩,
+  ⟨TransitoCompilado.art78, [.hecho "cargaODescargaDeMercancias", .negativo "inexcusableEnViaPublica"], .obliga, "realizarFueraDeViaPublica"⟩,
+  ⟨TransitoCompilado.art79, [.hecho "bicicletaEspecialmenteAcondicionada", .hecho "cumpleCapituloDeCargaYReglasDeCirculacion"], .permite, "transportarCarga"⟩,
+  ⟨TransitoCompilado.art80, [.hecho "senalizacionVial"], .afirma, "finalidadDeAdvertirEInformarAUsuariosDeVia"⟩,
+  ⟨TransitoCompilado.art81, [.hecho "usuarioViaPublica", .hecho "senalAplicableSinOtraPrioritaria"], .obliga, "obedecerSenalDeObligacionOProhibicion"⟩,
+  ⟨TransitoCompilado.art82, [.hecho "conflictoEntreOrdenDeAgenteYSemaforo"], .afirma, "prevaleceOrdenDelAgente"⟩,
+  ⟨TransitoCompilado.art82, [.hecho "conflictoEntreSenalVerticalYHorizontal"], .afirma, "prevaleceSenalVertical"⟩,
+  ⟨TransitoCompilado.art84, [.hecho "municipalidadQueAdministraTransito"], .obliga, "fabricarInstalarYConservarSenalesReglamentarias"⟩,
+  ⟨TransitoCompilado.art85, [.hecho "obraQueDificultaCirculacion"], .obliga, "senalizarDiaYNocheYBalizarConLuzDeNoche"⟩,
+  ⟨TransitoCompilado.art86, [.hecho "autoridadCompetenteDeTransito", .hecho "senalQuePerdioSuObjeto"], .obliga, "retirarOSustituirInmediatamenteSenal"⟩,
+  ⟨TransitoCompilado.art87, [.hecho "viaPublicaOPropiedadPrivada"], .prohibe, "instalarPublicidadQueImiteSenalesDeTransito"⟩,
+  ⟨TransitoCompilado.art88, [.negativo "autoridadCorrespondiente"], .prohibe, "retirarAlterarDanarUOcultarSenalDeTransito"⟩,
+  ⟨TransitoCompilado.art89, [.hecho "vehiculoEnViaPublica"], .prohibe, "circularConPuertasAbiertas"⟩,
+  ⟨TransitoCompilado.art91, [.hecho "conductorDeAutomotorOMotobicicleta"], .obliga, "usarElementosDeSeguridadDelCapitulo"⟩,
+  ⟨TransitoCompilado.art95, [.hecho "conductorImplicadoEnAccidente", .negativo "lesionSeriaQueExigeAtencionInmediata"], .obliga, "detenerseYEncenderLucesDeEmergencia"⟩,
+  ⟨TransitoCompilado.art96, [.hecho "conductorDeVehiculoQueObstruyeCalzadaPorAveria"], .obliga, "senalizarYAdoptarMedidasParaRetirarObstaculo"⟩,
+  ⟨TransitoCompilado.art98, [.hecho "remolqueDeVehiculoAveriado", .negativo "excepcionDeArrastreParaNoEntorpecer"], .requiere, "gruaOMedioAnalogo"⟩,
+  ⟨TransitoCompilado.art99, [.hecho "jerarquiaDeViasUrbanas"], .afirma, "autopistaPrecedeAViaRapida"⟩,
+  ⟨TransitoCompilado.art100, [.hecho "conductorEnCurvaDeVisibilidadReducida", .negativo "excepcionDeCirculacionPorOtroCarril"], .obliga, "circularPorDerechaCercaDelBordeDerecho"⟩,
+  ⟨TransitoCompilado.art101, [.hecho "viaExtraurbana", .minimo "carrilesPorSentido" 2, .negativo "causaQuePermiteOtroCarril"], .obliga, "circularNormalmentePorCarrilDerecho"⟩,
+  ⟨TransitoCompilado.art102, [.hecho "viaUrbana", .minimo "carrilesPorSentido" 2, .negativo "restriccionDeCarrilEspecial"], .permite, "usarCarrilConvenienteAlDestino"⟩,
+  ⟨TransitoCompilado.art103, [.hecho "carrilEspecialSenalizado", .negativo "vehiculoDesignadoParaEseCarril"], .prohibe, "usarCarrilEspecial"⟩,
+  ⟨TransitoCompilado.art104, [.hecho "calzadaDobleSentidoConDemarcacionReversible"], .afirma, "posibilidadDeCarrilReversibleCentral"⟩,
+  ⟨TransitoCompilado.art106, [.hecho "viaDivididaEnDosCalzadasYDosSentidosPorMediana"], .obliga, "usarCalzadaDerecha"⟩,
+  ⟨TransitoCompilado.art107, [.hecho "carrilAuxiliarParaleloSeparadoPorBordillo"], .afirma, "finalidadDeSepararMovimientosLentosDelTransitoPrincipal"⟩,
+  ⟨TransitoCompilado.art108, [.hecho "isletaEnViaDeDobleSentido", .negativo "ubicadaEnParteDeUnSoloSentido"], .obliga, "pasarPorDerechaDeIsleta"⟩,
+  ⟨TransitoCompilado.art109, [.hecho "conductorEnViaPublica"], .obliga, "respetarLimitesDeVelocidad"⟩,
+  ⟨TransitoCompilado.art110, [.hecho "circunstanciasDeTransitoExigenModeracion"], .obliga, "moderarVelocidadYDetenerseSiEsPreciso"⟩,
+  ⟨TransitoCompilado.art111, [.hecho "autoridadQueFijaLimitesDeVelocidad"], .obliga, "senalizarLimitesEspecificosDelTramo"⟩,
+  ⟨TransitoCompilado.art114, [.hecho "velocidadReducida", .negativo "causaJustificada"], .prohibe, "entorpecerMarchaNormalDeOtroVehiculo"⟩,
+  ⟨TransitoCompilado.art115, [.hecho "reduccionConsiderableDeVelocidad", .negativo "peligroInminente"], .obliga, "comprobarAusenciaDeRiesgoParaOtrosConductores"⟩,
+  ⟨TransitoCompilado.art117, [.hecho "autoridadCompetenteConsideraGeometriaYUsoDeEdificaciones"], .permite, "autorizarAngostamientoDeViaParaReducirVelocidad"⟩,
+  ⟨TransitoCompilado.art118, [.hecho "interesadoEnInstalarReductorDeVelocidadEnViaPublica"], .requiere, "solicitudAnteAutoridadCorrespondiente"⟩
+]
+
+end Guatemala

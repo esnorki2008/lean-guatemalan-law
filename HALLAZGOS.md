@@ -2,11 +2,11 @@
 
 ## Remisiones entre artículos
 
-[La tabla completa](datos/remisiones.tsv) registra 675 menciones singulares con un destino identificable por los patrones del [generador](scripts/generar.py). Lean verifica que el literal está en la línea del artículo de origen y clasifica sus posibles destinos.
+[La tabla completa](datos/remisiones.tsv) registra 677 menciones singulares con un destino identificable por los patrones del [generador](scripts/generar.py). Lean verifica que el literal está en la línea del artículo de origen y clasifica sus posibles destinos.
 
 | Resultado | Menciones | Interpretación |
 |---|---:|---|
-| Único sin marca | 652 | Un encabezado coincide. Queda por verificar su vigencia y sentido. |
+| Único sin marca | 654 | Un encabezado coincide. Queda por verificar su vigencia y sentido. |
 | Sin encabezado | 13 | Revisar numeración, transcripción, edición y cuerpo legal citado. |
 | Varias coincidencias | 10 | La sección o la aparición concreta requiere desambiguación. |
 | Destino marcado | 0 | Ninguna coincidencia única tenía una marca reconocida de derogación o supresión. |

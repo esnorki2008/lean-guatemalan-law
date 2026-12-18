@@ -14,6 +14,36 @@ Una ficha documenta una pregunta, sus supuestos, una demostración y una propues
 
 [Las fichas completas](datos/hallazgos.tsv) contienen normativa con archivo y línea, teorema, supuestos, control temporal, antecedentes, entidades por función, impacto, propuesta y enlaces. Si falta jurisprudencia, se declara la ausencia. El [registro](Guatemala/Auditoria/Registro.lean) permite buscar por cita con `Auditoria.porNorma Mineria.art20.cita`. Al compilar, cada ficha requiere una prueba de su proposición. La pertinencia jurídica del enunciado requiere revisión humana.
 
+## Cuatro facturas de Morales, Izabal
+
+**¿Qué se pierde al revisar una factura a la vez?** El 15 de agosto de 2012 se emitieron cuatro facturas consecutivas del mismo proveedor para la Municipalidad de Morales en el programa de mejoramiento de la red vial. Las cuatro aparecen en el [informe de la Contraloría General de Cuentas, página impresa 29, programa 13, renglón 262](https://www.contraloria.gob.gt/imagenes/i_docs/DM_012/archivos/parte2/IZABAL/MORALES.pdf#page=38).
+
+| Factura | Importe con IVA |
+|---|---:|
+| 2586 | Q53,270.31 |
+| 2587 | Q61,385.00 |
+| 2588 | Q31,005.00 |
+| 2589 | Q45,260.00 |
+| **Total de la selección** | **Q190,920.31** |
+
+El [criterio de la auditoría, página 30](https://www.contraloria.gob.gt/imagenes/i_docs/DM_012/archivos/parte2/IZABAL/MORALES.pdf#page=39) cita el art. 38 de la Ley de Contrataciones del Estado reformado por el Decreto 27-2009. Para ese ejercicio el importe debía exceder Q90,000 para entrar en el intervalo de cotización. La [copia local del art. 38](leyes/ley-de-contrataciones-del-estado/ley-completa.md#L361) recoge una versión anterior con Q30,000. El ejemplo usa el criterio del informe y expresa el primer valor que lo supera en centavos, 9,000,001. Aplicarlo a otro ejercicio requiere verificar la versión correspondiente.
+
+### Qué se puede reproducir
+
+El [ejemplo de Morales](Guatemala/CasosDocumentados/Morales.lean) mantiene fijos los importes y cambia únicamente el supuesto sobre la necesidad que motivó las compras. Ejecuta `lake build` y después `lake env lean --run Ejemplos.lean`. Busca `COR-01 · Morales` en la salida.
+
+| Supuesto que recibe el [filtro](Guatemala/Auditoria/Corrupcion.lean#L6) | Alerta | Interpretación |
+|---|---|---|
+| Una misma necesidad | `true` | La suma supera el límite y cada factura queda por debajo. Revisar la contratación en conjunto. |
+| Necesidades independientes | `false` | El supuesto excluye agruparlas para este control. |
+| Vínculo desconocido | `false` | Falta examinar solicitudes, planificación y expedientes. La ausencia de alerta deja la cuestión abierta. |
+
+Lean comprueba la suma, las tres salidas y el cambio entre Q90,000.00 y Q90,000.01. La coincidencia de fecha, proveedor y partida orienta la revisión. Para establecer el propósito de eludir el procedimiento se requiere evidencia adicional, como se aprecia en la [Ley de Contrataciones del Estado, art. 81](leyes/ley-de-contrataciones-del-estado/ley-completa.md#L677), y su [Reglamento de 1992, art. 55](leyes/reglamento-de-la-ley-de-contrataciones-del-estado-1992/ley-completa.md#L557), en las versiones históricas consultadas.
+
+### Alcance del hallazgo administrativo
+
+La municipalidad sostuvo que las compras correspondían a distintos eventos y proyectos. La Contraloría mantuvo el hallazgo y consignó sanciones por un total de **Q47,173.80** para el conjunto de operaciones examinado. Ese total abarca más operaciones que las cuatro seleccionadas aquí. El cálculo en Lean ilustra una alerta y deja abierta la responsabilidad individual. [Respuesta, conclusión y sanciones, páginas 31 y 32 del informe](https://www.contraloria.gob.gt/imagenes/i_docs/DM_012/archivos/parte2/IZABAL/MORALES.pdf#page=40).
+
 ## Dos preguntas distintas sobre el texto
 
 `consultar` permite experimentar con lo transcrito. Para una pregunta fechada se usa `Vigencia.consultarEn`. La fecha de corte es un límite de consulta de la edición. Ninguna fuente se considera al día por el mero hecho de estar en el catálogo.

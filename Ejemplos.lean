@@ -17,6 +17,16 @@ def mostrar (etiqueta : String) (e : Evidencia) : IO Unit := do
 
 def main : IO Unit := do
   IO.println s!"{catalogo.length} entradas, {articulos.length} citas, {reglas.length} reglas."
+  IO.println s!"Máximo general · {citar TransitoCompilado.art112.cita}"
+  for v in [90, 91] do
+    let caso : Caso := { hechos := ["autopistaUrbana"]
+                         negativos := ["limiteEspecificoSenalizado", "vehiculoPesadoOConRemolque"]
+                         cantidades := [("velocidadKmH", v)] }
+    match Motor.preguntar reglas .documental caso .afirma .niega "cumpleMaximoGenericoUrbano" with
+    | .error motivo => throw (IO.userError motivo)
+    | .ok r => mostrar s!"Comparación a {v} km/h" r.evidencia
+  if let some f := Formalizacion.buscar OrganismoJudicial.art165.cita then
+    IO.println s!"{citar f.origen.cita} · {repr (f.simular {})} · {f.cotejo}"
   match Motor.preguntar reglas .documental { hechos := ["sociedad anónima"] }
       .afirma .niega "comerciante" with
   | .error motivo => throw (IO.userError motivo)
@@ -34,6 +44,10 @@ def main : IO Unit := do
     IO.println s!"Art. 82 al {d} · {repr res.evidencia.estado} · {repr res.detalle}"
   for h in Auditoria.hallazgos do
     IO.println s!"{h.id} · {h.titulo} · {h.prueba.nombre}"
+  IO.println s!"COR-01 · Morales, 2012 · {Morales.importes.sum} centavos con IVA"
+  IO.println s!"Necesidad común supuesta · alerta = {Morales.alerta (some true)}"
+  IO.println s!"Necesidades independientes supuestas · alerta = {Morales.alerta (some false)}"
+  IO.println s!"Vínculo desconocido · alerta = {Morales.alerta none} · falta información para decidir"
   IO.println s!"{citar ProcesalPenal.art264Bis.cita} · {repr ProcesalPenal.art264Bis.procedencia}"
   IO.println (citar Penal.art274A.cita)
   let jornada : Caso := {

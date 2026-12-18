@@ -45,6 +45,8 @@ def verificarFuentes : IO Unit := do
     comprobar ((buscar r.origen.cita).map (·.texto) == some r.origen.texto &&
       r.origen.marca == .sinVerificar && !r.objeto.isEmpty) s!"Regla {r.objeto}"
   let cubiertos := Std.HashSet.ofList (reglas.map (·.origen.cita))
+  comprobar (lotes.length == 253 && reglas.length == 14268 && cubiertos.size == 10814)
+    "Cambió el inventario. Revisar la cobertura por artículo y por instrumento."
   IO.println s!"{catalogo.length} entradas, {documentos.length} archivos reconstruidos, {ids.length} citas únicas, {reglas.length} reglas sobre {cubiertos.size} artículos."
 
 def verificarConsultas : IO Unit := do
@@ -379,7 +381,10 @@ def verificarMutaciones (rs : List Regla) : IO Unit := do
   for r in rs do
     let prueba := escenarioBase r.condiciones
     let detalle := s!"{r.objeto} · {r.origen.fuente.archivo}#L{r.origen.linea}"
-    comprobar (r.aplica prueba && !r.condiciones.isEmpty) detalle
+    comprobar (r.aplica prueba && apoyos [r] prueba r.modo r.objeto == [r.origen.cita]) detalle
+    comprobar (!({ r with origen := { r.origen with marca := .derogado } } : Regla).aplica prueba &&
+      !({ r with origen := { r.origen with marca := .suprimido } } : Regla).aplica prueba)
+      s!"Una marca debe bloquear la regla {detalle}"
     for c in r.condiciones do
       comprobar (!r.aplica (escenarioBase (r.condiciones.erase c))) s!"Premisa redundante {detalle}"
       let ensayar := fun (x : String) (n : Nat) =>
@@ -391,10 +396,64 @@ def verificarMutaciones (rs : List Regla) : IO Unit := do
         comprobar (ensayar x b && !ensayar x (b+1) && (a == 0 || !ensayar x (a-1))) detalle
       | _ => pure ()
 
-def verificarLote1 : IO Unit := do
+def verificarAmpliacionDeReglas : IO Unit := do
+  let inicio := fun (si no : List String) (d : Nat) =>
+    (consultar reglas {
+      hechos := "inicioAccesoInformacion" :: si
+      negativos := no
+      cantidades := [("diasDesdePublicacionOficialIntegra",d)] }
+      .afirma .niega "umbralInicialAccesoInformacion").estado
+  let excepcion := ["articulo6o68o72"]
+  comprobar (inicio [] [] 180 == .indeterminado && inicio [] excepcion 179 == .adverso &&
+    inicio [] excepcion 180 == .favorable && inicio excepcion [] 0 == .favorable &&
+    inicio excepcion excepcion 0 == .conflicto) "Acceso a la Información Pública, art. 72"
+  let votar := fun (veces meses : Nat) (descartado : Bool) =>
+    consultar reglas {
+      hechos := ["mismaEleccion"]
+      negativos := if descartado then ["modificadorDeEscalaNoModelado"] else []
+      cantidades := [("votosEmitidosPorElMismoVotante",veces), ("mesesPrisionPropuestos",meses)] }
+      .afirma .niega "dentroDeEscalaBasicaPrision"
+  comprobar ((votar 1 12 true).estado == .indeterminado &&
+    (votar 2 12 false).estado == .indeterminado &&
+    (votar 2 11 true).estado == .adverso && (votar 2 12 true).favor == [Penal.art407D.cita] &&
+    (votar 2 60 true).estado == .favorable && (votar 2 61 true).estado == .adverso)
+    "Código Penal, art. 407 D, intervalo en meses"
+  let derogacion := fun (codigo : String) (n : Nat) =>
+    apoyos reglas { hechos := [codigo], cantidades := [("numeroArticuloBase",n)] }
+      .afirma "derogacionExpresa"
+  comprobar (derogacion "destinoCivil" 229 == [Adopciones.art67.cita] &&
+    derogacion "destinoCivil" 251 == [Adopciones.art67.cita] &&
+    (derogacion "destinoCivil" 252).isEmpty && (derogacion "destinoComercio" 229).isEmpty)
+    "Adopciones, art. 67, instrumento y límites"
+  let remate := fun (hechos : List String) =>
+    apoyos reglas {hechos := "bienAdquiridoJudicialOExtrajudicialmenteSinRelacionConSuFuncionamiento" :: hechos}
+      .obliga "ofrecerloEnPublicaSubastaConformeAlReglamento"
+  comprobar ((remate []).isEmpty &&
+    remate ["vencioElBienioDesdeLaAdquisicionSinEnajenacion"] == [BancoGuatemala.trans71.cita])
+    "Banco de Guatemala, art. 71, falta de enajenación en el bienio"
+  let descuento := fun (d : Nat) =>
+    apoyos reglas {
+      hechos := ["pagoMultaDePoliciaDeTransitoNacionalOMunicipal"]
+      cantidades := [("diaHabilSiguienteALaImposicion", d)] }
+      .derecho "descuentoDeUnCuartoDelMontoDeLaMulta"
+  comprobar ((descuento 0).isEmpty && descuento 1 == [TransitoCompilado.art189.cita] &&
+    descuento 5 == [TransitoCompilado.art189.cita] && (descuento 6).isEmpty)
+    "Reglamento de Tránsito, art. 189, días hábiles siguientes"
+  let costa := fun (m : Nat) (ancho : Option Nat) =>
+    apoyos reglas {
+      hechos := ["arrendamientoReservaOceanicaParaViviendaYRecreacion"]
+      cantidades := ("superficieMetrosCuadrados", m) ::
+        ancho.toList.map (fun n => ("anchoSobreCostaMetros", n)) }
+      .afirma "dentroDeLimitesDimensionales"
+  comprobar ((costa 2000 none).isEmpty && costa 2000 (some 80) == [ReservasTerritoriales.art6.cita] &&
+    (costa 2001 (some 80)).isEmpty && (costa 2000 (some 81)).isEmpty)
+    "Reservas territoriales, art. 6, área y ancho simultáneos"
+
+def verificarLotes : IO Unit := do
   for (nombre, rs) in lotes do
     comprobar (!rs.isEmpty && rs.all (fun r => !r.condiciones.isEmpty)) s!"Lote vacío o sin condiciones: {nombre}"
-    verificarMutaciones rs
+  verificarMutaciones (Reformas.exclusion82 :: reglas)
+  IO.println s!"Pruebas de activación, marcas y premisas de {reglas.length} reglas y la versión fechada."
   let abandono := fun (h : Nat) =>
     consultar reglas { hechos := ["vehiculoEnViaPublica"], cantidades := [("horasEnViaPublica", h)] }
       .afirma .niega "vehiculoAbandonado"
@@ -410,20 +469,7 @@ def verificarLote1 : IO Unit := do
 def verificarDesarrollo : IO Unit := do
   comprobar (reglasDesarrollo.length == 403 &&
     (reglasDesarrollo.map (·.origen.cita)).eraseDups.length == 290) "Revisar el lote de desarrollo"
-  for r in reglasDesarrollo do
-    let prueba := escenarioBase r.condiciones
-    let detalle := s!"{r.objeto} · {r.origen.fuente.archivo}#L{r.origen.linea}"
-    comprobar (r.aplica prueba && !r.condiciones.isEmpty) detalle
-    for c in r.condiciones do
-      comprobar (!r.aplica (escenarioBase (r.condiciones.erase c))) s!"Premisa redundante {detalle}"
-      let ensayar := fun (x : String) (n : Nat) =>
-        r.aplica { prueba with cantidades := (x,n) :: prueba.cantidades.filter (·.1 != x) }
-      match c with
-      | .minimo x n => comprobar (n == 0 || !ensayar x (n-1)) detalle
-      | .maximo x n => comprobar (!ensayar x (n+1)) detalle
-      | .intervalo x a b =>
-        comprobar (ensayar x b && !ensayar x (b+1) && (a == 0 || !ensayar x (a-1))) detalle
-      | _ => pure ()
+  comprobar (reglasDesarrollo.all (fun r => !r.condiciones.isEmpty)) "Falta premisa de desarrollo"
   let contrato : Caso := { hechos := ["convenioCrearObligacion", "consentimientoPartes", "pactadoConformeLey"]
                            cantidades := [("partesContrato",2)] }
   let civil := fun c => Motor.preguntar reglas .documental c .obliga .exime "cumplirLoConvenido"
@@ -472,7 +518,7 @@ def verificarDesarrollo : IO Unit := do
   comprobar ((apoyos reglas heredero .afirma "extincionPersecucionPenal").isEmpty &&
     apoyos reglas heredero .permite "continuarAccionPorHerederosOSucesores" == [ProcesalPenal.art32.cita])
     "Revisar la continuación de la acción iniciada por el ofendido"
-  IO.println s!"{reglasDesarrollo.length} reglas verificadas con mutaciones de premisas y límites."
+
 
 open Guatemala.Logica in
 def verificarControles : IO Unit := do
@@ -510,9 +556,149 @@ def verificarControles : IO Unit := do
     "Comprobar la salvedad textual antes de evaluar la conducta"
   IO.println s!"{controles.length} controles literales comprobados en {ids.size} artículos."
 
+open Formalizacion in
+def verificarFormalizaciones : IO Unit := do
+  let base := Std.HashSet.ofList (reglas.map (·.origen.cita))
+  let ids := Std.HashSet.ofList (fichas.map (·.origen.cita))
+  let claves := Std.HashSet.ofList (fichas.map (·.clave))
+  comprobar (ids.size == 2199 && fichas.length == ids.size && claves.size == ids.size &&
+    articulos.length == base.size + ids.size) "Cohorte complementaria duplicada o incompleta"
+  for a in articulos do
+    match Formalizacion.buscar a.cita with
+    | none => comprobar (base.contains a.cita) s!"Falta {a.fuente.archivo}#L{a.linea}"
+    | some f =>
+      comprobar (!base.contains a.cita && f.origen.linea == a.linea &&
+        f.origen.fuente.archivo == a.fuente.archivo && f.origen.texto == a.texto) f.nombre
+  for f in fichas do
+    let tag := f.nombre
+    comprobar (!f.efecto.isEmpty && f.tipo.bloqueo == f.bloqueada) tag
+    if f.origen.cita.ley == .penal1889 then
+      comprobar (f.historia == "historico1889") tag
+    if f.bloqueada then
+      comprobar (f.reglas.isEmpty && f.simular (escenarioBase f.premisas) == .bloqueo f.tipo) tag
+      continue
+    comprobar (!f.sujeto.isEmpty && !f.reglas.isEmpty && f.simular {} == .insuficiente &&
+      (f.tipo == .limite) == !f.unidad.isEmpty) tag
+    for r in f.reglas do
+      let c := escenarioBase r.condiciones
+      comprobar (r.origen.cita == f.origen.cita && (f.reglas.filter (Regla.aplica c)).length == 1 &&
+        f.simular c == .conclusion r.modo f.objeto) tag
+      comprobar (f.simular { c with lecturas := c.lecturas.erase f.clave } == .insuficiente &&
+        f.simular { c with negativos := f.sujeto :: c.negativos } == .conflicto) tag
+      if !f.historia.isEmpty then
+        comprobar (f.simular { c with lecturas := [f.clave] } == .insuficiente) tag
+      if !f.excepcion.isEmpty then
+        comprobar (f.simular { c with negativos := [] } == .insuficiente &&
+          f.simular { c with hechos := f.excepcion :: c.hechos, negativos := [] } == .excepcion &&
+          f.simular { c with hechos := f.excepcion :: c.hechos } == .conflicto) tag
+    if f.tipo == .limite then
+      let c := escenarioBase f.premisas
+      let evaluar := fun n => f.simular { c with cantidades := [(f.unidad,n)] }
+      comprobar (evaluar f.inferior == .conclusion .afirma f.objeto &&
+        (f.inferior == 0 || evaluar (f.inferior-1) == .conclusion .niega f.objeto) &&
+        f.simular { c with cantidades := [("otra",f.inferior)] } == .insuficiente &&
+        f.simular { c with cantidades := [(f.unidad,0),(f.unidad,1)] } == .conflicto) tag
+      if let some b := f.superior then
+        comprobar (evaluar b == .conclusion .afirma f.objeto &&
+          evaluar (b+1) == .conclusion .niega f.objeto) tag
+  verificarMutaciones reglasHipoteticas
+  let obtener : Articulo → IO Ficha := fun a =>
+    match Formalizacion.buscar a.cita with
+    | none => throw (IO.userError "Sin ficha")
+    | some f => pure f
+  let amnistia ← obtener Penal1889.art106
+  comprobar (amnistia.sujeto == "amnistía" && amnistia.efecto.contains "extinción") amnistia.nombre
+  for (a,clave) in [(Civil.art407,"historicoRegistroCivil"),
+                     (ActualizacionTributaria.art133,"historicoAduanas2012"),
+                     (ProcesalPenal.art530,"historicoDefensaPenal")] do
+    let f ← obtener a
+    comprobar (f.historia == clave && (reglasDe a.cita).isEmpty) f.nombre
+  let derogado ← obtener OrganismoLegislativo.art134
+  comprobar (derogado.tipo == .derogado) derogado.nombre
+  for a in [OrganismoJudicial.art165, ReservasTerritoriales.art19, ReglamentoPresupuesto.trans93] do
+    let f ← obtener a
+    comprobar (f.tipo == .incompleto) f.nombre
+  IO.println s!"{ids.size} fichas, {(fichas.filter (·.bloqueada)).length} bloqueos, {reglasHipoteticas.length} reglas hipotéticas comprobadas."
+
+def verificarRevision : IO Unit := do
+  let ids := Std.HashSet.ofList (reglasRevisadas.map (·.origen.cita))
+  comprobar (ids.size == 525 && reglasRevisadas.length == 1192 &&
+    reglasRevisadas.all (fun r => !r.condiciones.isEmpty &&
+      !Motor.enlaces.contains r.objeto &&
+      r.condiciones.all (fun c => match c with
+        | .lectura _ => false
+        | _ => true))) "Cambió la selección documental"
+  for r in reglasRevisadas do
+    let c := escenarioBase r.condiciones
+    comprobar (!r.aplica {} && (Formalizacion.buscar r.origen.cita).isNone &&
+      !Vigencia.admitir Vigencia.corte r) r.objeto
+    let _ ← exigir (Motor.validar c)
+    let _ ← exigir (Motor.clave .objeto r.objeto)
+  let plazo := fun (a : Articulo) (hs ns : List String) (unidad objeto : String) (n : Nat) =>
+    (consultar (reglasDe a.cita) { hechos := hs, negativos := ns, cantidades := [(unidad,n)] }
+      .afirma .niega objeto).estado
+  let grave := "faltaGraveCarreraJudicial"
+  let gravisima := "faltaGravisimaCarreraJudicial"
+  for (falta,otra,n) in [(grave,gravisima,20),(gravisima,grave,90)] do
+    let caso := plazo CarreraJudicial.art45 ["suspensionSinGoceJuezOMagistrado",falta]
+    let objeto := "cumpleMaximoDiasSuspensionJudicial" ++ toString n
+    let limite := caso [otra] "diasSuspensionJudicial" objeto
+    comprobar (limite n == .favorable && limite (n+1) == .adverso &&
+      caso [] "diasSuspensionJudicial" objeto n == .indeterminado &&
+      caso [otra] "horasSuspensionJudicial" objeto n == .indeterminado) falta
+  let reglamento := fun hs => plazo Probidad.trans31 hs [] "diasDesdeVigenciaProbidad"
+    "cumpleMaximoDiasDesdeVigenciaProbidad45"
+  comprobar (reglamento ["emisionReglamentoProbidad"] 45 == .favorable &&
+    reglamento ["emisionReglamentoProbidad"] 46 == .adverso &&
+    reglamento ["declaracionJuradaPatrimonial"] 45 == .indeterminado)
+    "Probidad, art. 31, el término solo corresponde al reglamento"
+  let tope := fun (via : String) (pesado : Bool) (vel : Nat) =>
+    let c : Caso := { hechos := [via] ++ (if pesado then ["vehiculoPesadoOConRemolque"] else []),
+                       negativos := ["limiteEspecificoSenalizado"] ++
+                         (if pesado then [] else ["vehiculoPesadoOConRemolque"]),
+                       cantidades := [("velocidadKmH",vel)] }
+    (consultar (reglasDe TransitoCompilado.art112.cita) c .afirma .niega
+      "cumpleMaximoGenericoUrbano").estado
+  for (via,n) in [("autopistaUrbana",90),("viaRapidaUrbana",80),("arteriaPrincipalUrbana",60),
+                  ("arteriaSecundariaUrbana",50),("caminoOViaLocalUrbana",40),
+                  ("viaResidencialControladaOZonaEscolarUrbana",30)] do
+    for pesado in [false,true] do
+      let v := if pesado then n-10 else n
+      comprobar (tope via pesado v == .favorable && tope via pesado (v+1) == .adverso) via
+  let c : Caso := { hechos := ["autopistaUrbana"], cantidades := [("velocidadKmH",90)],
+                    negativos := ["vehiculoPesadoOConRemolque"] }
+  let general := fun (caso : Caso) => (consultar reglas caso .afirma .niega "cumpleMaximoGenericoUrbano").estado
+  comprobar (general c == .indeterminado &&
+    general { c with hechos := "limiteEspecificoSenalizado" :: c.hechos } == .indeterminado &&
+    general { c with negativos := ["limiteEspecificoSenalizado"] } == .indeterminado)
+    "Reglamento de Tránsito, arts. 111 y 112, señalización y clase de vehículo"
+  let laboral := fun (h : Nat) (ns : List String) =>
+    apoyos reglas {
+      hechos := ["tribunalConciliacion"], negativos := ns,
+      cantidades := [("horasDesdeNoAceptacion",h)] } .permite "repetirProcedimientoTrabajo385"
+  let ns := ["recomendacionesAceptadas","procedimiento385YaRepetido"]
+  comprobar (laboral 48 ns == [Trabajo.art387.cita] && (laboral 49 ns).isEmpty &&
+    (laboral 48 ["recomendacionesAceptadas"]).isEmpty &&
+    (laboral 48 ["procedimiento385YaRepetido"]).isEmpty) "Trabajo, art. 387, única repetición"
+  let cierre ← exigir (Motor.preguntar reglas .documental
+    { hechos := ["tribunalConciliacion","procedimiento385YaRepetido"], negativos := ["exitoRepeticion385"] }
+    .obliga .exime "concluirDefinitivamenteIntervencionConciliatoria")
+  comprobar (cierre.evidencia.favor == [Trabajo.art387.cita]) "Trabajo, art. 387, cierre"
+  comprobar ((reglasDe Trabajo.art381.cita).length == 3 &&
+    (reglasDe ProcesalCivilMercantil.art499.cita).isEmpty &&
+    (reglasDe TransitoCompilado.art48.cita).isEmpty) "Reservas documentales"
+  let principios := reglasDe AccesoInformacion.art3.cita
+  comprobar (principios.length > 1 && principios.all (fun r => r.modo == .afirma &&
+    r.aplica { hechos := ["principiosLeyAccesoInformacion"] }))
+    "Acceso a la Información, art. 3, lista de principios"
+  IO.println s!"{reglasRevisadas.length} reglas revisadas en {ids.size} artículos del motor documental."
+
 def main : IO Unit := do
+  verificarRevision
+  verificarFormalizaciones
   verificarDesarrollo
-  verificarLote1
+  verificarLotes
+  verificarAmpliacionDeReglas
   verificarControles
   verificarMotor
   verificarVigencia

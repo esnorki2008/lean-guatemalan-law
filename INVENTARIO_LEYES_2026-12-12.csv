@@ -1,0 +1,269 @@
+﻿archivo,tipo,encabezados_articulo,bytes,sha256,comparacion_con_corte_70
+leyes/codigo-civil/00-preambulo.md,texto,0,3398,60807cd49aca5db86b9eb22c81dbf5d4e0639ba4a841315fc61981dabd98b1fe,sin comparacion binaria previa
+leyes/codigo-civil/01-libro-primero-de-las-personas-y-de-la-familia.md,texto,441,157196,f756bc82fecaffb9bc96a043776f378ac310072315e50ed4096c3cba9be8f499,sin comparacion binaria previa
+leyes/codigo-civil/02-libro-segundo-de-los-bienes-de-la-propiedad-y.md,texto,456,158697,88d2b46d483919f295b184185e0ebc6458181ddf7875feee6add27700270e9fd,sin comparacion binaria previa
+leyes/codigo-civil/03-libro-tercero-de-la-sucesion-hereditaria.md,texto,207,54920,4d9386c8e40baea22406501aac2e75f0a8cfc35ebedd112e73bfc36fc4b3b81c,sin comparacion binaria previa
+leyes/codigo-civil/04-libro-cuarto-del-registro-de-la-propiedad.md,texto,127,50804,90c56ff53a7c92f69ee3b8a19deaafd862db70fd270a5c488d2426be15c7ce80,sin comparacion binaria previa
+leyes/codigo-civil/05-libro-quinto-del-derecho-de-obligaciones.md,texto,865,241213,5fc78ff0edc76f60c23769cb7ef6b67fe72985b630547adc9ae13d8cab242377,sin comparacion binaria previa
+leyes/codigo-civil/index.md,indice individual,0,172649,976aca6f77f205246e6f771ca8c9d540c88d96498bb5ff5825009d6f28f04f18,sin comparacion binaria previa
+leyes/codigo-de-comercio/00-preambulo.md,texto,5,3120,af70d0e6d662d9029e8499a3c2d5542af2c22b780530682738e96bb1f755186e,sin comparacion binaria previa
+leyes/codigo-de-comercio/01-libro-i.md,texto,313,164391,d550e3837978d39c8c36a83ac70296dba96d2c492daf393288a3551c2757894b,sin comparacion binaria previa
+leyes/codigo-de-comercio/02-libro-ii.md,texto,52,27340,414c5cfa91ec93171ecc93a864d8bef4403c9663df1aae8f0eade68992c98a49,sin comparacion binaria previa
+leyes/codigo-de-comercio/03-libro-iii.md,texto,277,95826,73be9da91f0a935d4f011d03ebfdb642174f6abbfc8e255ef734e7c84efe0634,sin comparacion binaria previa
+leyes/codigo-de-comercio/04-libro-iv.md,texto,367,157917,4763e40c0d9cc2a3d16a2cce0b24fde746153c0312aaa270c3bc39c13e9310dd,sin comparacion binaria previa
+leyes/codigo-de-comercio/index.md,indice individual,0,45301,f4ca4e65882be2b41feef8ca43fce2fd694af80b3b1c703b07995ca110969489,sin comparacion binaria previa
+leyes/codigo-de-migracion/index.md,indice individual,0,11873,c4c095fad32ca86bc6937fd1cbac20b87e02862ccc75120a466aa556f70e66d9,sin comparacion binaria previa
+leyes/codigo-de-migracion/ley-completa.md,texto,242,176633,d3d4ebeaea3062c12ac312ed449b29953f2fa59e5a17b053a00d30906e71d170,sin comparacion binaria previa
+leyes/codigo-de-salud/00-preambulo.md,texto,0,2131,d289c64c97ba678dd9b477f6c7d633ea3b549e56615cc5381d72b24f1e0a8497,sin comparacion binaria previa
+leyes/codigo-de-salud/01-libro-i-disposiciones-generales.md,texto,36,20042,f40c81de90f63ecac4abba09bf0ddd0ce37e738114d5b92268e8bd664ee17979,sin comparacion binaria previa
+leyes/codigo-de-salud/02-libro-ii-de-las-acciones-de-salud.md,texto,179,95603,60dc685d40fb0e0a5ae0fb6cb1f556e277b63211c415dca6a05a335bb678d12f,sin comparacion binaria previa
+leyes/codigo-de-salud/03-libro-iii-infracciones-contra-la-salud-y-sus-sanciones.md,texto,30,44652,3920cda36296b0220b95234a0859ade008620542dfb785975c140f39d3e77bd8,sin comparacion binaria previa
+leyes/codigo-de-salud/index.md,indice individual,0,15409,f859b360188c49f905c0df490605c374e2863b366387a8770e406962cb4d9aa2,sin comparacion binaria previa
+leyes/codigo-de-trabajo/00-preambulo.md,texto,17,12047,dd279ee6cf5df628753810d76a2267ad4cb4f134a8e51a96fb401366a5c41206,sin comparacion binaria previa
+leyes/codigo-de-trabajo/01-titulo-segundo-contratos-y-pactos-de-trabajo.md,texto,70,87536,1ed0facf139be8085fd51fa4cd86d7cc6010fa70af4f6644f6b244000da22253,sin comparacion binaria previa
+leyes/codigo-de-trabajo/02-titulo-tercero-salario-jornadas-y-descansos.md,texto,45,38781,fcfc71ddac8431027399e3e55796e40361fae61f94a8f0e88aaba3e65520ed8c,sin comparacion binaria previa
+leyes/codigo-de-trabajo/03-titulo-cuarto-trabajo-sujeto-a-regimenes-especiales.md,texto,58,37411,9c325ff62033a4afb4c9c2d34fcedc2327922565598f450ab4afd34368dfa457,sin comparacion binaria previa
+leyes/codigo-de-trabajo/04-titulo-quinto.md,texto,8,7197,edc5ffc21c1750e495121d1c197d3691d59b32716af5b60eaae2e7e26052dd2a,sin comparacion binaria previa
+leyes/codigo-de-trabajo/05-titulo-sexto-sindicatos.md,texto,30,32751,91e6724bc28f9b74051a090458a3c5d34ec21ff152c48acf7d0a3c018162906d,sin comparacion binaria previa
+leyes/codigo-de-trabajo/06-titulo-septimo-conflictos-colectivos-de-caracter-econom.md,texto,19,11208,3e0f7e3f172c1ff10c61ff85831b654e3c24866f4fd8725bb59132ab110d5f25,sin comparacion binaria previa
+leyes/codigo-de-trabajo/07-titulo-octavo-prescripciones-sanciones-y-responsabilida.md,texto,16,11079,d8c0d5529f8b49ff4d67c2228c6ddf3cb901f13a33162b575b224e072451ca02,sin comparacion binaria previa
+leyes/codigo-de-trabajo/08-titulo-noveno-organizacion-administrativa-de-trabajo.md,texto,9,12501,797ad6d12d55f9a6c233b78044f6b5ffbe652947ac35bb1aa14eabf4cc3e953a,sin comparacion binaria previa
+leyes/codigo-de-trabajo/09-titulo-decimo-organizacion-de-los-tribunales-de-trabajo.md,texto,38,19751,4216feec5279410252041a7be84d8a7bd25d7a0c09f9807d524ccce57b74d3d6,sin comparacion binaria previa
+leyes/codigo-de-trabajo/10-titulo-undecimo-procedimiento-ordinario.md,texto,51,40118,89ccfbd4139685949434aa893fb596e53c9a57c85c9820f031415fd0943cf50c,sin comparacion binaria previa
+leyes/codigo-de-trabajo/11-titulo-duodecimo-procedimiento-en-la-resolucion-de-los-.md,texto,40,28500,c100fabbc0cb527346ce74b7b9a29b119a27144ac5419925b3baeb6d23127a2e,sin comparacion binaria previa
+leyes/codigo-de-trabajo/12-titulo-decimo-quinto.md,texto,2,2259,10e9fb72ac9360ea78e9769c607dff6e58d3ae87761eece909dc33714b607c0f,sin comparacion binaria previa
+leyes/codigo-de-trabajo/13-titulo-decimo-cuarto.md,texto,9,4381,62e35dce0a089bb29f5d35551261d5f2d359e0f3c0d3353df6692332299b353e,sin comparacion binaria previa
+leyes/codigo-de-trabajo/14-titulo-decimo-sexto.md,texto,1,1988,01bd0f7dbe9415b2bc76196217024b9d2d8a29ec5c8b0decf9b18105ffa23dd2,sin comparacion binaria previa
+leyes/codigo-de-trabajo/15-titulo-decimo-septimo.md,texto,1,1823,78f14f7fc82ee840d2ba390ab794cec58f4ba2d002326b8fa3c8ddf6186dcbd6,sin comparacion binaria previa
+leyes/codigo-de-trabajo/16-titulo-decimo-octavo-disposiciones-finales.md,texto,0,1978,e3467a2f46ebb909e339a6ff53732a15afbb41667fd15ed1b4febe79e1dde278,sin comparacion binaria previa
+leyes/codigo-de-trabajo/index.md,indice individual,0,29351,0d74207d25e5a7160cc6b02e4bb9d3a6ee9a10f54374f0c720accdd0684d0e14,sin comparacion binaria previa
+leyes/codigo-municipal/index.md,indice individual,0,10789,43d6e8e76cdad509dd9483ca11050a2884dae1e3357e617b4e6291edeec5c700,sin comparacion binaria previa
+leyes/codigo-municipal/ley-completa.md,texto,181,150672,873a75e91c0318fe719c03ebaea592dfb3f1ebcfddda7d5fc75d591bebe047bd,sin comparacion binaria previa
+leyes/codigo-penal/00-preambulo.md,texto,0,1125,c2f3d0512bb031741fb1e43963c965bf8e8235cedcabd3ea707412c11d2b75e6,sin comparacion binaria previa
+leyes/codigo-penal/01-libro-primero-parte-general.md,texto,122,62634,6b2b68dd257bbe74a598fce62edbb61654047c353c65ef6c5b717ba1084562eb,sin comparacion binaria previa
+leyes/codigo-penal/02-libro-segundo-parte-especial.md,texto,377,252588,a10e21ce53e6de0260b17cada64552bff206d61bab6b2fdb68df5c0bce06f6c0,sin comparacion binaria previa
+leyes/codigo-penal/03-libro-tercero-de-las-faltas.md,texto,20,21348,b9850707e22748d17b0e83bb19356d9367c4a44358d027aec78353b83a4816d7,sin comparacion binaria previa
+leyes/codigo-penal/index.md,indice individual,0,29458,448525790060aa19cfb560537eb3b67f5b0fd6386addc0bd9e652483874456e7,sin comparacion binaria previa
+leyes/codigo-penal-1889/00-decreto-48-e-informe.md,texto,0,17304,bca600fbfafeb4d86315d06e16bb86cb034af4276a81c6a52a0b216dc2881db0,sin comparacion binaria previa
+leyes/codigo-penal-1889/01-titulo-preliminar.md,texto,10,6602,f0f3c83457e45dafdb8257f76db5ba3e59883a7177c85a1a5d7ff611d82405dd,sin comparacion binaria previa
+leyes/codigo-penal-1889/02-libro-i-disposiciones-generales.md,texto,109,42044,921cc1ccfa21943f457dcbfbffde046525a4743adbcf5531c2ad14223ee1d02a,sin comparacion binaria previa
+leyes/codigo-penal-1889/03-libro-ii-delitos-y-sus-penas.md,texto,317,119287,4f5eda45b1de80f0edaa9ffa134dfc39fef922098a7a7e9b28b6fef38643c1db,sin comparacion binaria previa
+leyes/codigo-penal-1889/04-libro-iii-faltas-y-su-castigo.md,texto,37,19896,a29daf4c9ef772874f3b92f73bf24cc32a36a61bcaf573f97fbbcf4cb923145b,sin comparacion binaria previa
+leyes/codigo-penal-1889/index.md,indice individual,0,41320,2c629eb72f988b9232863b97e7ccb522cb446d873a0a840bd2491fc536d5e930,sin comparacion binaria previa
+leyes/codigo-procesal-civil-y-mercantil/00-preambulo.md,texto,0,1125,c5aa038f3ad9df6ab7a7d51ab9d5a48ecee9cf877ce0fc8d9a97a027149742f5,sin comparacion binaria previa
+leyes/codigo-procesal-civil-y-mercantil/01-libro-primero-disposiciones-generales.md,texto,95,41170,d9095853330d20eeba5ac09426b525947eb442f8f77fd4a06e1f87113dfccdc0,sin comparacion binaria previa
+leyes/codigo-procesal-civil-y-mercantil/02-libro-segundo-procesos-de-conocimiento.md,texto,198,89482,dcf6d2578ff5408e257c5f4ea9022e59fa07841c243ee9a87a5e7f6fa4ff7bba,sin comparacion binaria previa
+leyes/codigo-procesal-civil-y-mercantil/03-libro-tercero-procesos-de-ejecucion.md,texto,107,60083,93ab89c73004753dcdc77dcc19dd2ffa6efb7330d5bd70359f555f74a4a83dda,sin comparacion binaria previa
+leyes/codigo-procesal-civil-y-mercantil/04-libro-cuarto-procesos-especiales.md,texto,115,65785,42aa1ae02418b56a044339283c71f9d27be3c800eefa0351be5ee109a8944e01,sin comparacion binaria previa
+leyes/codigo-procesal-civil-y-mercantil/05-libro-quinto-alternativas-comunes-a-todos-los-procesos.md,texto,80,42213,38afe4fe01af2e07937ec7b833834d4d47991daa91344d34e1ebf2a4c32e393a,sin comparacion binaria previa
+leyes/codigo-procesal-civil-y-mercantil/06-libro-sexto-impugnacion-de-resoluciones-judiciales.md,texto,40,21362,a6b7065038109c34ab03fbc68751953c6a776ed765679f33a05515f3ed8565d0,sin comparacion binaria previa
+leyes/codigo-procesal-civil-y-mercantil/index.md,indice individual,0,33201,bd5a675733be87d9c76990ebf8c7bdb48995e432fc137bdb31bf830c46b8a052,sin comparacion binaria previa
+leyes/codigo-procesal-penal/00-preambulo.md,texto,0,1180,f393a2ffd64e0b0966a524c5e15795c7708119411ce7d12817d37488a189a6d3,sin comparacion binaria previa
+leyes/codigo-procesal-penal/01-libro-primero-disposiciones-generales.md,texto,284,136683,80bb101bd54728ac685aaf702cefd7f840b4ad5884d87ab96e60ee824111cd60,sin comparacion binaria previa
+leyes/codigo-procesal-penal/02-libro-segundo-el-procedimiento-comun.md,texto,113,74222,8995eb3b9805a89f683dcae489c7ab91d58ff92890e8a43d0fa06594a291d81d,sin comparacion binaria previa
+leyes/codigo-procesal-penal/03-libro-tercero-impugnaciones.md,texto,66,30789,c544c8f5780983da2c70210b831d390d5649d4129c7a1cadd7f992081f9f99c6,sin comparacion binaria previa
+leyes/codigo-procesal-penal/04-libro-cuarto-procedimientos-especificos.md,texto,28,17118,c21d2d3436637934667e851e871f1d08ecb5a7e78d06d8ce025ec1c1a2f4fe9c,sin comparacion binaria previa
+leyes/codigo-procesal-penal/05-libro-quinto-ejecucion.md,texto,15,9597,21bd051631ff2b432714dc85ff09660f7311584c5bb38acf4241518a8178e9b0,sin comparacion binaria previa
+leyes/codigo-procesal-penal/06-libro-sexto-costas-e-indemnizaciones.md,texto,49,25113,9d70a946d987c57534ed8695db46849ba215b7855428196b44055b668f7da589,sin comparacion binaria previa
+leyes/codigo-procesal-penal/index.md,indice individual,0,24553,2a244e27c093b5c51959c953e95bcb5825e45f9ea7209ac34717aecd018561ff,sin comparacion binaria previa
+leyes/codigo-tributario/00-preambulo.md,texto,0,1839,a75212068833e2e36cab6cad811d652dc4743e1554c09c5e6e8d171b66c5cfc6,sin comparacion binaria previa
+leyes/codigo-tributario/01-titulo-i-disposiciones-preliminares.md,texto,13,9375,f6489382fe43e520f1e4ed5f99ffb5207682019cdec0a1f8c3058dd33f35105c,sin comparacion binaria previa
+leyes/codigo-tributario/02-titulo-ii-obligacion-tributaria.md,texto,47,60410,222167613cb2f7ad6a410a3fa20cef0eba2a8f2178281d2b0e190197df9ef9fe,sin comparacion binaria previa
+leyes/codigo-tributario/03-titulo-iii-infracciones-y-sanciones.md,texto,26,37212,0dc769589ee2fd347b85ae0f36b71055591be2bee7ab18508b91b301b505a637,sin comparacion binaria previa
+leyes/codigo-tributario/04-titulo-iv-procedimiento-ante-la-administracion-tributar.md,texto,53,88605,e837f88b7ea76d4344afbd6c4cebe8ff6fc6902210cae2265fbdce89b603d72a,sin comparacion binaria previa
+leyes/codigo-tributario/05-titulo-v-de-lo-contencioso-administrativo.md,texto,22,19935,585998f4f7c7798e90362c6ca3c7e68c6d993542627e61f79ed86227423749f3,sin comparacion binaria previa
+leyes/codigo-tributario/06-titulo-final-disposiciones-finales.md,texto,8,4482,37c48c38c1ef529755c298b45e3d652f934ba6c90ee94e7b3aa2d03a744cae1c,sin comparacion binaria previa
+leyes/codigo-tributario/index.md,indice individual,0,12914,299edbd98b0b0004ecfab73a5b38061f0e53f489579eaa0c4b2369ba17edc728,sin comparacion binaria previa
+leyes/constitucion-politica/00-preambulo.md,texto,0,1141,fa24d4a71581d07bf1aa9b33d65ca1926ad27356cfa1f692711490579a37d58d,sin comparacion binaria previa
+leyes/constitucion-politica/01-titulo-i-la-persona-humana-fines-y-deberes-del-estado.md,texto,2,639,df3c202ca7117a5964cb14b8ed9331aca1fddb6a1c36dffc8097f2c8ca59a985,sin comparacion binaria previa
+leyes/constitucion-politica/02-titulo-ii-derechos-humanos.md,texto,137,80163,cf1bd5ed95e61f073fbd501b34ece6102f9887f334668c3210db074ab094112f,sin comparacion binaria previa
+leyes/constitucion-politica/03-titulo-iii-el-estado.md,texto,12,4524,cf2b34622a85827d0625292991215e6a7b92b63159eaccf4c46a893771eefed9,sin comparacion binaria previa
+leyes/constitucion-politica/04-titulo-iv-poder-publico.md,texto,71,49952,cffb7d0bf94dbfb4d2f67a8c5f86151efed2062aaa1e9b1fefb7691f4cb9da1f,sin comparacion binaria previa
+leyes/constitucion-politica/05-titulo-v-estructura-y-organizacion-del-estado.md,texto,40,24339,49add75a0e24988aae4fd8bff81d3c2dad5ebebf26e3a1a72f342274b08885b1,sin comparacion binaria previa
+leyes/constitucion-politica/06-titulo-vi-garantias-constitucionales-y-defensa-del-orden-con.md,texto,14,10120,6971538da0f788c6028465bd2734325287e07bcb06c965dd7b86fb39f420c8af,sin comparacion binaria previa
+leyes/constitucion-politica/07-titulo-vii-reformas-a-la-constitucion.md,texto,5,3363,2ba786366dc0525e951662b4371f7a422e037f4c4bf42bbe5efbd5ec09d109d2,sin comparacion binaria previa
+leyes/constitucion-politica/08-titulo-viii-disposiciones-transitorias-y-finales.md,texto,27,13842,1be6326b0b24b3360e30ef673f3ae46ea401ef7f775ade91cd5c3a107f495cf0,sin comparacion binaria previa
+leyes/constitucion-politica/index.md,indice individual,0,24602,107ad284828ce42786add32cb1ac61f7f6cd338878de12bdaf358bfd0da09f26,sin comparacion binaria previa
+leyes/INDEX.md,indice global,0,121291,5230ae3cee985270f98d6e5c519a79bc73ad45a270b9c7984728f59ab39e2011,mapa actualizado
+leyes/ley-contra-el-femicidio/index.md,indice individual,0,2016,a9a048c324cc742631481fe3e11bf7e8eaa5dc42b81a9a2a437befe2e590785e,sin comparacion binaria previa
+leyes/ley-contra-el-femicidio/ley-completa.md,texto,28,25304,06b7e9a86f7fe781b5a340ab1f408fd2bf6ae31d0f2dea98256519d28f1d081a,sin comparacion binaria previa
+leyes/ley-contra-el-lavado-de-dinero/index.md,indice individual,0,3086,703cb2ee388e4d446091ef38560fa8098cfac7b09b956663c52dc00c1b484b76,sin comparacion binaria previa
+leyes/ley-contra-el-lavado-de-dinero/ley-completa.md,texto,50,32957,be37d11f68870767d05716d10d3dd2ffa74e7922393745eb3de70bef93a2dd36,sin comparacion binaria previa
+leyes/ley-contra-la-corrupcion/index.md,indice individual,0,1193,0f72f924229e4bfd352e80ad50e8673a076af3a0bf3cc0ec96fad84b6f858a28,sin comparacion binaria previa
+leyes/ley-contra-la-corrupcion/ley-completa.md,texto,47,41779,2360af8a6ffd73561c2f1fbe98a164be6031fb9e725c34cfd141ba59abf8657c,sin comparacion binaria previa
+leyes/ley-contra-la-delincuencia-organizada/index.md,indice individual,0,7198,90fc31b5b4e619580f360d68e3b68c3d1127f684662bc33272f45280cf3810d0,sin comparacion binaria previa
+leyes/ley-contra-la-delincuencia-organizada/ley-completa.md,texto,118,92110,5b368b366f11ef14efea9715af566b68b5a8ec6588cba691fac13ce35dea3c97,sin comparacion binaria previa
+leyes/ley-contra-la-narcoactividad/index.md,indice individual,0,3905,92ba03716edbfe3f4857e3b77869b21f96a73512f658f2053457c5aed5b650c0,sin comparacion binaria previa
+leyes/ley-contra-la-narcoactividad/ley-completa.md,texto,80,66079,1a0f7b747b80b81289be37e4b3d54fd99e4220aaec1f52dda89131b09e012252,sin comparacion binaria previa
+leyes/ley-contra-la-violencia-intrafamiliar/index.md,indice individual,0,1000,bf1249d9af3bfd6fc042ec145ca19c997c4bfc2c573898fb19a0660c65ad7def,sin comparacion binaria previa
+leyes/ley-contra-la-violencia-intrafamiliar/ley-completa.md,texto,14,15742,3cd3372ee19eeece2137119e98c632bfd220071c2f3439eab39a6abe1a25363c,sin comparacion binaria previa
+leyes/ley-contra-la-violencia-sexual-explotacion-y-trata/index.md,indice individual,0,4995,c25e4020b03417e21d20290278d9b03628ceb923d463fcfd022b6a2bedcef621,sin comparacion binaria previa
+leyes/ley-contra-la-violencia-sexual-explotacion-y-trata/ley-completa.md,texto,70,51126,73beff8bbe6ae9546281cc183b4dedf5464ec33eb97c4301c1758f2c76077c59,sin comparacion binaria previa
+leyes/ley-de-acceso-a-la-informacion-publica/index.md,indice individual,0,4536,cdf707762e98fc8e89c121916007ee985b53d3d37c913b655342bc3ba08d8bc7,sin comparacion binaria previa
+leyes/ley-de-acceso-a-la-informacion-publica/ley-completa.md,texto,72,57625,d2c51bf0d373cbefe04a8779eff5b9768b9177198630faab839124f5e58a135a,sin comparacion binaria previa
+leyes/ley-de-aceptacion-de-cargos/index.md,indice individual,0,2054,012fae465147ed2531130e00616f2bb378922defc45137370e2f467488b253f4,sin comparacion binaria previa
+leyes/ley-de-aceptacion-de-cargos/ley-completa.md,texto,15,17695,eae312d60517a580e6fa4ca3f2e438ad7a841135bb559d59327c7849365cedc5,sin comparacion binaria previa
+leyes/ley-de-actualizacion-tributaria/00-preambulo.md,texto,0,2326,4e06722847d62deb0eb4811e63d8aa68718aa360737081eaad62b52467e6a793,sin comparacion binaria previa
+leyes/ley-de-actualizacion-tributaria/01-libro-i-impuesto-sobre-la-renta.md,texto,107,139428,c06af3b61f7bfad178518b2641ed0682fb3c9373209e065cc59d6f6ddbc76127,sin comparacion binaria previa
+leyes/ley-de-actualizacion-tributaria/02-libro-ii-impuesto-especifico-a-la-primera-matricula-de-.md,texto,11,12974,154350ca81ec6db85d6be5f30b7c196f772de53943de0b8d65e3176ec7daeb08,sin comparacion binaria previa
+leyes/ley-de-actualizacion-tributaria/03-libro-iii-ley-aduanera-nacional.md,texto,31,52604,1631459779799cd5559b1c444d088f457cbba877f4cdd7416d3ba23a92f99998,sin comparacion binaria previa
+leyes/ley-de-actualizacion-tributaria/04-libro-iv-reformas-al-decreto-numero-27-92-del-congreso-.md,texto,9,18353,52eaffad93f09c94fe7004b7a24934b70f5d43a3745e841cfd36a8815427c353,sin comparacion binaria previa
+leyes/ley-de-actualizacion-tributaria/05-libro-v-reformas-al-decreto-numero-70-94-del-congreso-d.md,texto,11,14360,60859749a7bbea2f0da9183680e3c0c208643080bd35807803250d38a5b28e93,sin comparacion binaria previa
+leyes/ley-de-actualizacion-tributaria/06-libro-vi-reformas-a-la-ley-del-impuesto-de-timbres-fisc.md,texto,2,1507,4ecd4ec7752838a495c2ea429c1cea920543bda85f53ba603175f0f62181d14d,sin comparacion binaria previa
+leyes/ley-de-actualizacion-tributaria/07-libro-vii-disposiciones-finales-y-transitorias.md,texto,10,8858,33ce44abd607eaa8b5baec12803271644e65c5f2b9be3bcc9eeb167886c571ee,sin comparacion binaria previa
+leyes/ley-de-actualizacion-tributaria/index.md,indice individual,0,16268,bc064723ed6fd0b0ba67e82ec942c77e522294a1471d7611a4aa4d50ad6c3322,sin comparacion binaria previa
+leyes/ley-de-adopciones/index.md,indice individual,0,3646,d105d13dd1bb22fc9be6b0840157b4f7637492e154e31d18c4ca82b08ec7afd5,sin comparacion binaria previa
+leyes/ley-de-adopciones/ley-completa.md,texto,68,49031,baa11c59e6cfa4f769b62eb8dd26d7f74eb5447bc8b632c7303cd35960c8c9a8,sin comparacion binaria previa
+leyes/ley-de-almacenes-generales-de-deposito/index.md,indice individual,0,1765,30c634ab6441157620b747c4651bed0ea4163023be7bab3288c58ad33c48710d,sin comparacion binaria previa
+leyes/ley-de-almacenes-generales-de-deposito/ley-completa.md,texto,33,37657,5d7b37e40b31d91cd51b2451fae7e9e4d130b9aae02cf3db80d197bb68dd4ebc,sin comparacion binaria previa
+leyes/ley-de-amparo-exhibicion-personal-y-de-constitucionalidad/00-preambulo.md,texto,0,1342,b76172b1897c3f6ae73c9276d9c95b2420a2d84a8acd00ecf40895fcbd09a90c,sin comparacion binaria previa
+leyes/ley-de-amparo-exhibicion-personal-y-de-constitucionalidad/01-titulo-unico-proteccion-constitucional.md,texto,7,2779,6bb4807502d26a05d13fd7b21374f247b0fe54277ae57e2f576c48509da7d450,sin comparacion binaria previa
+leyes/ley-de-amparo-exhibicion-personal-y-de-constitucionalidad/02-titulo-dos-amparo.md,texto,74,38272,e7a6195f1a11aaa3903ccac5c7193a6f453c4909c0f6ffb62fd0c4543119a245,sin comparacion binaria previa
+leyes/ley-de-amparo-exhibicion-personal-y-de-constitucionalidad/03-titulo-tres-exhibicion-personal.md,texto,32,13400,1a53992a195f217bb67eb0ce2cc8e4e6630fdbb03e60ba7878b4b5a6d0c75319,sin comparacion binaria previa
+leyes/ley-de-amparo-exhibicion-personal-y-de-constitucionalidad/04-titulo-cuatro-constitucionalidad-de-las-leyes.md,texto,35,15201,cb36a8d496d05f96c5ea8ed9d1208a1239dcf03f67d8a6258ce65ec11f4a2f62,sin comparacion binaria previa
+leyes/ley-de-amparo-exhibicion-personal-y-de-constitucionalidad/05-titulo-cinco-corte-de-constitucionalidad.md,texto,41,18594,d1872d25836faf22ebc44d3768347028c3eda599271bf93663fff2390affcb17,sin comparacion binaria previa
+leyes/ley-de-amparo-exhibicion-personal-y-de-constitucionalidad/06-titulo-seis-disposiciones-finales.md,texto,6,6577,b93b5dd94054fbaa8f54ff756072ad1b4afb44e7d19eb0a5743026efc9c2044c,sin comparacion binaria previa
+leyes/ley-de-amparo-exhibicion-personal-y-de-constitucionalidad/index.md,indice individual,0,16213,5b89d06bf3ec557f86b408abfe6b233fb285a28030148275558be2254d20431f,sin comparacion binaria previa
+leyes/ley-de-areas-protegidas/index.md,indice individual,0,5156,2e15e43cd987d70bcedce2a1ba8b9a45cb977d79e17660e1eeb0dd4ab7f952b9,sin comparacion binaria previa
+leyes/ley-de-areas-protegidas/ley-completa.md,texto,89,46998,04978910e724e9db02999eeb50739174ccd0cb23932b235230cb610311bb8e3d,sin comparacion binaria previa
+leyes/ley-de-armas-y-municiones/index.md,indice individual,0,10121,20874a84608a74d05b609379aa2efe30e1482ccee672ab894291a01a0f3b1186,sin comparacion binaria previa
+leyes/ley-de-armas-y-municiones/ley-completa.md,texto,151,118119,8cfdaf67cc2aeb8761281e1020a6538f652853d3ccf50cbe9e538be3e48eb559,sin comparacion binaria previa
+leyes/ley-de-bancos-y-grupos-financieros/index.md,indice individual,0,8204,e83122ce20f44171abe155ace9f42215d6ffaf9f0bddb70e596238a14e95a348,sin comparacion binaria previa
+leyes/ley-de-bancos-y-grupos-financieros/ley-completa.md,texto,144,153906,5e13b58ce73daa67229beae9f12de34885c42ffe93ffadc0a8118db136e77846,sin comparacion binaria previa
+leyes/ley-de-consejos-de-desarrollo-urbano-y-rural/index.md,indice individual,0,2272,7f8c80f5d03beab3e8aeae64954938f9e9a6376b81b54da3ec7f5f6905373afc,sin comparacion binaria previa
+leyes/ley-de-consejos-de-desarrollo-urbano-y-rural/ley-completa.md,texto,36,40701,9e2372ec4db8344567012ccae7c36fee98049b52e45c39f862bdd2eece6277b3,sin comparacion binaria previa
+leyes/ley-de-contrataciones-del-estado/index.md,indice individual,0,5897,3b8b95c5ef372a0ce0f8745b38317cef9e963d1d56a41d46d8e8746d6b415a34,sin comparacion binaria previa
+leyes/ley-de-contrataciones-del-estado/ley-completa.md,texto,108,84565,7de447c4b8d1afcb5a354619f4f139bab21edb48dffe9c4f5bb84c804196bd47,sin comparacion binaria previa
+leyes/ley-de-desarrollo-social/index.md,indice individual,0,3236,aa90307b08606e9772e71f54bac292ed02687bade07e88faedc5bb1f62dd8a4b,sin comparacion binaria previa
+leyes/ley-de-desarrollo-social/ley-completa.md,texto,51,40790,0594dcd67221529a1c50712d79c8ad62c102eb0105ea2269e2f9bd4cee318c5f,sin comparacion binaria previa
+leyes/ley-de-dignificacion-y-promocion-integral-de-la-mujer/index.md,indice individual,0,2469,3583c834536b53a8b46d8b21ba33a7d696496f6dfb1ef9defdd346de0df14df1,sin comparacion binaria previa
+leyes/ley-de-dignificacion-y-promocion-integral-de-la-mujer/ley-completa.md,texto,30,23900,f732c4b5f37ca732857cb56226a4068a25891860c45f00e9430b4a5c606298cb,sin comparacion binaria previa
+leyes/ley-de-educacion-nacional/index.md,indice individual,0,5439,41e8ebd39462401f723c27c5161fa301af0f46f808886f9801aa01e5a6ab8ac8,sin comparacion binaria previa
+leyes/ley-de-educacion-nacional/ley-completa.md,texto,104,51655,8f88acbac52ece9d70bffc2e7e3dc61711a7a4ea61cc37c65851723bd3dd9a66,sin comparacion binaria previa
+leyes/ley-de-emision-del-pensamiento/00-preambulo.md,texto,0,644,5a33cf9d5d524ee14264ce91e759d5b28574d67713e1d950712defb9f4a9d8ae,sin comparacion binaria previa
+leyes/ley-de-emision-del-pensamiento/01-capitulo-i-disposiciones-generales.md,texto,14,6287,2438aa67bff6339b5e7cbcdc5cc115f8516fb0e495cf2065faa23488592a4263,sin comparacion binaria previa
+leyes/ley-de-emision-del-pensamiento/02-capitulo-ii-emision-del-pensamiento-por-medio-de-radiodifusi.md,texto,12,5509,9870b1e65609f81a492b0fc7cd7e85eeeabe9386d77b5b2caec4beaa460a061b,sin comparacion binaria previa
+leyes/ley-de-emision-del-pensamiento/03-capitulo-iii-delitos-y-faltas-en-la-emision-del-pensamiento.md,texto,10,3772,9ccc006711334534ba81ca0edf99461ad69ca31252f988471ce9c1e36e4428e9,sin comparacion binaria previa
+leyes/ley-de-emision-del-pensamiento/04-capitulo-iv-derechos-de-aclaracion-y-rectificacion.md,texto,11,4401,34e34f55bfee090d6f50a2a522b87a88673b45934180e1c82bdd6ee888e9ef86,sin comparacion binaria previa
+leyes/ley-de-emision-del-pensamiento/05-capitulo-v-de-los-jurados.md,texto,5,2189,82613793a2207940fe1a644ff59483987b35e7016620c3ca45214d97f3aeaa28,sin comparacion binaria previa
+leyes/ley-de-emision-del-pensamiento/06-capitulo-vi-del-juicio.md,texto,18,5760,1c2fa9c71cca145225ddb168a08cc2f7e15ca06cf219a2ae456de62db915b0a1,sin comparacion binaria previa
+leyes/ley-de-emision-del-pensamiento/07-capitulo-vii-del-tribunal-de-honor.md,texto,7,1917,a90b47bfe7021b1a4ecc77f5e6aca0e73de31d2c78c1e4fbc3058c0d13579d67,sin comparacion binaria previa
+leyes/ley-de-emision-del-pensamiento/08-capitulo-viii-de-la-reforma-y-vigencia-de-esta-ley.md,texto,2,694,2b6c80d62477ba9c247de1076a6b8a627f0a70e567ba15722c2cde333ee7f511,sin comparacion binaria previa
+leyes/ley-de-emision-del-pensamiento/09-capitulo-ix-disposiciones-transitorias.md,texto,3,1658,446b06e18c83838406fb522480a3466468391f4d87da15342518d108783f93ae,sin comparacion binaria previa
+leyes/ley-de-emision-del-pensamiento/index.md,indice individual,0,13305,bc27de26a38f805fb372d690dcda6b675a06f992af11147f27cd5d1d0b7e1300,sin comparacion binaria previa
+leyes/ley-de-entidades-de-microfinanzas-y-de-microfinanzas-sin-fines-de-lucro/index.md,indice individual,0,4951,b42069c69e99058f5717a71f1927243ac067e61f6db3220e958677d0ac771dbe,sin comparacion binaria previa
+leyes/ley-de-entidades-de-microfinanzas-y-de-microfinanzas-sin-fines-de-lucro/ley-completa.md,texto,87,85917,1c05ea4cdd4c9ec403ec71b3a853afa2868223e040df543eb8b00d114aec8525,sin comparacion binaria previa
+leyes/ley-de-garantias-mobiliarias/index.md,indice individual,0,6050,6c72bddaa5e3c8d3496e724bb956a24da26c0ac27f7a7c84c655b829ffcf9500,sin comparacion binaria previa
+leyes/ley-de-garantias-mobiliarias/ley-completa.md,texto,82,87291,9438c7090a03fb2bb38035a9b21ef6bc448d5195145e497ba302bd1cb9f41daa,sin comparacion binaria previa
+leyes/ley-de-idiomas-nacionales/index.md,indice individual,0,1085,424a6939d7a0d058449d5733b05fe59c2674aae227c456f256fe704a3f29e9dd,sin comparacion binaria previa
+leyes/ley-de-idiomas-nacionales/ley-completa.md,texto,28,12724,740568e07efe6ad4cee1936141b39ca158abfdbf85517ab11c5fa95bf7db19f3,sin comparacion binaria previa
+leyes/ley-de-la-carrera-judicial/index.md,indice individual,0,4720,8d250cf8eb458a54e5d2ed08a8e9de063df68b3db84d2f21433460f18c9f11ef,sin comparacion binaria previa
+leyes/ley-de-la-carrera-judicial/ley-completa.md,texto,76,93842,efcfccb43fde2d3e56e53e8e47012e7e1e8625a1e0df80c240829bfa756d1fa7,sin comparacion binaria previa
+leyes/ley-de-libre-negociacion-de-divisas/index.md,indice individual,0,808,5aedef18c858aed4657fe73b989af5b18563aa0d0da11b05c98ab6717788139a,sin comparacion binaria previa
+leyes/ley-de-libre-negociacion-de-divisas/ley-completa.md,texto,10,10109,bbc181e3237d21f5350ebc0ec070594767b89a05d46f1034c8c162d77f4472a6,sin comparacion binaria previa
+leyes/ley-de-mineria/index.md,indice individual,0,5596,b75ac34f4a592052e1b4225da1d1e944a8eefdcff02dcfda7714e0420a25bac8,sin comparacion binaria previa
+leyes/ley-de-mineria/ley-completa.md,texto,94,57176,d089b0d483a14e3fb77d7d7057d40f61c783487897efbfa03867f147ab0a56ae,sin comparacion binaria previa
+leyes/ley-de-orden-publico/index.md,indice individual,0,4977,43bae3b755a0a4935828c01f4a1e59630bd4442750baf3dcc2abe0272f1be7f6,sin comparacion binaria previa
+leyes/ley-de-orden-publico/ley-completa.md,texto,45,19344,a78565a233b6423fff13ca32a2562ad08167534e13de6cff6d9239e9bb476f80,sin comparacion binaria previa
+leyes/ley-de-probidad/index.md,indice individual,0,2407,e3c2d393492639004b8d20037b7664133a789f83f5de01e2eba6aa892cf61bfd,sin comparacion binaria previa
+leyes/ley-de-probidad/ley-completa.md,texto,33,32541,1893e85680f36b58828278cb8c5ed95f1920709bc57ef0c191ce7ba06b79f60d,sin comparacion binaria previa
+leyes/ley-de-propiedad-industrial/00-preambulo.md,texto,0,2795,f68b520de39311d3747ddebc865e1a2234fb703f23567d29a63a1926973e8596,sin comparacion binaria previa
+leyes/ley-de-propiedad-industrial/01-titulo-i-normas-comunes.md,texto,15,12476,2696701fa1ffef5427320be819a44c33810ca0b929ff24a02efb0b5ff62aeb57,sin comparacion binaria previa
+leyes/ley-de-propiedad-industrial/02-titulo-ii-de-las-marcas-y-otros-signos-distintivos.md,texto,75,71106,4c2cb1092fc6d1ba154c58b1a29328b0d95d0acefb0bb0fae3b03e30ee3647ee,sin comparacion binaria previa
+leyes/ley-de-propiedad-industrial/03-titulo-iii-invenciones-modelos-de-utilidad-y-disenos-in.md,texto,71,60821,01414fb49acc2c55362ba2d34099f8369ec24308546c70a087bef924aa9493b3,sin comparacion binaria previa
+leyes/ley-de-propiedad-industrial/04-titulo-iv-del-registro-de-la-propiedad-intelectual.md,texto,10,8475,6d2acd8886df6c043b71ff3fda4f2d598da2dd4a84a349cf7324f638a839870f,sin comparacion binaria previa
+leyes/ley-de-propiedad-industrial/05-titulo-v-de-la-represion-de-la-competencia-desleal.md,texto,6,6996,f4215d3f2faa79477fbb317b42a2d85aa8efb1a567f4c48f4e831406b4880ba4,sin comparacion binaria previa
+leyes/ley-de-propiedad-industrial/06-titulo-vi-acciones-procesales.md,texto,31,25087,32be7d519d257927961268b5bf5e4a0645fd655454bde8385e0998e07711b5ba,sin comparacion binaria previa
+leyes/ley-de-propiedad-industrial/07-titulo-vii-disposiciones-transitorias-y-finales.md,texto,13,11351,529fc57a9130c7e1c8e9b9c9f42d51490b18468eda3bec4231b58dcc29ba615e,sin comparacion binaria previa
+leyes/ley-de-propiedad-industrial/index.md,indice individual,0,15014,ec7c85e96130e94aee59dcbad1d31da52638210494d93b3b0ac4efb89f6a4e38,sin comparacion binaria previa
+leyes/ley-de-proteccion-integral-de-la-ninez-y-adolescencia/00-preambulo.md,texto,0,2238,4977ad2b070e3964a46d9bdce87eb3247046e596f1a674c219a1606754462bc9,sin comparacion binaria previa
+leyes/ley-de-proteccion-integral-de-la-ninez-y-adolescencia/01-libro-i-disposiciones-sustantivas.md,texto,79,45199,2245a8982d77c134370ffbb43cd7d365552e1b683200f9e4d783d6fb6e3243df,sin comparacion binaria previa
+leyes/ley-de-proteccion-integral-de-la-ninez-y-adolescencia/02-libro-ii-disposiciones-organizativas.md,texto,18,14391,239da5e42900dcfaf006522239cafda62f1a0c20793de695a720ceab2a60f47c,sin comparacion binaria previa
+leyes/ley-de-proteccion-integral-de-la-ninez-y-adolescencia/03-libro-iii-disposiciones-adjetivas.md,texto,184,113763,dab0266b0b2ae74366dcf120228a68150e9bc7c2c3a4ee7af5234e307c956469,sin comparacion binaria previa
+leyes/ley-de-proteccion-integral-de-la-ninez-y-adolescencia/index.md,indice individual,0,10425,1164e16041b73d94463e79e736eb3edbba2c63d10e2f51a43df91b575bf550da,sin comparacion binaria previa
+leyes/ley-de-proteccion-y-mejoramiento-del-medio-ambiente/index.md,indice individual,0,3863,ba9c094d8cc344c3e1942c95f3486a2678d1af0db7c4e7779fbcfbb2aec55ab7,sin comparacion binaria previa
+leyes/ley-de-proteccion-y-mejoramiento-del-medio-ambiente/ley-completa.md,texto,42,28268,66611464f9fe77e4de8a0e392ca16ec769bb25caad3225e58ca6f927c51ab79f,sin comparacion binaria previa
+leyes/ley-de-servicio-civil/index.md,indice individual,0,5013,18726336c5195ec80749c59d546ac87de6d8920dc0a4be10a65a5625d21d3405,sin comparacion binaria previa
+leyes/ley-de-servicio-civil/ley-completa.md,texto,94,74850,8dd00665b443ab05aa4b5c9399f5910861b0ff4c7881bd03191632faaa263263,sin comparacion binaria previa
+leyes/ley-de-sociedades-financieras-privadas/index.md,indice individual,0,1882,ee56a1f82a262aab75bcd1f3e6ec5a3eadc0080dd953ff48361a37575b85ad98,sin comparacion binaria previa
+leyes/ley-de-sociedades-financieras-privadas/ley-completa.md,texto,20,25006,4f4295afa6693b1ae278b631a23b4be0f9c259733fffa5d0327c42dafac4e820,sin comparacion binaria previa
+leyes/ley-de-supervision-financiera/index.md,indice individual,0,1045,b02b312222e5430dec1bad02c919574875365e64ab44e2514faf34599ade54a8,sin comparacion binaria previa
+leyes/ley-de-supervision-financiera/ley-completa.md,texto,23,25234,bb5b855752883605ce81422c09e360cc519fc64b1a70d06f74b2979733e067a7,sin comparacion binaria previa
+leyes/ley-de-transito/index.md,indice individual,0,2672,eb60dc16d9cfd926816b0fa2ccf472280ddf4a5b4e8d40e04605f7f6f4e30bca,sin comparacion binaria previa
+leyes/ley-de-transito/ley-completa.md,texto,49,32997,eb6d7cd3538f648c08d4b3969c37028e7cdd9aab88d17fe5360fe2bd2ddbf50b,sin comparacion binaria previa
+leyes/ley-de-transito-y-su-reglamento-compilado/00-preambulo.md,texto,0,40237,b55ae5d7591d0d184d23550338e5c0c21b3705f2f34c9d1e0236740d7089dfc7,incorporacion
+leyes/ley-de-transito-y-su-reglamento-compilado/01-titulo-i.md,texto,7,25997,ffe499f9e36b6db8f88f23c54e3e6621567ec7cbada2952e3d32c66a579840b4,incorporacion
+leyes/ley-de-transito-y-su-reglamento-compilado/02-titulo-ii.md,texto,14,7333,f3ca6155b509b917591e49edf0d9954cdb9ab17e28e116ebb45b84a4952ed64f,incorporacion
+leyes/ley-de-transito-y-su-reglamento-compilado/03-titulo-iii.md,texto,17,9566,8f6e3f2de768ae4cf7d436d93c0e259da0b206eff595bde1143d70c27f9539a5,incorporacion
+leyes/ley-de-transito-y-su-reglamento-compilado/04-titulo-iv.md,texto,60,48139,34140e4292c4be5f375929a5f0f3281ba859b53719a57f4a020773d0579aa50d,incorporacion
+leyes/ley-de-transito-y-su-reglamento-compilado/05-titulo-v.md,texto,81,58817,68dd1034a87f2dbacd87d98c6395c08d479c8cd321256bcff91cc14efd150d6e,incorporacion
+leyes/ley-de-transito-y-su-reglamento-compilado/06-titulo-vi.md,texto,18,19295,8fb0d2acf91c1889c858b98e1162a06ee19ff65995283710bdce3a113d0528a6,incorporacion
+leyes/ley-de-transito-y-su-reglamento-compilado/index.md,indice individual,0,11321,3c0012eec9d8efa96aebd0e382ccd3a23ccda8d527fb3499c2a4a9d15a018c14,incorporacion
+leyes/ley-de-vivienda/index.md,indice individual,0,4977,4d5b3918b256dc732830b72918ac6ef9a6befc30b49a13c094dfd1067011cc7b,sin comparacion binaria previa
+leyes/ley-de-vivienda/ley-completa.md,texto,80,72559,050a1f4b56ace4085da5c6d21e7872e4accd60b847baccdc55c6e829a01ef55c,sin comparacion binaria previa
+leyes/ley-del-fondo-de-tierras/index.md,indice individual,0,2552,9e445033fe95d0a014f2df5f6e3e2edbad35df6066a734cf556ba6b6b3b5b3b4,sin comparacion binaria previa
+leyes/ley-del-fondo-de-tierras/ley-completa.md,texto,58,49144,b558bf2f816e2295b20d180c22c59bbbabb1706d362541dbd13d84e8860c7441,sin comparacion binaria previa
+leyes/ley-del-impuesto-al-valor-agregado/index.md,indice individual,0,5371,1016d43a300a7cbbf8db2197b0f69f22e5ca5199c2884d72bad4c1d06ac3e082,sin comparacion binaria previa
+leyes/ley-del-impuesto-al-valor-agregado/ley-completa.md,texto,67,141610,788f8e08bb152a75adee47fb12675e8c3d1c06ba44740b85899d7ab058ec38a8,sin comparacion binaria previa
+leyes/ley-del-mercado-de-valores-y-mercancias/index.md,indice individual,0,6379,70b36cefb146194bd39b0196a00009c24e4f0e28ea1634b2df4faf8a7dbb5265,sin comparacion binaria previa
+leyes/ley-del-mercado-de-valores-y-mercancias/ley-completa.md,texto,116,113525,23d828bacfa7178912d6a709aa614d1e564d7715580e1c535fd5d39a7a9b4764,sin comparacion binaria previa
+leyes/ley-del-organismo-judicial/index.md,indice individual,0,9322,9473ec0f3d95f009ffe0ed2a3a151aba2e6a36237679e4751b58686d6ce0148e,sin comparacion binaria previa
+leyes/ley-del-organismo-judicial/ley-completa.md,texto,208,121108,5377ba695101a16e9f8f99b167d7cb20d2af53321a99faf7dcab96e0540e7660,sin comparacion binaria previa
+leyes/ley-del-regimen-penitenciario/index.md,indice individual,0,5943,a7fe5da9bdd513d1a322dba23b74f1eea6d21786b1cb6b1646ccb102df17f6b8,sin comparacion binaria previa
+leyes/ley-del-regimen-penitenciario/ley-completa.md,texto,102,55172,ba7dfff45d1859844ac8669cb4e48956f8d8f20f290da6d1da4488d97b3cab6f,sin comparacion binaria previa
+leyes/ley-del-registro-de-informacion-catastral/index.md,indice individual,0,5897,5e5e7df487c713d62c56acd15d116baaeb5f1808b52b9980bfedbe47fd7162ce,sin comparacion binaria previa
+leyes/ley-del-registro-de-informacion-catastral/ley-completa.md,texto,92,86519,7675997d3551b4b1c745b4d0dabadaedf499c8d47bafe00573ca5f5d4571207e,sin comparacion binaria previa
+leyes/ley-del-servicio-municipal/index.md,indice individual,0,4720,4b53006bd8f78ca42d943981297f1f341262326bdc2759d5842e2343c1f91431,sin comparacion binaria previa
+leyes/ley-del-servicio-municipal/ley-completa.md,texto,76,51309,8b54d9299fe718f1f900047e45a91afd0614f9983fb37329a85fa5db9765f527,sin comparacion binaria previa
+leyes/ley-del-sistema-nacional-de-seguridad-alimentaria-y-nutricional/index.md,indice individual,0,2693,5aece5de98e772fd7129d03045bc34291bbf7eeab6e757f630c569f2c38d6374,sin comparacion binaria previa
+leyes/ley-del-sistema-nacional-de-seguridad-alimentaria-y-nutricional/ley-completa.md,texto,44,33451,4dc2cf8c307256a27e5de97e565134fd31ab40040213ee322923ca41379c1cb3,sin comparacion binaria previa
+leyes/ley-electoral-y-de-partidos-politicos/00-preambulo.md,texto,0,1436,9cc0df22dd5a1f7788e78d20f0a9702d14099a8c99a4e9863966e13c2858f081,sin comparacion binaria previa
+leyes/ley-electoral-y-de-partidos-politicos/01-libro-uno-titulo-unico.md,texto,16,7087,d30148ca4456a41026f1bbdc1ad23e97e3c3690ab8be7d14e6c28808f3bd603b,sin comparacion binaria previa
+leyes/ley-electoral-y-de-partidos-politicos/02-libro-dos-titulo-uno.md,texto,2,1606,35b358c8b797d1d88eb8ae2219d3bee335faa44f6e16e0f2d6a4cb41234946f5,sin comparacion binaria previa
+leyes/ley-electoral-y-de-partidos-politicos/03-libro-dos-titulo-dos-partidos-politicos.md,texto,84,91457,09b1b894a566b4085750ccb4d06ae4e3f1b6b24ccecf210ad6f7f61c07d63af8,sin comparacion binaria previa
+leyes/ley-electoral-y-de-partidos-politicos/04-libro-dos-titulo-tres-comites-civicos-electorales.md,texto,18,9558,2fa3507a645247774f45bcf8670775eb0a16d518de20e496f1880ffdf63e20a3,sin comparacion binaria previa
+leyes/ley-electoral-y-de-partidos-politicos/05-libro-dos-titulo-cuatro-asociaciones-con-fines-politicos.md,texto,6,1941,583e4a436f7ec7c011fdd6098c36bffcafe3f2edb9c35c32539198d235cdd033,sin comparacion binaria previa
+leyes/ley-electoral-y-de-partidos-politicos/06-libro-tres-titulo-uno-tribunal-supremo-electoral.md,texto,32,22765,060b6399e4e9a7a8a88e3664ac3ab64d1d916d19e44051aafc46ad6384bc869f,sin comparacion binaria previa
+leyes/ley-electoral-y-de-partidos-politicos/07-libro-tres-titulo-dos-organos-electorales.md,texto,34,24739,1a00665b4ef6cf91afcbdf1a68d7596c190a7c4682ffc10a2be5a5db1e8de251,sin comparacion binaria previa
+leyes/ley-electoral-y-de-partidos-politicos/08-libro-tres-titulo-tres.md,texto,6,3211,98c0090300529ac45e13ea82af8810c8cf348a1d159320d628873e6143e828e6,sin comparacion binaria previa
+leyes/ley-electoral-y-de-partidos-politicos/09-libro-cuatro-titulo-unico-desarrollo-del-proceso-electoral.md,texto,79,58409,f9fdbf808ad0130730d918e545c10157029898de2093daf796050a6e165c0737,sin comparacion binaria previa
+leyes/ley-electoral-y-de-partidos-politicos/index.md,indice individual,0,22860,53660a1f2dfaafe84a72e95777a9bc11bcc83114357e4a25c3f81ab6e9201141,sin comparacion binaria previa
+leyes/ley-en-materia-de-antejuicio/index.md,indice individual,0,2012,9f71e5daf12a805bed0e7b7562145816a69cd89e86ba25d31601063d2fe2ac6b,sin comparacion binaria previa
+leyes/ley-en-materia-de-antejuicio/ley-completa.md,texto,23,20403,99e6b5c5c7366236b35eea59a1100702c3adba493447da54313ed2d2d41c8c9a,correccion documental
+leyes/ley-forestal/index.md,indice individual,0,8153,b771688510f8bb97bd7e686277ecae8582bac8ed7feaa61e9f6d4814a18b4e8a,sin comparacion binaria previa
+leyes/ley-forestal/ley-completa.md,texto,117,85686,32e93b2e8278c7968e6814aedc9fa2f013c160d103f54f0c6d5390310a6fd919,sin comparacion binaria previa
+leyes/ley-general-de-descentralizacion/index.md,indice individual,0,1563,42f9e2a2c19e6c5fd603d58174d94c8880d003c69c7f0783859ab8c1836d3d07,sin comparacion binaria previa
+leyes/ley-general-de-descentralizacion/ley-completa.md,texto,23,14739,6a6dc4065eaf39ce46a9310d02ce58fc992d16054d5c7528a65c4d1d094f5829,sin comparacion binaria previa
+leyes/ley-monetaria/index.md,indice individual,0,1527,879cd3ee73fcaab882c3f0f572bdc673d05a93792f93277bbedb3b73030c4c6e,sin comparacion binaria previa
+leyes/ley-monetaria/ley-completa.md,texto,29,20638,b3ceb3b541a1b34f80b136d79cb51b47d36f154cba060c59e8325ad5cbb1cde9,sin comparacion binaria previa
+leyes/ley-organica-de-la-contraloria-general-de-cuentas/index.md,indice individual,0,3396,41fd81bd86abe928d13cefa2630b7d003c14fee82efd5497a9733fc0d86ca86d,sin comparacion binaria previa
+leyes/ley-organica-de-la-contraloria-general-de-cuentas/ley-completa.md,texto,59,62081,0e864cf44b7d78b80fe3a639937c37938f286427e7ecba2fcf5aa3880b9fec7d,sin comparacion binaria previa
+leyes/ley-organica-del-banco-de-guatemala/index.md,indice individual,0,2923,a4236a6f54199738a1ff399d3397fd52725a708a2fe508a254cab69fe72188b6,sin comparacion binaria previa
+leyes/ley-organica-del-banco-de-guatemala/ley-completa.md,texto,88,64700,3c540cb1b2a6638a12154bdd146eadda022d5cfaaa8023489887ce1439552dd4,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/00-preambulo.md,texto,0,1298,60628c7fda7ae3bae081e62218e2d5517c07d5b9ac8a293e0cae75f1a4a64953,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/01-titulo-i.md,texto,6,4856,f117e3e3dade5da3373a225b1fcbd6e0365833cc65bafe6786507681519152c2,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/02-titulo-ii-organizacion-del-congreso-de-la-republica.md,texto,48,59456,8c55cd152bdf87606a1f130b47301591d0b9816b0aa05d7af5627d3f5c8494e9,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/03-titulo-iii-de-los-diputados.md,texto,16,13852,4738300a4b8cc8dc626d39f8d5530adcfac215615643b8446aca9fea7bbb5312,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/04-titulo-iv-de-la-actividad-parlamentaria.md,texto,41,39340,e925f69e4032e01612bf840c946dd53b907879bbfa7d79a11971d20afaeacc3c,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/05-titulo-v-de-la-actividad-legislativa.md,texto,25,19121,1cc4b5d3a9373ba9125f19e0bd4058b72f7da6ef2f3312d2e59e00a52064ea54,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/06-titulo-vi-de-los-antejuicios.md,texto,5,452,ae3f7d7ec59938271a60366c1e17eb2343e70bd8e27414ca6e688219b902a835,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/07-titulo-vii-interpelaciones.md,texto,7,7421,e2e6380309ef5ce1d7aba27d2577fd567544fd9e0183fbf0bd6734d261f2bf0e,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/08-titulo-viii-publicidad-de-los-actos-del-congreso-de-la-.md,texto,7,8483,d765de86cf83e6facd61c5fa79878682a521057c1432f1610305d06332a8cf28,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/09-titulo-ix-personal-tecnico-y-administrativo.md,texto,16,25691,106415e89791c4c1c926b5b82a765324e33065265392a6a28778d1a44522106e,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/10-titulo-x-disposiciones-varias.md,texto,6,3924,3e698b8d0d6809dc6000591524cd45c633c426b10fb2d3ed73208cbde500bd09,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/11-titulo-xi-disposiciones-derogatorias-y-finales.md,texto,3,1380,6c097202eb0d3d209a046b7dfc05fc30dc3f9530db0fef45ab99ec0047eb4f79,sin comparacion binaria previa
+leyes/ley-organica-del-organismo-legislativo/index.md,indice individual,0,13327,a794785e611a679c946eacb5f44d766af94f44fa3f35d2375295f5990b182c0d,sin comparacion binaria previa
+leyes/ley-organica-del-presupuesto/index.md,indice individual,0,6249,938092b309d4653973f3a815e0d0d7ef1f3a4c9de2fd21643706dace131c515a,sin comparacion binaria previa
+leyes/ley-organica-del-presupuesto/ley-completa.md,texto,102,108397,f09579483a948ec7a5a39842ee7536e4123e714915f8723155000a3514f60a4d,sin comparacion binaria previa
+leyes/ley-para-el-control-de-animales-peligrosos/index.md,indice individual,0,3463,77fbcaae433611652869e174254879950036647094693080073ea1df0011806d,sin comparacion binaria previa
+leyes/ley-para-el-control-de-animales-peligrosos/ley-completa.md,texto,50,28171,b91bd21849b85560408ec6f0eedff2a1d18f4253e7dace771be059d8e64156c9,sin comparacion binaria previa
+leyes/ley-para-el-reconocimiento-de-las-comunicaciones-y-firmas-electronicas/index.md,indice individual,0,3741,551aba546532703211048f270fb757d2a7490da2840475409ee3750fe1325a0a,sin comparacion binaria previa
+leyes/ley-para-el-reconocimiento-de-las-comunicaciones-y-firmas-electronicas/ley-completa.md,texto,48,65086,119ab1ab6bec03cce66b4fea6e3f75cbd3044c0b74cec940468e06e0533edf21,sin comparacion binaria previa
+leyes/ley-para-prevenir-y-reprimir-el-financiamiento-del-terrorismo/index.md,indice individual,0,2143,17dc699ff09afc889af565d749f7a698e368616ecc6a7fb4f13a7e85850b3391,sin comparacion binaria previa
+leyes/ley-para-prevenir-y-reprimir-el-financiamiento-del-terrorismo/ley-completa.md,texto,26,23310,5b2d952c7738fb087f548197414702c1ac722e1fa0b6f32e95ea6292b9e06bde,sin comparacion binaria previa
+leyes/reglamento-de-la-ley-de-contrataciones-del-estado-1992/index.md,indice individual,0,4743,168d5e5f94ccd2797fecbc424c1b3fb7dbded4476ba093016f5ef63f679bc4fd,incorporacion
+leyes/reglamento-de-la-ley-de-contrataciones-del-estado-1992/ley-completa.md,texto,78,84999,41ad88503af6361c5ebfe3b8e8a2c834b3ab2c5442138ac4d9d0e615e3014979,incorporacion
+leyes/reglamento-de-la-ley-organica-del-presupuesto/index.md,indice individual,0,6206,d106b14e321a6dab3eadf6aef09caa9a2b3668b406999f44935d2a730049b395,incorporacion
+leyes/reglamento-de-la-ley-organica-del-presupuesto/ley-completa.md,texto,92,84316,2af888eb783cc7f5bb1fe40e60dec054cc0ab30ec682cac90d9689220293e36a,incorporacion
+leyes/reglamento-del-registro-nacional-forestal/index.md,indice individual,0,2434,292c44b2a69aac6a9885d54f143d97d9ecb82366a89057e0ee1276a5ba464615,incorporacion
+leyes/reglamento-del-registro-nacional-forestal/ley-completa.md,texto,32,30224,f3fbd186ed5e8ae66997dbb86eb158930add9cfd97a3216e96dce563815e8440,incorporacion

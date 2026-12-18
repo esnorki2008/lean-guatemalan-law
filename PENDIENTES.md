@@ -1,7 +1,7 @@
 # PENDIENTES
 
 Registro de lo que **falta cargar o mejorar** en el repositorio de legislación de Guatemala. Última actualización: 2026-12-12.
-Estado actual: **75 carpetas en `leyes/`** (leyes y reglamentos), 74 PDF/TXT en `leyes_raw/`. Ver `leyes/INDEX.md` y la tabla de `AGENTS.md`.
+El [índice general](leyes/INDEX.md) contiene **90 entradas**. Los originales de trabajo en `leyes_raw/` se conservan por separado. La [cobertura por instrumento](datos/cobertura.tsv) refleja las incorporaciones posteriores a los recuentos iniciales de esta lista.
 
 ## Cómo usar este archivo
 
@@ -78,7 +78,7 @@ No hay copia fiel descargable. Cualquier PDF razonable (idealmente oficial) sirv
 ### B3. Reformas no incorporadas a leyes ya cargadas
 - Decreto 3-2025: Régimen Penitenciario y Código Penal.
 - Decreto 17-2017: Ley de la Carrera Judicial.
-- Reformas al Código Procesal Penal (p. ej. un art. 264 Bis, que **no** existe en el texto cargado).
+- Cotejar las reformas del Código Procesal Penal con la publicación oficial. El [art. 264 Bis](leyes/codigo-procesal-penal/01-libro-primero-disposiciones-generales.md#L1949) ya figura en el texto por incorporación desde una copia secundaria.
 - Reformas posteriores a 2008 en las leyes de copias antiguas (Mercado de Valores, Propiedad Industrial, Carrera Judicial, ISR/Actualización Tributaria, etc.).
 - Decretos 20-2006 y 10-2012 sobre el Código Tributario.
 
